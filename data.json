@@ -1,13 +1,796 @@
 {
-  "updated_at": "2026-12-05 18:57",
+  "updated_at": "2026-12-06 00:57",
   "digest": [
-    "ЄС планує відмовитися від реформи стартапів через неефективність проєкту.",
-    "Із 1 січня військові поза зоною бойових дій отримуватимуть мінвиплату 40 тисяч гривень.",
-    "Українська ППО за допомогою комплексу IRIS-T знищила дві ракети Х-101 під час ранкової атаки.",
-    "Франція планує вдвічі скоротити видачу віз росіянам у 2027 році та посилити нагляд за дипломатами.",
-    "У Києві офіційно відзначили початок Хануки запалюванням ханукальної свічки."
+    "Іран до кінця року вперше за 47 років може повністю втратити доходи від нафти через тиск США.",
+    "Глава MI6 попередив про плани РФ розширити кампанію з дезінформації в Європі під час майбутніх виборів.",
+    "Злочинці адаптують технології штучного інтелекту та полюють на обладнання для дата-центрів.",
+    "Прем'єр-міністр Японії представив план побудови миру в Індо-Тихоокеанському регіоні на 2027 рік."
   ],
   "articles": [
+    {
+      "id": "TheEconomistOfficial_32243",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32243",
+      "published_at": "2026-12-06T00:46:33+00:00",
+      "raw_text": "“I intend to build an Indo-Pacific that will serve as the foundation for the peace and prosperity of the international community,” writes Japan’s prime minister in a guest essay. Register for free to explore her plans for 2027 \nhttps://t.co/q9tFjgQHIM\n — The Economist (\n@TheEconomist\n) \nDec 6, 2026",
+      "title": "Прем'єр-міністр Японії написав есе про Індо-Тихоокеанський регіон",
+      "summary": "Глава уряду Японії опублікував гостьове есе, присвячене планам побудови миру та процвітання в Індо-Тихоокеанському регіоні на 2027 рік.",
+      "category": "Світ",
+      "tags": [
+        "Японія",
+        "геополітика",
+        "дипломатія"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "TheEconomistOfficial_32244",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32244",
+      "published_at": "2026-12-06T00:46:33+00:00",
+      "raw_text": "The AI boom is inspiring criminals and supercharging their methods. Register for free to learn how highwaymen are nicking tech bound for data centres \nhttps://t.co/aTjMgWKCRN\n — The Economist (\n@TheEconomist\n) \nDec 6, 2026",
+      "title": "Злочинці використовують бум штучного інтелекту для нових злочинів",
+      "summary": "Розвиток штучного інтелекту надихає злочинців на вдосконалення їхніх методів. Зокрема, фіксуються випадки пограбувань технологічного обладнання, що прямує до дата-центрів.",
+      "category": "Технології",
+      "tags": [
+        "ШІ",
+        "кіберзлочинність",
+        "технології"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+          "raw_text": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal\n\nAfter a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+          "published_at": "2026-12-06T00:00:00+00:00"
+        },
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+          "raw_text": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets\n\nThe Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer systems and steal data at speeds that would be difficult for human operators to match.",
+          "published_at": "2026-12-05T17:27:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "TheEconomistOfficial_32242",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32242",
+      "published_at": "2026-12-06T00:26:06+00:00",
+      "raw_text": "Peru requires mayors to sit out a term before seeking re-election. This year Rafael López Aliaga—a brash and polarising politician—pushed the rule to breaking point. Register for free to learn why the saga has sparked fury \nhttps://t.co/yT2hXtg2KD\n — The Economist (\n@TheEconomist\n) \nDec 6, 2026",
+      "title": "Політична криза в Перу через правила переобрання мерів",
+      "summary": "У Перу діє вимога для мерів пропустити один термін перед повторним балотуванням. Політик Рафаель Лопес Альяга спробував обійти це правило, що викликало хвилю обурення.",
+      "category": "Світ",
+      "tags": [
+        "Перу",
+        "політика",
+        "вибори"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TPLIMMT9NJLU00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+      "published_at": "2026-12-06T00:13:07+00:00",
+      "raw_text": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says\n\nIran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
+      "title": "Іран втратить усі доходи від нафти до кінця року",
+      "summary": "Директор ЦРУ Джон Реткліфф заявив, що до кінця року Іран вперше за 47 років залишиться без доходів від нафти. Це посилить економічний тиск на керівництво країни з боку США.",
+      "category": "Світ",
+      "tags": [
+        "Іран",
+        "нафта",
+        "ЦРУ",
+        "економіка"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "TheEconomistOfficial_32241",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32241",
+      "published_at": "2026-12-06T00:06:19+00:00",
+      "raw_text": "The best books published in 2026, as chosen by our journalists. These titles span centuries and continents, as well as categories from business to memoir and fiction \nhttps://t.co/pHoH6lbMfs\n — The Economist (\n@TheEconomist\n) \nDec 6, 2026",
+      "title": "Найкращі книги 2026 року за версією The Economist",
+      "summary": "Журналісти The Economist обрали найкращі книжки, опубліковані у 2026 році. Добірка охоплює різні жанри від бізнесу до мемуарів та художньої літератури.",
+      "category": "Культура",
+      "tags": [
+        "книги",
+        "рейтинг",
+        "The Economist"
+      ],
+      "importance": 1,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TPL04WT9NJLX00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/mi6-head-warns-russia-plans-to-ramp-up-disinformation-in-europe",
+      "published_at": "2026-12-06T00:01:00+00:00",
+      "raw_text": "MI6 Head Warns Russia Plans to Ramp Up Disinformation in Europe\n\nRussia is planning to expand a disinformation campaign across Europe next year as the continent holds a series of major elections, the head of Britain’s foreign intelligence service, MI6, said.",
+      "title": "Глава MI6 попередив про плани РФ щодо дезінформації в Європі",
+      "summary": "Глава британської розвідки MI6 заявив про плани Росії розширити кампанію з дезінформації в Європі. Це очікується наступного року під час серії важливих виборів на континенті.",
+      "category": "Світ",
+      "tags": [
+        "MI6",
+        "Росія",
+        "дезінформація",
+        "Європа",
+        "вибори"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "TheEconomistOfficial_32239",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32239",
+      "published_at": "2026-12-05T23:26:24+00:00",
+      "raw_text": "When Luiz Trabuco, the chair of one of Brazil’s largest banks, was confirmed as the next finance minister, markets welcomed the decision. But can he really fix a gaping hole in the country’s finances? \nhttps://t.co/uNOr6E5lZM\n — The Economist (\n@TheEconomist\n) \nDec 5, 2026",
+      "title": "Призначення нового міністра фінансів Бразилії",
+      "summary": "Луїс Трабуко, очільник одного з найбільших банків Бразилії, призначений новим міністром фінансів. Ринки позитивно зустріли це рішення, попри фінансові проблеми країни.",
+      "category": "Світ",
+      "tags": [
+        "Бразилія",
+        "економіка"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TPLIFUWWD62O00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/audio/2026-12-05/hasan-executed-by-firing-squad-tech-firms-strengthen-security",
+      "published_at": "2026-12-05T23:26:18+00:00",
+      "raw_text": "Hasan Executed by Firing Squad, Tech Firms Strengthen Security\n\nSource: Bloomberg, 0:00",
+      "title": "Страта Хасана та посилення безпеки технологічних компаній",
+      "summary": "Виконано смертний вирок Хасану через розстріл. На тлі цього технологічні компанії посилюють заходи безпеки.",
+      "category": "Світ",
+      "tags": [
+        "безпека",
+        "технології"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "kremenchugtruexa_49977",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/49977",
+      "published_at": "2026-12-05T23:23:17+00:00",
+      "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 01:22 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Оновлення графіків відключень світла на Полтавщині",
+      "summary": "Компанія Полтаваобленерго оновила графіки погодинних відключень електроенергії в регіоні. Мешканців просять стежити за актуальною інформацією.",
+      "category": "ЖКГ",
+      "tags": [
+        "світло",
+        "відключення",
+        "Полтавщина"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/RudfRIHDOMxUqnpXBpyqrR4I9Htj2Pgu_fD08KncyGKrOAEXJ-C805SAEyq_MngNeZWCmJOF9V0kxnEqQ-a8je5D_mXt10_PgnhlBq2CkPiKXG4AZFyUdRqzepq8aFsks8bnrBFmF2v8l0tN0Sn8n0caeBW78JTNQO8x3_nexAK3vPuFfKqkzfvTuuSapSK75N7n3L3EGURD4jr4eGb1j5Tn5JueNMAtXB73zS1KeevxT17qtMIzqd7bbwlTZ_MmHcaNbNvXmUJM2WTNAgjnk2iN1sdnAiRqxYSj96TXULJQtQX2hD8Fyicd851qk9oK-vVgPGuQzIAaK_cgbK5hiA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@kremenchugtruexa",
+          "source_url": "https://t.me/kremenchugtruexa/49963",
+          "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 14:54 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+          "published_at": "2026-12-05T12:55:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_80551",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80551",
+      "published_at": "2026-12-05T23:20:58+00:00",
+      "raw_text": "У Запоріжжі \nзбільшилася\n кількість травмованих внаслідок російського масованого обстрілу міста. Поранено 22-ох людей, серед них – четверо дітей, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\n\n\n\nФото: Суспільне Запоріжжя/Карина Галунова",
+      "title": "Зросла кількість постраждалих у Запоріжжі",
+      "summary": "У Запоріжжі внаслідок масованого російського обстрілу кількість травмованих зросла до 22 осіб. Серед поранених є четверо дітей.",
+      "category": "Події",
+      "tags": [
+        "Запоріжжя",
+        "обстріл",
+        "поранені",
+        "БЕЗПЕКА"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/IKAtCDBsWhHC9S6O4J0OfkfVNxHeCRy4Enp9B50BH2BfTi8sv2ji1d4peRgGxjvZ3alTTnVzgSAux3PRu1cwgiSdZzRsWhIAbDHDTmaD5Y-_Rz7y-igtLe1DhOuuggVGAg6reO7sCEXGzRy516I9c2Ga9sQxo3Op7Niraze5iSzz3_3z4gcSs7yr6Y5gLPK7hWQyDXMWbSlH5AV4JMixGWXVZG04z-54OFn9CaOoT-oUujZEZBhagxGrrxVDOOjEFA0-uvb-eOTJUsKJa81L39QBuUlG0H7D8zu8f3xIxgRLnahqBFJ0BwxmlneV0-GV6sVA-jtE73zvVpJbMsVsvQ.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TPLB3HT9NJLS00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/australian-state-reviews-controversial-23-billion-rail-project",
+      "published_at": "2026-12-05T23:20:36+00:00",
+      "raw_text": "Australian State Reviews Controversial $23 Billion Rail Project\n\nAustralia’s Victoria has launched a review of a contentious A$34.5 billion ($22.7 billion) Melbourne rail project that was a cornerstone of the Labor administration ousted in last weekend’s state election.",
+      "title": "В Австралії перевіряють залізничний проєкт вартістю $23 мільярди",
+      "summary": "Влада австралійського штату Вікторія розпочала перегляд суперечливого залізничного проєкту в Мельбурні вартістю 34,5 мільярда австралійських доларів. Цей проєкт був ключовим для колишньої адміністрації.",
+      "category": "Світ",
+      "tags": [
+        "Австралія",
+        "інфраструктура",
+        "транспорт",
+        "економіка"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14558",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14558",
+      "published_at": "2026-12-05T23:18:59+00:00",
+      "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+      "title": "Відбій повітряної тривоги на Кременчуччині",
+      "summary": "У Кременчуцькому районі оголошено відбій повітряної тривоги. Небезпека минула.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "Кременчуцький район",
+        "відбій"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/bdZX_mChMbMJg6oziG54ShFj8fNuFrGap06ehLZ1ID7PEibrIPl3D4UECLfPvJKo0Xhb-3_uMN0qENQDq8g9gmxPLLYNTFxp6-ek_GmTGrQNbEeGD_pJXGagAGcjsTrbO2rd-txvfipjIXGDOQqF87OCflj4LR2z1a_g7u7NNms1z5Z138XzOLg2CQzYY-swVRHgJgBPS5LRdnIFwRD5o3DU1CPbsesSLliVCEA3ajOcfhHS-7Woxpv-C_iQZKDEqnq7hg7cqq-R85udnL2bXb3ZTmeotdYUK3Z88jH9mwmlB-Zb6bldyDd3JS7vRDkW-vxWXU37ka-TJ7FjrlwUAQ.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62152",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-05T23:18:58+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105016",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-05T23:18:57+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14556",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-05T20:58:05+00:00"
+        },
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62149",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-05T20:58:04+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105013",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-05T20:58:03+00:00"
+        },
+        {
+          "source_name": "@kremenchugtruexa",
+          "source_url": "https://t.me/kremenchugtruexa/49973",
+          "raw_text": "Реактив на місто.\n\n\n\n\nUPD 22:55: \nне фіксується. \n\n\n\n\nUPD 22:58: \nвідбій. \n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+          "published_at": "2026-12-05T20:54:51+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14554",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-05T13:26:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_80550",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80550",
+      "published_at": "2026-12-05T23:08:07+00:00",
+      "raw_text": "🇪🇪\n Естонія на шість місяців закрила кордон із РФ, однак прем'єр країни Міхал не очікує, що за цей час російська загроза зменшиться. За його словами, сподіватися на це не варто, поки Путін не змінить цілей щодо агресії проти України та гібридної війни в Європі.…",
+      "title": "Естонія закрила кордон із РФ на пів року",
+      "summary": "Естонія закрила кордон із Росією на шість місяців. Прем'єр-міністр країни зазначив, що за цей час російська загроза не зменшиться без зміни цілей Путіна.",
+      "category": "Світ",
+      "tags": [
+        "Естонія",
+        "Росія",
+        "кордон",
+        "безпека"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_uk_news_videos_cqy7rjm7gz73o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T22:59:01+00:00",
+      "raw_text": "Watch: What we know about attack on Pakistan mine\n\nThree foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "title": "Напад на шахту в Пакистані",
+      "summary": "Унаслідок атаки бойовиків на гірничодобувний проєкт у регіоні Белуджистан загинули троє іноземців та п'ятеро пакистанців. Влада розслідує обставини нападу.",
+      "category": "Світ",
+      "tags": [
+        "Пакистан",
+        "напад",
+        "безпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14557",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14557",
+      "published_at": "2026-12-05T22:55:10+00:00",
+      "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+      "title": "Повітряна тривога у Кременчуцькому районі",
+      "summary": "У Кременчуцькому районі оголошено повітряну тривогу. Встановлено жовтий рівень небезпеки.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "Кременчуцький район",
+        "небезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62151",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-05T22:55:09+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105015",
+          "raw_text": "🔴\nПовітряна тривога!\n\n\n🟡\n Жовтий рівень",
+          "published_at": "2026-12-05T22:55:08+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14555",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-05T20:35:26+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14553",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-05T12:58:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hromadske_ua_92142",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92142",
+      "published_at": "2026-12-05T21:55:46+00:00",
+      "raw_text": "🤬\n У Запоріжжі росіяни вдарили по людях на майдані Митців, прямо поблизу ялинки. Відомо про пʼятьох постраждалих.  Зеленський розповів, що серед пʼятьох постраждалих є двоє дітей: дворічна дівчинка та її брат, якому ще немає і року. Вони перебувають у лікарні…",
+      "title": "Удар по Запоріжжю біля ялинки: п'ятеро постраждалих",
+      "summary": "Росіяни вдарили по майдану Митців у Запоріжжі поблизу ялинки. Постраждало п'ятеро людей, зокрема двоє малолітніх дітей.",
+      "category": "Війна",
+      "tags": [
+        "Запоріжжя",
+        "обстріл",
+        "діти"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/twqpYD2RR1lFrCQQ1_Ai75au1HstRat9A1lrsFDnK-iVVdO2F0-OiEz0ZVj-PWCgy6AjEfcNmDDbDv1T2oKQdScXCxfcaGhf4t9tv8L0qVqqbywDV_2yh7koWbqigkQzSZw3m1dPfd0s8V0qbRzQ5C8Pwt7Y-DNLFe-lGN_3-SMO8B0c5kfN5auIhPOB8HE9820cap9CBO0Cv92xRSFTTxXurG4haRgz9vHbS4zCqzisJCyaDIXb3Q4aPMI6r-NuQvqXm90WHk8U-oTBgBCGhpjBYOME4Dt5-fncqOGZl4ArlFkUtZiChqlAbJ793OHBoK3TMJ9K1UdkpgyFiTTMiw.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/GFrIoIDszFSovlPepshD1Y5p4RYwJ9TyFaVmQNFZ9O67v34hhXPA59zPKcxtruOrG6JtvVPCFQLndRcTr--xki9NkEQlUeJkVTxfPEIDuGJC3dnGjM0DbawDwWTlcM6IOF5F50JoPaxe3PrqT81TwT4CsYuijImtIPNMvsD1EoyHQ_fKwr-d4jjE8y2swp60EIFJw6PK8Gap-70XMrHQrOpjmgRUM5ElH_mnL_QuBIfsGP4SpxME1r_rfOvo3q9Er-5ET3MKh2l95Q7veX4yE2GP5NWkDYz5VLL5jShpwgZ9F_YwJB7DBYE-sJJyfdF0LRSb9QxQirEhn6aT9tCvVw.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/eUNLniFD6-LQnrCqbHOXiLF5zK8A1IZKBGZIi6gADQPvDUXldk2h98cO0Kqb6poSHjO6tVICbwZdAAh7b-IegfKRgRdXOpRt6DyFsrr41nZI7xzJvDAijV3RA8WzHIVS2MeDFPsx8Vhx14Slf5Llq1x_CLkajHfDYUA-4sUBKen5vIxZeVbZ4xEkTGl8oOz31MyFIaPdsrRzuW5RBQbjWRKBcGtx4IN_K9eQv0_gViMs5xa_aFtEQwZqQAz0Ku5Yv76zqk6MsLjnVThNgqgxxjWtES5sJl8zBQwoAG6--xZcKj5OMg_UTU7SC2Fpev_vMlrrrYbHpOkYlu3Qx0vChA.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/WmyVAlzrBYcQ45kKuNk473gd1uxZyZiK8Uu7PrUiUdGP-3Sf0008YiktAp3fKgnEjZlp_LzlZUe-IlUX5RYPqJ6pLlg7jaGpgFZ3PxpgM8VJtDZwSBl7-huEARphXu71p6BPj3zgDYkgpYolRxPJdWk5oAgfV0262-4lUGgmE5EjPh9SY7Wj5U2r7wsxunfcBSZk_KhyQpPv1w2fm2gSVHyGullkI7P-pWE0sQUKsj9Hmc0Y-Z0Xpdu_KGVNsYRipEBT9L5UmUBJcwstVLW7Uj3h6xttDGSYhVeAABCEJj3C1BK8vtwoshRixJKaN-Rd7ReMGZvlfWucrIsSnR2iHQ.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/q-4NBy6_tWcus8hYT30ENmROHd9jxiJ0E70wjMeyhRgwBEmnDKHSafw5PRibAoT-lJ1mVOhMp3sx4PkILDGv1nw18yYDDQKnCgBusbn_ur8734l5DYykBZImBbYPGi6GEaM9Sm5BMsw3xUlN21o3IM68bTgKCEi9aBfFsg2ZKnhAZl23IrDvXf2BBNdA4BbCkI8dKFSKSvPu-zIYl1Yfx6JCK-EgHPh_Jy4DuQHjjRYcBDHaVmC9fXHsBzFZQLD8AqjPu-SSGbXVZ9OSmlizSIY-iTzAgtQUgK89nvLmvi7j1kC4OivEyzcmUyEHyZD7_HL_tV7N1e_y9h9k3tV-Gw.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@suspilnenews",
+          "source_url": "https://t.me/suspilnenews/80523",
+          "raw_text": "«Нас з кожним днем стає все менше. Ми просто боїмося, чесно кажучи. Нам хочеться дарувати людям свято! Але нас лишають цієї можливості...»\n, — розповіла майстриня Любов, яка торгує в'язаними речами, виробами з бісеру та печивом на майдані Митців у Запоріжжі.\n\n\n\n\nСьогодні військові РФ вдарили дроном «Молнія» по майдану, де закінчилася акція на підтримку полонених. Поранення дістали шестеро людей, серед них – дворічна дівчинка та немовля\n\n\n\n\nЩо розповіли очевидці — читайте у \nматеріалі\n.",
+          "published_at": "2026-12-05T17:12:46+00:00"
+        },
+        {
+          "source_name": "@EurointegrationComUa",
+          "source_url": "https://t.me/EurointegrationComUA/24157",
+          "raw_text": "Глава МЗС Естонії назвав жахливим удар РФ по людях біля ялинки в Запоріжжі\n\n\n\n\nМіністр закордонних справ Естонії Маргус Тсахкна засудив російський удар по людях, які зібрались біля різдвяної ялинки у Запоріжжі, назвавши його жахливим.\n\n\n\n\nНовина за посиланням: \nhttps://www.eurointegration.com.ua/news/2026/12/5/7251476/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+          "published_at": "2026-12-05T14:26:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss__news_articles_cv8e0507432jo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T21:48:29+00:00",
+      "raw_text": "US military executes Fort Hood attacker by firing squad\n\nThe execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The US military carried out its first execution since 1961, executing the Fort Hood attacker by firing squad. The event followed a years-long legal battle.",
+      "category": "Світ",
+      "tags": [
+        "USA",
+        "military",
+        "execution"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_80549",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80549",
+      "published_at": "2026-12-05T21:43:23+00:00",
+      "raw_text": "Безкоштовний комунальний транспорт з 15 грудня фінансуватимуть держава та міжнародні партнери. Але точні обсяги фінансування й перелік маршрутів ще узгоджують. Про це журналістам розповів радник президента Литвин.  За його словами, уряд узяв на це кілька днів…",
+      "title": "Фінансування безкоштовного транспорту з 15 грудня",
+      "summary": "Держава та міжнародні партнери планують фінансувати безкоштовний комунальний транспорт з 15 грудня. Наразі триває узгодження обсягів фінансування та переліку маршрутів.",
+      "category": "Місто",
+      "tags": [
+        "транспорт",
+        "фінансування"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_92136",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92136",
+      "published_at": "2026-12-05T21:42:37+00:00",
+      "raw_text": "🤬\n росіяни атакували житловий квартал Запоріжжя. Відомо про 19 поранених, серед них — троє дітей\n\n\n\n\nФото: Запорізька ОВА\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Атака на житловий квартал Запоріжжя: 19 поранених",
+      "summary": "Російські війська завдали удару по житловому кварталу Запоріжжя. Унаслідок атаки постраждали 19 людей, серед яких троє дітей.",
+      "category": "Війна",
+      "tags": [
+        "Запоріжжя",
+        "обстріл",
+        "поранені"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/uZVlsi-pvun1yKsOuAlY7S39vC6TPHswU9ElRi4O_AJ0ri1b-8AwNVYNZWiJ1VbN3WOrKk9RdWZCdEE883bj227JBFwaWYKKL8sRl15XrLN3qxrCUM0K9tAzvDi1D2dFySE2GQ14khPmnmOiryNhVrhu7Zt2XDbnblxAPSiIVp0w8xhjloBXDJePPjxnGwCsaw89hbui0LwZWgAX6VtKx3qh11seJ00kyww4RGlxBDm7vsbapP9c0NqlgGs0LD_ZyuaYGJx4INnBDO3K0KUpOTMnrwk1WdAJ3NAvMy1B2SlEXtEjbzlqLcVQ3QXsucYVrAWhR_EMQejpKn6Fr8NHRA.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/mksJkqGUTc-tUxgrX7AUPNFH6UDOOSZuCZ4HGyoHxuIKSio2IUQMGRv7lnH3RKpw1VA-mCmdQSUEoKxSevkUFJgDZVtsbesHEUhKv22xpxqc6fXrnNKJ7DgBJXAAct74_WwGXbO50s2Yqr4_CTNsHFC_8teA3A-948Z0FN4QSc_TgEMoGguloqLqRuGyUa_NaYAFK5m5VgtWf6a50hi94Y-yWkDBhTJG7P_-ToZOdq1jyXULLzqWzz7FhafRf1Nahm0aS-UeXBzCYVeFLDPqrJF_HusaES95sV6UQnNMzaXwdLP9uOHYc1pz3jf_VonYnVrHKPd5AVZdSCMJ4vDwxw.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/OVEs-v2uAyPPotnfAWYHuKq3X3JBDMuONgIPbVMpaIz5owiqQyYIBBgN2a7lFxQweo9PJ553VSnWNeYblf7DaUMbjlzMUpp2thLMDvy667NtW3F9wt0wyBxZGYwjfHw8J0fjBIrcZh5O09_8csxtL-oxLZDiSnG6q-0pW3O8ilzbkvJnW0RUDewiZgl3pctJ6oh7V3Q2z0TuTOifmABSEHnaLeV5bA93M3OXDG7ZdzCUvkl5zHSEHHxnTELr1V6gkeuRox77d_pucpEZjA7utlrztPACmR07AMrtjMqW_syDAl4f3OvjqflDT5fMrknyRXKGOu9YO3BqWdGwbZIEpQ.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/l4MNaDu0vDtYStgq1279QIQmaHaBT8_ZWHgfgFJwnbUASOQPaVd7Sw8_QKzC8G0FaKl0B4lNyCRx7I9FN2G06Mj8qqg_O5Ik4YimU0lXavFrkt32OM31Dgwgd7j0RrAgxuqKUe_S6S3lDv2Uy3Fm520GpdoNwnIOSUKkl17dDKC0KcxrmgFCpBkIlh61cKtXsFlkEJ4IkW6DwndayiiLw6OLMmmZj6bmKQXTxK7EDXmAEvePxd_0ze_nDqVFRjPJFiiSJ3wtqiwa4pT6cGE4mEdBvXDKM530boqOJe5_aSbJk0C8kVEvQCs2WyhS8iB7BWbG7OGA0FF8MY2PC_f8_A.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/rRP3ryngPs3IdldtuoR5jnFSeFhZIx82012v_NwHJQiMi-h43Iacu12lP4-wI4tpJwt_FN4DGhE_G_aFzjMSmHwjzan4uwSTAQ8vTCiuJNL1BeQXT5oy0V-LhauiarU8g6cYfFU4Q94ngld04-jCJjaIuYqjWpYTqufdnG9IH13uUa5qjSwmtOY-8USQYJCkPTR3RXN1Lkw_39nn-am8Fsw7tmhsH84MDNJ1wC74cTDbSk857nUGl-r3rBnvq8LaOAXsYcr3n2yoWE5JpP0FHGJJ_WUPYbz7-0gpCEWToG9v6h0F3jOnD9_nHWo34jSivfMvjQYmt-kQM4Qjqcaa5g.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/idJBzTS1ClXl3W03X5ioUUCwjo4kJDWQ0MuwpzPXHUHkLoa-IjpQ2F-HmqGK_waDX8jyXV2CPs5DP8B5PkK_sAC2IG0bFG6x8Fm0ahzqmTXgMK7qk8PtQkLZ1z-31IVcKuUl_STYCNS5Lraa6raMY9TAnzq0v4GFThAK9KWNOKaie8T3EbS9UKgGSn9N9aOr8OlB8PKszXkfG74m0jncLbPTr7tv7ITXoJac5IYVRluvqk9JwuttnhghmxZIYS_khS_Cc_uP4YOoZaivOM7_fqK2kXolAyjQIQc-Ck_MC0MXvMN2j7-AOj_EFgKfD7OTeZqUltw13zSOt8MEiCWTxA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@suspilnenews",
+          "source_url": "https://t.me/suspilnenews/80548",
+          "raw_text": "Попередньо, семеро людей поранені внаслідок масованої авіаатаки на Запоріжжя. Серед них — шестирічна дитина, повідомив т.в.о. очільника ОВА Михайло Семікін  Медики надають пораненим необхідну допомогу. Інформація щодо наслідків атаки уточнюється.  Фото: Телеграм/ЗОВА",
+          "published_at": "2026-12-05T21:16:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "truexanewsua_150066",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150066",
+      "published_at": "2026-12-05T21:37:32+00:00",
+      "raw_text": "Тисячі людей, десятки тисяч будуть розброньовані. Сотні і тисячі підприємств втратять критичність, \n— прем'єр Корецький.\n\n\n\n\n«Потрібно дати належну оцінку тому, що є критичним, а що ні».\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Заява прем'єра Корецького про бронь та критичність підприємств",
+      "summary": "Прем'єр Корецький заявив про ризики розбронювання тисяч людей та втрати критичності сотнями підприємств. Він наголосив на необхідності належної оцінки критеріїв важливості.",
+      "category": "Економіка",
+      "tags": [
+        "мобілізація",
+        "бронь",
+        "економіка"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/cHkKK6IvQzuXoFMFKHbL16sd29CTFof1rw97Vokvu1ifvj6mqj0RaPid0DWpt_cM4a5VVl9whz3D-hSX8B9nM3aQG0HtZhY1ya2HkRD0HGjSF3cYg-on7LvXnF42CLmvp4FQ72jQZU5QnZ85JzAWCms3sy4fAvZ8DEXS4-FJZlE3WAnc-112xfPRW22QTHlmcmazA-g3_zleDeUHfnJf0n80pS7ltYn-TbTrayL_-jpHhCHjiOc3XlLRRK1N3QHeVLd_50VT-iYp3Z_CeV6f10AL01W8wD9kU1BKZeRhklRW4m6-e3zVedBI2j_ntQe5lJLW262pcPFq2gIHs19Kgg.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_62150",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/62150",
+      "published_at": "2026-12-05T21:27:06+00:00",
+      "raw_text": "⚠️\nДТП в Крюкові на спуску з моста. Тимчасово рух ускладнений.",
+      "title": "ДТП у Крюкові на спуску з моста",
+      "summary": "У Крюкові сталася дорожньо-транспортна пригода на спуску з моста. Рух транспорту на цій ділянці тимчасово ускладнений.",
+      "category": "Місто",
+      "tags": [
+        "ДТП",
+        "Крюків",
+        "дорога",
+        "рух"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/N6X9vhhCEdkSf2GS1HCp2BKVOZha_mWEA-L7eYQoH5A1UaG2MxchEGhZgFuT0vHQMFY__WYS337Vri5_H3QNQr2tCg7myOkxCZnTYFhkXCUP7rrCgh10WHQaf4gTrocNNNSW7QgXkb2fhK34O2M8KaTOo8bOMgk4qiezGg47wDL1AcJjI3Vae_R1iPEgpC8St5EjQU-EJUOVXljssw8VzBP-fj116KWcXiUMACFOCvspU9c0FtawVKyMOHhgIylGwWdopXyCSq2Clr-fqVVlzwPBg3BcR_q0WPoB1JyYrnFYSCIlptQrA5NT1ssBglra151nReSHJXb0Q9QNvca80w.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105014",
+          "raw_text": "ДТП в Крюкові на спуску з моста. Тимчасово рух ускладнений. \n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
+          "published_at": "2026-12-05T21:12:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hromadske_ua_92135",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92135",
+      "published_at": "2026-12-05T21:00:57+00:00",
+      "raw_text": "🤯\n На журналісток «Слідства.Інфо» напали у передмісті Відня. У редакції кажуть, що до цього можуть бути причетні представники української опозиції, які перебувають за кордоном.\n\n\n\n\nПро це\n \nповідомила Анна Бабінець, керівниця агенції журналістських розслідувань «Слідство.Інфо».\n\n\n\n\nЗа її словами, журналісти отримали інформацію про те, що поблизу Відня відбуватися «таємне збіговисько втікачів-українців під прапором “Партії миру”». Зокрема, у заході мали брати участь колишній голова Конституційного суду Олександр Тупицький, колишні народні депутати Ігор Мосійчук та Владислав Новинський, а також ексгенпрокурор Руслан Кравченко.\n\n\n\n\nЩо там відбулося — читайте у \nновині\n\n\n\n\nФото: Anna Babinets﻿ / Facebook\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Напад на журналісток «Слідства.Інфо» у Відні",
+      "summary": "У передмісті Відня скоєно напад на журналісток «Слідства.Інфо», які стежили за зібранням українських колишніх посадовців. У редакції підозрюють причетність осіб із цього заходу.",
+      "category": "Політика",
+      "tags": [
+        "Слідство.Інфо",
+        "Відень",
+        "напад"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/TnAkaYk2gMl94faizHbRamqsky710RL3bbBQXZHbiPegMo9t2kISXEmTNnW25LNR68WY8vgKxn2dBVe8NrTD6bIE5CPWQecWf0aHompKVyagg22JtbbqSOPqTJKVBX8JJh4c_4bk9Tn5mUJ37ZSYw0MnHEyUVdEx4FK-VDaLTe7wKmBL6MzVLtxFnLnAZQU-BxRLHtl05QM-s5sVozmrBjDtR2WGFz6C_8Ybi3e5_TGtevUd4Ayi_42L5PDsxzmEf27_VVM7lQVnfAjT04mKVoBpZiqPQ-_grzQjFn3ekjD6Jwt0br8EcVjIXKvomPb_YQ7upj3moSkrlYmoRv76WA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@suspilnenews",
+          "source_url": "https://t.me/suspilnenews/80545",
+          "raw_text": "«Слідство.Інфо» заявляє про \nнапад\n на своїх журналісток у Австрії, про це повідомила керівниця видання Бабінець.\n\n\n\n\nМедійниці висвітлювали закриту зустріч, серед анонсованих учасників на ній були Новинський, Кравченко, Тупицький і Мосійчук. \n\n\n\n\nЗа словами Бабінець, вони агресивно відреагували на запитання журналісток. Коли ті намагалися вийти з готелю, ймовірно озброєна охорона перекрила їм вихід.\n\n\n\n\nОдна з журналісток сховалася у вбиральні. Чоловік, який її переслідував, виламав двері й намагався відібрати телефон. Після виклику поліції він утік. Медійниці звернулися до посольства. Редакція готує матеріал до публікації.\n\n\n\n\nФото: Facebook/Anna Babinets",
+          "published_at": "2026-12-05T20:53:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss__news_articles_ckreg03197ygo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T20:56:26+00:00",
+      "raw_text": "OpenAI and Anthropic say their discovery prompted US encryption warning\n\nThe two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "title": "OpenAI та Anthropic виявили вразливості в системах безпеки",
+      "summary": "Компанії OpenAI та Anthropic заявили, що виявили слабкі місця в системах безпеки та повідомили про це Агентство національної безпеки США. Це спонукало американську владу до попередження про загрозу шифруванню.",
+      "category": "Технології",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "кібербезпека",
+        "США"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+          "raw_text": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk\n\nAnthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.",
+          "published_at": "2026-12-05T17:38:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hromadske_ua_92134",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92134",
+      "published_at": "2026-12-05T20:39:49+00:00",
+      "raw_text": "Україна досі \nне отримала\n запрошення на G20, росіяни вдарили по людях у Запоріжжі, а на ЗАЕС оголосили перемирʼя — \n#важливезадень\n\n\n\n\n🔸\n Удень росіяни \nвдарили\n дроном по людях на майдані Митців у Запоріжжі, прямо поблизу ялинки. Унаслідок атаки пʼятеро людей постраждали \n\n\n\n\n🔸\n В українському посольстві у Вашингтоні \nповідомили\n виданню «Голос Америки», що цьогоріч Україну не запрошували як гостя на саміт «Великої двадцятки» (G20) у Маямі, що відбудеться 14–15 грудня \n\n\n\n\n🔸\n МАГАТЕ \nповідомило\n про початок девʼятого локального перемирʼя навколо Запорізької АЕС, мета якого — ремонт лінії електропередачі «Феросплавна-1» \n\n\n\n\n🔸\n За затримкою постачання ракет до систем протиповітряної оборони Patriot, які Україні обіцяли ще до жовтня, \nможе\n стояти міністр оборони США Піт Гегсет \n—\n NBC \n\n\n\n\n🔸\n У Києві \nпопрощались\n з архітекторкою Дариною Недозим та її 16-річною донькою Русланою Залізняк. Вони загинули 2 грудня під час російської атаки на столицю \n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Головні події дня: удари по Запоріжжю, G20 та ситуація на ЗАЕС",
+      "summary": "Україна не отримала запрошення на саміт G20 у США. Тим часом окупанти завдали удару по Запоріжжю, а на ЗАЕС оголосили локальне перемир'я для ремонту ЛЕП.",
+      "category": "Україна",
+      "tags": [
+        "підсумки дня",
+        "Запоріжжя",
+        "G20",
+        "ЗАЕС",
+        "ППО"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/HACehsAYqoKnP3l2Bm55s3gmUTclfkgkZCoK9_AV1tgtQzABdTgmyb99r9_-iVevf_eOoDEY6Bb4KxGGHVecCjM1v6XDNnAoRsKtNFPeafeWC-IjLqrtUNMAHNXNoR-UyS9T0k9ZV9AEFa3eD65S0QhyXHQY-7IWhxUDTrVxr5y_bCuKVH3XZCO-W0H5vVghi8lNzdis0ZtIhyBXBM16stsLT2kmrFsfDnNu_oOj8lktZqdaOtnlYrhg1rI9YFAEQ138w6BeR3ZTu6jYB-gf9U9ww5-Ko9aiMzFeZRxbrcPTFgypX2OZDf8WuK5Y8adrXzDfDM_aC33a3Nwstxp1vQ.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "holosameryky_22872",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/22872",
+      "published_at": "2026-12-05T20:03:23+00:00",
+      "raw_text": "«\nБагато хто з вас чув про „золоту годину“.\n \n\n\n\n\nЙдеться про те, що якщо протягом години не вдається вивести постраждалого, наприклад, людину, яка потрапила в ДТП, зі стану шоку, ймовірність її смерті зростає в геометричній прогресії.\n\n\n\n\nНа більшій частині території східної України\n це вже неможливо\n», – розповів на слуханні Джеффрі Янг, почесний професор хірургії Університету Вірджинії, який проводив навчання для українських медиків.\n\n\n\n\nЧотири роки повномасштабної війни поставили систему військової медицини України на межу її можливостей\n, а зміна озброєнь і характеру бойових дій робить порятунок поранених бійців і цивільних складнішим і небезпечнішим, ніж будь-коли.\n\n\n\n\nПро це розповіли американські та українські фахівці з тактичної медицини на слуханнях в Конгресі США\n, організованих американською Гельсінською комісією 3 грудня у Вашингтоні.\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
+      "title": "Слухання в Конгресі США щодо військової медицини України",
+      "summary": "Американські та українські фахівці з тактичної медицини виступили на слуханнях у Конгресі США. Вони обговорили виклики для української військової медицини на тлі триваючої війни.",
+      "category": "Світ",
+      "tags": [
+        "США",
+        "медицина",
+        "війна"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/g9i4cqZ8XFbnAcHzY1NqijxiltQ-49fSk5yuu9k56AkabcA0yie07AXUBQyI4i_T-DfgwhYlfudrn-8CvAPunNSKf95PNfnpZ8u2r1QAPNtMKU6JtXuIXjW6mSQN8cDXJptaztSWeoNyHqbfgFCCSS3Cb1Z863qZkvc7zE0USGlKY7-kWaaOncOip9w042OSuVgodTaeEq-PUs0_fnCKMM_OEmMtp1gm7Bv1sCSLB67GsSBekxw9FPksJJOdHyleev13tfKxN6KD99mVaMeD0PVIYjO07xm2i3jZCvZanN08Q23GlTNkJD1sBDkq_Nfon2oFRQD2YtEKlj46CWT70g.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150064",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150064",
+      "published_at": "2026-12-05T20:02:28+00:00",
+      "raw_text": "🤯\n Зруйнована багатоповерхівка у Запоріжжі після серії вибухів.\n Попередньо, під завалами можуть перебувати люди.\n\n\n\n\n🎥\nПряме включення з\n \nмісця\n \nподій\n \n– \nhttps://t.me/+8y-3L3Do10xiNzgy",
+      "title": "Зруйновано багатоповерхівку у Запоріжжі",
+      "summary": "У Запоріжжі внаслідок серії вибухів зруйновано багатоповерхівку. Попередньо, під завалами можуть перебувати люди.",
+      "category": "Надзвичайні події",
+      "tags": [
+        "Запоріжжя",
+        "вибухи",
+        "руйнування"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/q8F63Hn2ulvNRE-Leaf3iFpwlZDqmNU9ReaZh6wsWtuO4crApdJaUSJmn98FSK7JRmQjYZ8bNKBnZ33GdYesB_z5CFdzjQjpJ-a4tvM1FUhff95wt59-dn14uRwzGsyl3KLtBdYdcDXfYfg_Uasjw_M4d3m3pj2FkvJMNh1MTxbhVQOTDZmCRSGSEDqHeVphhL_AUnZf5BLZht5mAqX4FcI-QV42Gt8AzYJQ1xeh82fJ8_biwLxQv2icdE1hOHKFxMl_Vz-IugsnHX10OzZ-UeqMim_c_LDkdgRLwGuilbInXKIeERWQeFUZgF6qYUp_FHkkTbJ_dLR2gdFx2OPpWQ.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_92133",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92133",
+      "published_at": "2026-12-05T19:45:03+00:00",
+      "raw_text": "🇺🇸\n У США\n стратили \nколишнього майора армії США Нідала Хасана, який у 2009 році убив 13 військових на базі Форт-Гуд у Техасі. Це перша військова страта у країні із 1961 року.\n\n\n\n\nПід час страти були присутні деякі з тих, хто вижив після злочину Хасана, члени сімей загиблих, а також представники медіа Fox News та агентства Reuters\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "У США стратили колишнього майора армії за масове вбивство",
+      "summary": "У США стратили колишнього майора Нідала Хасана, який у 2009 році вбив 13 військових у Техасі. Це перша військова страта в країні з 1961 року.",
+      "category": "Світ",
+      "tags": [
+        "США",
+        "страта",
+        "суд"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/BpLAEStB-EbrluF3IMD88USHZYECOTxFnk0wO0jbdZEQMHofRPnsZH9JQWV376CrKteitOYF9E6ga3-ulcll6HbFJSQvfQJKns0-oaabN6y5Kz910skvFjsCKNzAIc6dIwd3PVSmDdAKhMXPzDAkzJYEyXuOFMVbUiA1QPXkjylwiGD06-1oQRb4LXFuowtpVPXrYDaJtIQdlAh51Kw20CLeFBJWVcntxNmFpywsk9P45VFDl7sSppNqxNOpH0AfUbg0snu4f8w6JSx2J-1HyftK9am6lH30IjoSga21Hd9znQkUMvPJKSXWAo9T4uPeh101dBPVsyf66yR4OSfE8w.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150063",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150063",
+      "published_at": "2026-12-05T19:41:40+00:00",
+      "raw_text": "Вантажівка Coca-Cola зʼявилася на ВДНГ у Києві \n👀\n\n\n\n\nРепост друзям нову локацію для фото!\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Вантажівка Coca-Cola зʼявилася на ВДНГ у Києві",
+      "summary": "На території ВДНГ у Києві помітили святкову вантажівку Coca-Cola. Локація стала новим місцем для тематичних фото.",
+      "category": "Місто",
+      "tags": [
+        "Київ",
+        "ВДНГ",
+        "Coca-Cola"
+      ],
+      "importance": 1,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/EUbt2okWRi1dEbMgQ_wHBrVfZz3bzwoIxB1a35587bcnHta2WSbp4rN1bk4vl1Af3o5mqIPQo5mFs2YVmmtRxr80t8Ub56wfqH1VK3RdNEhu63CXLhDS59WF7L3sj-p7GIy5DLsXjnbtxwdSG3DkmiBaclvc1BHoROzjaABdDrVoyxJW-wFrixs0i-QmcrYuSb_TGcVIgiUhXXdm1kX5ZiUMlg6LRyTr3dTqfPjJmc10GUMqlE0zLA24-Yz0ZhJVSQCplWwqwnxH9y9VgJTBXRlFf-omaAUDB7Qoz706pYqeNvhI8g2BLNABwAPH-KCrn_bD0STg65l_PzHICK4D4w.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150062",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150062",
+      "published_at": "2026-12-05T19:35:23+00:00",
+      "raw_text": "«Я їхній найбільший союзник в антикорупційній роботі, і зроблю все для того, аби в них все вдалося», — \nГетманцев закликав не дати втягнути НАБУ та САП у політику.\n\n\n\n\nВ інтерв’ю BBC Україна Данило Гетманцев наголосив, що підтримує роботу антикорупційних органів, однак вважає неприпустимим їх використання в політичній боротьбі.\n\n\n\n\n«Антикорупційні органи не можуть займатися політикою... Нехай займаються антикорупційними розслідуваннями. Я найбільший союзник їх в цій роботі», — заявив голова фінансового комітету.\n\n\n\n\nНа підтвердження своєї позиції Гетманцев нагадав про викриття корупційних схем в енергетиці, на гральному, тютюновому та паливному ринках.\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Гетманцев закликав не втягувати НАБУ та САП у політику",
+      "summary": "Голова фінансового комітету Данило Гетманцев заявив в інтерв'ю BBC Україна, що є союзником антикорупційних органів, але виступає проти їх участі у політичній боротьбі. Він також нагадав про розслідування в енергетиці та інших ринках.",
+      "category": "Політика",
+      "tags": [
+        "Гетманцев",
+        "НАБУ",
+        "САП",
+        "корупція"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/1daf38773c.mp4?token=U-rpheO1lfbXidd5taRAZaHqs-S3sCk6cIAoQUjvTHe94o9p90XihBJzlbYEQQtsWw0wkGHAudWUnVAtBvLlAd6c5uW48FxDZg8TRvWNgoc0y54o1Ciaoifd0tUBtFLQGgdXx1u9x_ju9IVcaoXHdugD81kojTyg8K1h-9Q6GOnv5MbX2wS10GEe_1vOTtS2MYrv0jbuxN-HMsmhZ-C2Nr5S86MLA_c1DCm7KkQkkNjb9ZTdqcbLBxR4ApMX0mLsujtP7k6w6nFBcW0ZggMRfmp1qWU7NgHbHHvjHCHnFK-F9e_1nPWEjdvnnTBKXk4pqFMphU2hWJ2C_HCzoFX4rSn1iSN6pZkFFPgI3iYvO_dhx7SlF-7P7rY7SfQckA1h0I8Olcw49bf8UMarqqJfFfBHHL94FEUX0z9PA9eUknAEqGohLfyiLlGY0zEjlBCZtX_RnTUNGgFUFd0j6tDlKHpJAqXolTya5YrtE_57yickzb3ITFygM2y9LnOrrVnxGcW2pf3fU80Z0YmStpiGefknPTFITyN0AIwLxgvj37foaI569jYQ21u8EWBu-gs-agV-KDrNSYda7cXWOcneKtVchbYPwOpgClI0_3lkvmw6yuq6Eoo9iWI5s6UR_rkQpQrZ4IcV459c-0s05-08w1Vw--6PILoobeCrg4fSx30"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150061",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150061",
+      "published_at": "2026-12-05T19:26:59+00:00",
+      "raw_text": "❗️\nУряд планує залучати мобілізованих військових до роботи водіями автобусів у містах поблизу лінії фронту\n, — прем'єр. \n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Мобілізованих військових можуть залучити до водіння автобусів",
+      "summary": "Уряд планує залучати мобілізованих військовослужбовців до роботи водіями громадського транспорту у прифронтових містах. Про це повідомив прем'єр-міністр.",
+      "category": "Суспільство",
+      "tags": [
+        "уряд",
+        "мобілізація",
+        "транспорт",
+        "прифронтові міста"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
     {
       "id": "TheEconomistOfficial_32224",
       "source_name": "@theeconomistofficial",
@@ -285,57 +1068,6 @@
       "related_sources": []
     },
     {
-      "id": "rss_TPL1XPT96OSG00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
-      "published_at": "2026-12-05T17:38:22+00:00",
-      "raw_text": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk\n\nAnthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.",
-      "title": "Anthropic та OpenAI прискорять перехід на постквантове шифрування",
-      "summary": "Компанії Anthropic та OpenAI пообіцяли перевести свої системи на нові стандарти постквантової криптографії до середини 2027 року. Це рішення пов'язане з виявленням вразливостей у сучасних протоколах інтернет-безпеки.",
-      "category": "Технології",
-      "tags": [
-        "Anthropic",
-        "OpenAI",
-        "кібербезпека",
-        "шифрування"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TPL017KGIFPK00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
-      "published_at": "2026-12-05T17:27:40+00:00",
-      "raw_text": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets\n\nThe Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer systems and steal data at speeds that would be difficult for human operators to match.",
-      "title": "ФБР попередило про використання штучного інтелекту хакерами",
-      "summary": "Федеральне бюро розслідувань США заявило, що хакери все частіше використовують штучний інтелект для автоматизації кібератак проти урядових та приватних структур. Це дозволяє їм викрадати дані та сканувати системи набагато швидше.",
-      "category": "Безпека",
-      "tags": [
-        "ФБР",
-        "ШІ",
-        "кібератаки",
-        "США"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "BBC News",
-          "source_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "raw_text": "Keep AI under human control or risk extinction, Anthropic investor warns\n\nBillionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-          "published_at": "2026-12-05T10:59:40+00:00"
-        },
-        {
-          "source_name": "Bloomberg.com",
-          "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-05/how-ai-is-turning-sex-dolls-into-romantic-companions",
-          "raw_text": "How AI Is Turning Sex Dolls Into Romantic Companions\n\nNext-generation sex dolls may remake relationships. Plus: Trump’s AI rebrand has sparked a domain-name gold rush and Japan’s theaters are turning up the volume.",
-          "published_at": "2026-12-05T09:00:01+00:00"
-        }
-      ]
-    },
-    {
       "id": "TheEconomistOfficial_32220",
       "source_name": "@theeconomistofficial",
       "source_url": "https://t.me/TheEconomistOfficial/32220",
@@ -442,52 +1174,6 @@
           "source_url": "https://t.me/suspilnenews/80483",
           "raw_text": "🇵🇱\n У Польщі \nзупиняли\n роботу двох аеропортів через атаку Росії на Україну вночі. Йдеться про аеропорти у Любліні та Жешуві, повідомила польська агенція з аеронавігаційного обслуговування. Там зазначили, що ці дії мали «превентивний характер».",
           "published_at": "2026-12-05T09:07:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "suspilnenews_80523",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80523",
-      "published_at": "2026-12-05T17:12:46+00:00",
-      "raw_text": "«Нас з кожним днем стає все менше. Ми просто боїмося, чесно кажучи. Нам хочеться дарувати людям свято! Але нас лишають цієї можливості...»\n, — розповіла майстриня Любов, яка торгує в'язаними речами, виробами з бісеру та печивом на майдані Митців у Запоріжжі.\n\n\n\n\nСьогодні військові РФ вдарили дроном «Молнія» по майдану, де закінчилася акція на підтримку полонених. Поранення дістали шестеро людей, серед них – дворічна дівчинка та немовля\n\n\n\n\nЩо розповіли очевидці — читайте у \nматеріалі\n.",
-      "title": "Удар дроном по Запоріжжю: шестеро поранених, серед них діти",
-      "summary": "Військові РФ вдарили дроном «Молнія» по майдану Митців у Запоріжжі після акції на підтримку полонених. Поранення дістали шестеро людей, зокрема дворічна дівчинка та немовля.",
-      "category": "Війна",
-      "tags": [
-        "Запоріжжя",
-        "обстріл",
-        "поранені"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/twqpYD2RR1lFrCQQ1_Ai75au1HstRat9A1lrsFDnK-iVVdO2F0-OiEz0ZVj-PWCgy6AjEfcNmDDbDv1T2oKQdScXCxfcaGhf4t9tv8L0qVqqbywDV_2yh7koWbqigkQzSZw3m1dPfd0s8V0qbRzQ5C8Pwt7Y-DNLFe-lGN_3-SMO8B0c5kfN5auIhPOB8HE9820cap9CBO0Cv92xRSFTTxXurG4haRgz9vHbS4zCqzisJCyaDIXb3Q4aPMI6r-NuQvqXm90WHk8U-oTBgBCGhpjBYOME4Dt5-fncqOGZl4ArlFkUtZiChqlAbJ793OHBoK3TMJ9K1UdkpgyFiTTMiw.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/GFrIoIDszFSovlPepshD1Y5p4RYwJ9TyFaVmQNFZ9O67v34hhXPA59zPKcxtruOrG6JtvVPCFQLndRcTr--xki9NkEQlUeJkVTxfPEIDuGJC3dnGjM0DbawDwWTlcM6IOF5F50JoPaxe3PrqT81TwT4CsYuijImtIPNMvsD1EoyHQ_fKwr-d4jjE8y2swp60EIFJw6PK8Gap-70XMrHQrOpjmgRUM5ElH_mnL_QuBIfsGP4SpxME1r_rfOvo3q9Er-5ET3MKh2l95Q7veX4yE2GP5NWkDYz5VLL5jShpwgZ9F_YwJB7DBYE-sJJyfdF0LRSb9QxQirEhn6aT9tCvVw.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/eUNLniFD6-LQnrCqbHOXiLF5zK8A1IZKBGZIi6gADQPvDUXldk2h98cO0Kqb6poSHjO6tVICbwZdAAh7b-IegfKRgRdXOpRt6DyFsrr41nZI7xzJvDAijV3RA8WzHIVS2MeDFPsx8Vhx14Slf5Llq1x_CLkajHfDYUA-4sUBKen5vIxZeVbZ4xEkTGl8oOz31MyFIaPdsrRzuW5RBQbjWRKBcGtx4IN_K9eQv0_gViMs5xa_aFtEQwZqQAz0Ku5Yv76zqk6MsLjnVThNgqgxxjWtES5sJl8zBQwoAG6--xZcKj5OMg_UTU7SC2Fpev_vMlrrrYbHpOkYlu3Qx0vChA.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/WmyVAlzrBYcQ45kKuNk473gd1uxZyZiK8Uu7PrUiUdGP-3Sf0008YiktAp3fKgnEjZlp_LzlZUe-IlUX5RYPqJ6pLlg7jaGpgFZ3PxpgM8VJtDZwSBl7-huEARphXu71p6BPj3zgDYkgpYolRxPJdWk5oAgfV0262-4lUGgmE5EjPh9SY7Wj5U2r7wsxunfcBSZk_KhyQpPv1w2fm2gSVHyGullkI7P-pWE0sQUKsj9Hmc0Y-Z0Xpdu_KGVNsYRipEBT9L5UmUBJcwstVLW7Uj3h6xttDGSYhVeAABCEJj3C1BK8vtwoshRixJKaN-Rd7ReMGZvlfWucrIsSnR2iHQ.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/q-4NBy6_tWcus8hYT30ENmROHd9jxiJ0E70wjMeyhRgwBEmnDKHSafw5PRibAoT-lJ1mVOhMp3sx4PkILDGv1nw18yYDDQKnCgBusbn_ur8734l5DYykBZImBbYPGi6GEaM9Sm5BMsw3xUlN21o3IM68bTgKCEi9aBfFsg2ZKnhAZl23IrDvXf2BBNdA4BbCkI8dKFSKSvPu-zIYl1Yfx6JCK-EgHPh_Jy4DuQHjjRYcBDHaVmC9fXHsBzFZQLD8AqjPu-SSGbXVZ9OSmlizSIY-iTzAgtQUgK89nvLmvi7j1kC4OivEyzcmUyEHyZD7_HL_tV7N1e_y9h9k3tV-Gw.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@EurointegrationComUa",
-          "source_url": "https://t.me/EurointegrationComUA/24157",
-          "raw_text": "Глава МЗС Естонії назвав жахливим удар РФ по людях біля ялинки в Запоріжжі\n\n\n\n\nМіністр закордонних справ Естонії Маргус Тсахкна засудив російський удар по людях, які зібрались біля різдвяної ялинки у Запоріжжі, назвавши його жахливим.\n\n\n\n\nНовина за посиланням: \nhttps://www.eurointegration.com.ua/news/2026/12/5/7251476/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-          "published_at": "2026-12-05T14:26:06+00:00"
         }
       ]
     },
@@ -844,78 +1530,6 @@
       "related_sources": []
     },
     {
-      "id": "sirena_kremenchuk_14554",
-      "source_name": "@sirena_kremenchuk",
-      "source_url": "https://t.me/sirena_kremenchuk/14554",
-      "published_at": "2026-12-05T13:26:32+00:00",
-      "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-      "title": "Відбій повітряної тривоги в Кременчуцькому районі",
-      "summary": "У Кременчуцькому районі завершилася повітряна тривога. Ситуація стабілізувалася.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "Кременчуцький район",
-        "відбій"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/bdZX_mChMbMJg6oziG54ShFj8fNuFrGap06ehLZ1ID7PEibrIPl3D4UECLfPvJKo0Xhb-3_uMN0qENQDq8g9gmxPLLYNTFxp6-ek_GmTGrQNbEeGD_pJXGagAGcjsTrbO2rd-txvfipjIXGDOQqF87OCflj4LR2z1a_g7u7NNms1z5Z138XzOLg2CQzYY-swVRHgJgBPS5LRdnIFwRD5o3DU1CPbsesSLliVCEA3ajOcfhHS-7Woxpv-C_iQZKDEqnq7hg7cqq-R85udnL2bXb3ZTmeotdYUK3Z88jH9mwmlB-Zb6bldyDd3JS7vRDkW-vxWXU37ka-TJ7FjrlwUAQ.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/62143",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-05T13:26:30+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105003",
-          "raw_text": "🟢\n Відбій повітряної тривоги!",
-          "published_at": "2026-12-05T13:26:30+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14553",
-          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-          "published_at": "2026-12-05T12:58:15+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14552",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-05T12:00:08+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14551",
-          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-          "published_at": "2026-12-05T11:59:22+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14550",
-          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-          "published_at": "2026-12-05T11:39:38+00:00"
-        },
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/62121",
-          "raw_text": "🚔\n \nУ Кременчуцькому районі в ДТП загинув чоловік\n\n\n\n\nДТП сталася 5 грудня близько 05:30 години у с.Піщане.\n\n\n\n\n▪️\n За попередньою інформацією слідства, 66-річний місцевий житель керуючи автомобілем ВАЗ не впорався з керуванням та зіткнувся з бетонною опорою на узбіччі.\n\n\n\n\n▪️\n Унаслідок ДТП водій отримав тілесні ушкодження, від яких помер на місці. Для встановлення причини смерті чоловіка призначено судово-медичну експертизу.",
-          "published_at": "2026-12-05T08:50:42+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14546",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-05T07:24:49+00:00"
-        }
-      ]
-    },
-    {
       "id": "ok_kremen_62141",
       "source_name": "@ok_kremen",
       "source_url": "https://t.me/ok_kremen/62141",
@@ -967,36 +1581,6 @@
       "importance": 3,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_49963",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/49963",
-      "published_at": "2026-12-05T12:55:17+00:00",
-      "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 14:54 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Оновлення графіків відключень на Полтавщині",
-      "summary": "Компанія «Полтаваобленерго» оновила графіки погодинних відключень світла в регіоні. Зміни набули чинності сьогодні.",
-      "category": "Суспільство",
-      "tags": [
-        "світло",
-        "відключення",
-        "Полтавщина"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/EmMUmJ2eT52ICScoGNrOaMM9IsBLkU4YnD8TTOZJ1_5FLIBUH3sWPDrSKtJV8LfVTJ9Ndr89zHdF_vOm2JO9fARN1j9Bg4rgRm0BS2TVfJ5hH4on6zuWnlXsSizoW7lLr9v9t8klkMf_NQ5_kFTJOEU-itjtOIG562dXUCf-zKYZYTAeAv969ItUaMrh6oOKLvUlE_0kDYdo0hbwX_LDfLNCJR13_eTBU44is2mlsG2P14LpjCAV5lhi03w4GPc07MyY1Hh5N6NZP1y6O3O-zZeAz6dEgImhJ7n3Kf5HSXtuWG-Ku74qFIzW-Sqz1ru1OjAV65duo0EntfdEBXhM4g.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@kremenchugtruexa",
-          "source_url": "https://t.me/kremenchugtruexa/49942",
-          "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 09:19 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-          "published_at": "2026-12-05T07:20:18+00:00"
-        }
-      ]
     },
     {
       "id": "EurointegrationComUA_24156",
@@ -11391,692 +11975,6 @@
       "importance": 2,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80038",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80038",
-      "published_at": "2026-11-29T00:28:00+00:00",
-      "raw_text": "Армія РФ атакувала Одесу, внаслідок удару пошкоджений житловий будинок, повідомив очільник МВА Сергій Лисак.",
-      "title": "Армія РФ атакувала Одесу",
-      "summary": "Армія РФ здійснила атаку на Одесу. Внаслідок удару пошкоджено житловий будинок.",
-      "category": "Війна",
-      "tags": [
-        "Одеса",
-        "обстріл",
-        "пошкодження"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TP8MDCWWD62O00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
-      "published_at": "2026-11-29T00:22:24+00:00",
-      "raw_text": "Netanyahu's Offer, WPT: Iran Used Starlink in Attacks Against US\n\nSource: Bloomberg, 5:15",
-      "title": "Іран використовував термінали Starlink під час атак на США",
-      "summary": "За даними Bloomberg, Іран залучав супутниковий інтернет Starlink для здійснення атак. Про це також свідчать пропозиції Нетаньягу та матеріали WPT.",
-      "category": "Світ",
-      "tags": [
-        "Іран",
-        "США",
-        "Starlink",
-        "безпека"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "Bloomberg.com",
-          "source_url": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
-          "raw_text": "Netanyahu's Offer, WPT: Iran Used Starlink in Attacks Against US\n\nSource: Bloomberg, 5:02",
-          "published_at": "2026-11-28T21:39:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "kremenchugtruexa_49519",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/49519",
-      "published_at": "2026-11-29T00:06:17+00:00",
-      "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 02:05 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Оновлення графіків відключень світла на Полтавщині",
-      "summary": "Компанія «Полтаваобленерго» оновила графіки погодинних відключень електроенергії для області. Мешканців закликають стежити за актуальною інформацією.",
-      "category": "Суспільство",
-      "tags": [
-        "відключення світла",
-        "Полтаваобленерго",
-        "Полтавщина"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/O6DbvPIWv6RXSAZoBgO9-bY8v3JmuHi_PLj3VRXZBhe2Tb7f13y5WftrZrGbLk2bizR6Eq8ZocDj1JLz8s3C3qCZ3WTxGldGyWQAbdnhA-TREle0Kme9ju2D4lo7KyNcnvG5e7TANijhB73bQAUSXEUvmhUw0qFXVe3aL6zjyQqwIVyA-9tDz8TH5qkIxcpkY6jBmGOPEVBg7qYGw0Or3sxtxVn7_PalHFS-2wYQzjK5EduLAX114sqYmC-HlQUd-SratBM4u1BfxOvJXqUBfnk6p7uhIbJfBeRfw7Y8Ije22J2cJhYhO05s-IE-tepRQCcrCKi8Uq0R29aACxJe7A.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TP3C24T9NJLT00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "raw_text": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels\n\nEven in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
-      "title": "Різкий обвал фондового ринку Південної Кореї у 2026 році",
-      "summary": "Після стрімкого зростання на 116% корейський індекс Kospi зазнав безпрецедентного падіння протягом одного року. Це стало одним із найяскравіших прикладів волатильності на фондовому ринку.",
-      "category": "Економіка",
-      "tags": [
-        "ринок",
-        "Корея",
-        "фінанси"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TP8HMAT96OSH00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-      "published_at": "2026-11-28T23:40:22+00:00",
-      "raw_text": "Brazil’s Police Arrest Banker With Ties to Banco Master Case\n\nBrazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
-      "title": "Поліція Бразилії затримала колишнього партнера Banco Master",
-      "summary": "Федеральна поліція Бразилії заарештувала експартнера Banco Master SA в межах розслідування справи Compliance Zero. Інформацію підтверджено джерелами, знайомими з хід слідства.",
-      "category": "Світ",
-      "tags": [
-        "Бразилія",
-        "поліція",
-        "розслідування"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_49518",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/49518",
-      "published_at": "2026-11-28T22:32:45+00:00",
-      "raw_text": "Реактивний курсом на місто.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Рух реактивного снаряда в напрямку міста",
-      "summary": "Зафіксовано рух реактивного снаряда курсом на місто. Мешканців закликають перебувати в укриттях.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "обстріл",
-        "небезпека"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "ok_kremen_61718",
-      "source_name": "@ok_kremen",
-      "source_url": "https://t.me/ok_kremen/61718",
-      "published_at": "2026-11-28T22:30:21+00:00",
-      "raw_text": "Реактивний БпЛА на Кременчук зі сходу",
-      "title": "Загроза реактивного БпЛА",
-      "summary": "Зафіксовано рух реактивного безпілотного літального апарата у напрямку Кременчука зі східного напрямку.",
-      "category": "Безпека",
-      "tags": [
-        "БпЛА",
-        "Кременчук",
-        "загроза з повітря",
-        "обстріли"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31585",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31585",
-      "published_at": "2026-11-28T22:06:29+00:00",
-      "raw_text": "The risks of vaping may be worth the benefits \nhttps://t.co/5fzLwQlU9l\n — The Economist (\n@TheEconomist\n) \nNov 28, 2026",
-      "title": "Користь та ризики вейпінгу",
-      "summary": "Досліджується питання потенційних переваг вейпінгу порівняно з пов'язаними з ним ризиками для здоров'я. Медики аналізують доцільність використання електронних сигарет.",
-      "category": "Здоров'я",
-      "tags": [
-        "здоров'я",
-        "вейпінг",
-        "дослідження"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss__news_articles_cqm25dee40zxo_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T22:03:14+00:00",
-      "raw_text": "'No present quite like a book,' says Queen Camilla in open letter to nation\n\nThe Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
-      "title": "Королева Камілла написала відкритий лист про важливість читання",
-      "summary": "Королева Великої Британії закликала звернути увагу на проблему зниження інтересу до книг серед дітей. Вона наголосила на важливості читання та магії літератури для молодшого покоління.",
-      "category": "Культура",
-      "tags": [
-        "Велика Британія",
-        "Королева Камілла",
-        "книги"
-      ],
-      "importance": 1,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31584",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31584",
-      "published_at": "2026-11-28T21:46:17+00:00",
-      "raw_text": "Demand for the red metal looks poised to keep rising. At the same time, supply of quality ore is scarce. Yet prices have moved sideways or down for months. What is going on? \nhttps://t.co/YVCTi3aZLH\n — The Economist (\n@TheEconomist\n) \nNov 28, 2026",
-      "title": "Ситуація на ринку міді",
-      "summary": "Попит на мідь продовжує зростати на тлі дефіциту якісної руди. Проте ціни на метал тривалий час залишаються на одному рівні або знижуються.",
-      "category": "Економіка",
-      "tags": [
-        "економіка",
-        "мідь",
-        "ринок"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_91739",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91739",
-      "published_at": "2026-11-28T21:45:41+00:00",
-      "raw_text": "🚸\n \nросійські спецслужби \nзавербували\n 365 українських дітей для диверсій і терактів упродовж 2024–2026 років\n.\n\n\n\n\nНеповнолітні становлять 26,4% від загальної кількості завербованих. Найчастіше їх залучають до підпалів і злочинів із застосуванням вибухівки.\n\n\n\n\nДітей шукають через Telegram, соцмережі та онлайн-ігри, обіцяючи швидкий заробіток. Найвразливіші — ті, хто стикається з булінгом, сімейними конфліктами або браком уваги дорослих\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Спецслужби РФ завербували сотні українських дітей для диверсій",
-      "summary": "Протягом 2024–2026 років російські спецслужби завербували 365 українських дітей для диверсій і терактів. Неповнолітніх шукають через інтернет та обіцяють легкий заробіток, найчастіше залучаючи до підпалів.",
-      "category": "Безпека",
-      "tags": [
-        "Війна",
-        "Діти",
-        "Вербування",
-        "ФСБ"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31583",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31583",
-      "published_at": "2026-11-28T21:26:24+00:00",
-      "raw_text": "First the robots will learn how to load the dishwasher, and no one will complain. But as they conquer factories, hospitals and construction sites, the economic consequences will become truly profound \nhttps://t.co/WX3Por1pcV\n — The Economist (\n@TheEconomist\n) \nNov 28, 2026",
-      "title": "Вплив роботів на економіку",
-      "summary": "Роботи поступово завойовують заводи, лікарні та будівельні майданчики, що матиме глибокі економічні наслідки. Експерти аналізують майбутнє автоматизації праці.",
-      "category": "Технології",
-      "tags": [
-        "роботи",
-        "економіка",
-        "тетехнології"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss__news_articles_cmlyeqd14d7qo_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T21:22:56+00:00",
-      "raw_text": "DWP confirms cyber attack forced it to take pension and benefits systems offline\n\nWork and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
-      "title": "Кібератака зупинила системи виплат у Великій Британії",
-      "summary": "Міністерство праці та пенсій Великої Британії підтвердило, що кібератака змусила вимкнути пенсійні системи та системи соцвиплат. Терміни відновлення роботи сервісів наразі невідомі.",
-      "category": "Світ",
-      "tags": [
-        "Кібератака",
-        "Велика Британія",
-        "Технології"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31582",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31582",
-      "published_at": "2026-11-28T21:16:17+00:00",
-      "raw_text": "A lifetime of extreme exercise does seem to raise the risk of arrhythmia—and appears to cause plaques in your arteries. But worrying biomarkers do not always lead to so-called hard outcomes such as illness or death \nhttps://t.co/TbxCvGwVuf\n — The Economist (\n@TheEconomist\n) \nNov 28, 2026",
-      "title": "Вплив екстремальних навантажень на здоров'я",
-      "summary": "Дослідження показують, що тривалі екстремальні тренування можуть підвищувати ризик аритмії та появи бляшок в артеріях. Проте тривожні біомаркери не завжди призводять до важких захворювань чи смерті.",
-      "category": "Здоров'я",
-      "tags": [
-        "спорт",
-        "здоров'я",
-        "медицина"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_91738",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91738",
-      "published_at": "2026-11-28T21:11:54+00:00",
-      "raw_text": "📡\n \nУкраїна\n купить \nшведські мобільні\n \nрадари Giraffe 1X на €450 млн для посилення ППО\n.\n\n\n\n\nКомпанія Saab підписала контракт із Міноборони України. Постачання триватимуть протягом 2027 року. \n\n\n\n\nРадари здатні виявляти, відстежувати та класифікувати літаки, ракети, безпілотники й різні снаряди. Вони забезпечують круговий огляд повітряного простору на 360 градусів та оновлюють дані щосекунди навіть в умовах перешкод\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Україна придбає шведські радари Giraffe 1X для ППО",
-      "summary": "Міноборони України підписало контракт зі шведською компанією Saab на купівлю мобільних радарів Giraffe 1X вартістю 450 млн євро. Постачання обладнання заплановане на 2027 рік.",
-      "category": "Технології",
-      "tags": [
-        "ППО",
-        "Зброя",
-        "Міноборони",
-        "Saab"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss__news_articles_cmd7122nrnygo_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T21:06:28+00:00",
-      "raw_text": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first\n\nEisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
-      "title": "Нетаньягу запропонував уряд національної єдності з Ейзенкотом",
-      "summary": "Прем'єр-міністр Ізраїлю Беньямін Нетаньягу виступив з ініціативою створення уряду єдності. Опозиціонер Гаді Ейзенкотів відповів на пропозицію запрошенням до переговорів.",
-      "category": "Світ",
-      "tags": [
-        "Ізраїль",
-        "політика",
-        "уряд"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31581",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31581",
-      "published_at": "2026-11-28T21:06:10+00:00",
-      "raw_text": "Sales of servers from Mexico to America are now worth twice those of cars, trucks and car parts, which used to dominate cross-border trade. We explain what’s behind the change \nhttps://t.co/MecEGKlWJz\n — The Economist (\n@TheEconomist\n) \nNov 28, 2026",
-      "title": "Зміни в експорті з Мексики до США",
-      "summary": "Продажі серверів з Мексики до США за обсягами перевищили експорт автомобілів та вантажівок удвічі. Експерти пояснюють причини цієї трансформації транскордонної торгівлі.",
-      "category": "Економіка",
-      "tags": [
-        "США",
-        "Мексика",
-        "торгівля",
-        "економіка"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80036",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80036",
-      "published_at": "2026-11-28T21:04:32+00:00",
-      "raw_text": "🔹\n Внаслідок обстрілів Слов'янська та Краматорська на \nДонеччині\n поранені двоє людей.\n\n\n\n\n🔹\n На \nХарківщині\n постраждали семеро. Війська РФ били, зокрема, по Черкаській Лозовій, Харкову, Балаклії та селу Високому.\n\n\n\n\n🔹\n На \nХерсонщині\n постраждали двоє. Жінка постраждала через удар дрона по Білозерці, а в Благодатному чоловік підірвався на російській міні.\n\n\n\n\n🔹\n Війська РФ вдарили по Роменській громаді \nСумщини\n — був травмований чоловік.\n\n\n\n\n🔹\n На \nДніпропетровщині\n поранені семеро, серед них двоє 17-річних хлопців. Війська РФ, зокрема, обстріляли Кривий Ріг, Синельникове та райони області.",
-      "title": "Наслідки обстрілів у регіонах України",
-      "summary": "Внаслідок російських обстрілів у Слов'янську та Краматорську на Донеччині поранені двоє людей. Також постраждалі зафіксовані на Харківщині, Херсонщині, Сумщині та Дніпропетровщині.",
-      "category": "Війна",
-      "tags": [
-        "обстріли",
-        "поранені",
-        "Донеччина",
-        "Харківщина",
-        "Херсонщина"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TOWPCXT96OSG00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
-      "published_at": "2026-11-28T21:00:00+00:00",
-      "raw_text": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation\n\nThe US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation.",
-      "title": "Зростання зайнятості у США утримує увагу ФРС на інфляції",
-      "summary": "Стабільне зростання ринку праці США у листопаді підтримує економічну активність. Це дозволяє Федеральній резервній системі зосередитися на боротьбі з інфляцією.",
-      "category": "Економіка",
-      "tags": [
-        "США",
-        "економіка",
-        "ФРС",
-        "інфляція"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_49515",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/49515",
-      "published_at": "2026-11-28T20:57:15+00:00",
-      "raw_text": "1 людина загинула та 5 травмовано внаслідок ворожого обстрілу житлової забудови\n, – ДСНС.\n\n\n\n\nРятувальники ліквідували пожежі, провели аварійне відкривання заблокованих дверей та демонтаж пошкоджених конструкцій. \n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Наслідки ворожого обстрілу: загиблий та постраждалі",
-      "summary": "Внаслідок ворожого обстрілу житлової забудови загинула одна людина, ще п'ятеро травмовані. Рятувальники ДСНС ліквідували пожежі та провели демонтаж пошкоджених конструкцій.",
-      "category": "Надзвичайні події",
-      "tags": [
-        "обстріл",
-        "ДСНС",
-        "постраждалі",
-        "війна"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/eb337405f7.mp4?token=i9nxQDS45zrrqprHx9ptOKDGUwFq2LhHGiPyURNtm6uqT2WVqdPt1ZkNYz_b1MOYhGqoCrOyoJgPjxjtOSNcyRozjyRN_2mC73sQP46N3ExGRKGsszeIPh3ZMqSEN9BMiBN2HJwVYi5jdeqwTJ4FY6lucFl97fCX5B2hwPz56N4MGV9nEeQJqzqKxyBFPxqkUAyM4zKdtMQlUf7zrXYa3GIe6oQFWvFL-n4-R8ZqadQO3tZX8Z2PXggc4NEymPrmcX-mSZwGJkJfGnAWDVa8csPF0H5vPAiQQsVyaBaDRpcsxo_vSfdGUPJx2TuZC_t05X4DCMBcBoZWM_anjAAqHw"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TP87VST96OSG00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term",
-      "published_at": "2026-11-28T20:38:25+00:00",
-      "raw_text": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term\n\nDonald Trump said the Securities and Exchange Commission is planning to make it mandatory to use the term “super intelligence” as the president renews his efforts to rebrand artificial-intelligence technology.",
-      "title": "Трамп заявив про плани SEC зобов'язати використовувати термін «суперінтелект»",
-      "summary": "Дональд Трамп заявив, що Комісія з цінних паперів і бірж планує зробити обов'язковим використання терміна «суперінтелект». Це відбувається на тлі зусиль президента з ребрендингу технологій штучного інтелекту.",
-      "category": "Технології",
-      "tags": [
-        "ШІ",
-        "Трамп",
-        "SEC",
-        "технології"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_91737",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91737",
-      "published_at": "2026-11-28T20:35:24+00:00",
-      "raw_text": "⚖\n \nНа Волині \nсудитимуть\n 21-річну жінку, яку обвинувачують у вбивстві новонародженого сина після пологів у вбиральні.\n\n\n\n\nЗа даними слідства, жінка приховувала вагітність від родичів та не зверталася до лікарів. Наразі вона під домашнім арештом. Їй загрожує до 5 років обмеження або позбавлення волі\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "На Волині судитимуть жінку за вбивство новонародженого",
-      "summary": "На Волині до суду передали справу 21-жичної жінки, яку звинувачують у вбивстві новонародженого сина після пологів у вбиральні. Слідство встановило, що вона приховувала вагітність, і наразі перебуває під домашнім арештом.",
-      "category": "Суспільство",
-      "tags": [
-        "Волинь",
-        "суд",
-        "кримінал"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80035",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80035",
-      "published_at": "2026-11-28T20:29:12+00:00",
-      "raw_text": "Українські десантники \nатакували\n російський логістичний хаб у селі Снагость Курської області. Спершу по скупченню техніки й військових ударив український дрон, потім прилетіла ракета HIMARS.\n\n\n\n\nЗагалом уразили п’ять одиниць техніки та 20 військових. Атаку провели воїни 8-го корпусу ДШВ.",
-      "title": "Десантники атакували логістичний хаб РФ у Курській області",
-      "summary": "Українські десантники за допомогою дрона та HIMARS атакували логістичний хаб у селі Снагость Курської області. Внаслідок атаки уражено п'ять одиниць техніки та 20 військових.",
-      "category": "Війна",
-      "tags": [
-        "ДШВ",
-        "Курська область",
-        "HIMARS",
-        "ЗСУ"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_49514",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/49514",
-      "published_at": "2026-11-28T20:25:34+00:00",
-      "raw_text": "🤬\n \nПозбавити частини прав жінок, які не брали участі у війні, \nпропонує засновник батальйону «Братство» Дмитро Корчинський.\n\n\n\n\nТакож він заявив, що жінка, яка бере до рук автомат, має сприйматися нарівні з чоловіками.\n\n\n\n\nЩо думаєте про таку позицію? Діліться думками в коментарях \n👇\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Заява Дмитра Корчинського щодо прав жінок",
-      "summary": "Засновник батальйону «Братство» Дмитро Корчинський запропонував позбавити частини прав жінок, які не брали участі у війні. Водночас він вважає, що жінки зі зброєю мають сприйматися нарівні з чоловіками.",
-      "category": "Суспільство",
-      "tags": [
-        "політика",
-        "права жінок",
-        "суспільство"
-      ],
-      "importance": 2,
-      "media_list": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/4cef6c69e0.mov?token=VjGk9ZIH1f5cTQxJDmpAdT1ck0X8QCUovnZgUfMPr1Z7FOyw26nwEdbY3fgesxlG-sbJwsx2oy9PMK5Kyt6i81kN6iqkCxh0X0nqLx06KoKdD2gPUjkIxhNuwA-6oHiVkA3jJoT6RoEdC0Ypd4HOb3CFVNd3E37AtQiz6yDDQlabL82Kfm905wQM8BnpxWoBlwol6P53fqbiNzoD5LI2zeiSmNp5QY2eGSvkXTYgwZLw-fQzOPUUIxOhZuV7G4JqXuNejUeM3P1kfdNA716kljS6O8uZ6g4VizUqD2bg0z71QrBFDP1rpiVGCJQ3Svp5g05EAM58fQSw3QXtYh9ag52vduC3vtOTFAvugB6p5CYtmIO4F5GDMeTcb1srzKG3TTLgU0BeSP7BfTQWab5m3xWRCWUx5ETbJ8NkZXrt4OvvnqXdEX5crKTDmFYYANUkfBXVl7ZTzTvlFapPEXa_S8D3fRzx2nyfd1XlQc6xy_kv3es2Dhy_fSCqi_wrU3WlbBp56eo5FTRwxsf9GpNNN3CAsY13to5rYYrpCQB8VkbYE6UTTx_WFvT0p8dzF7ok7dPeAcg2F-9xnSSrWMWdMEyGSFV2LY2ypYGcBojaIo83TfEWw0La2yCgBODvVHgBsWftBc3ziyy-W7z1twNGffUg7G8AtsGODs9m2V0RDOA"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_91736",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91736",
-      "published_at": "2026-11-28T20:10:22+00:00",
-      "raw_text": "Медіа \nзаборонять\n висвітлювати руйнування інфраструктури, а у військового омбудсмана представили пропозиції щодо звільнення військових — \n#важливезадень\n\n\n\n\n🔸\nЗеленський \nпідписав\n указ про посилення захисту критичної інфраструктури. Документ передбачає заборону для медіа висвітлювати наслідки руйнувань, терміни відновлення та стан будівництва захисних споруд\n\n\n\n\n🔸\n Офіс Військового омбудсмана \nнапрацював\n пропозиції, які мають допомогти започаткувати процес поступового звільнення військовослужбовців і зробити терміни служби більш прогнозованими\n\n\n\n\n🔸\n Зеленський \nповідомив\n українських військових командирів, що хоче бачити Кримський міст повністю зруйнованим, тож Київ готує повторний удар по споруді\n\n\n\n\n🔸\n Деякі снаряди, які \nатакували\n Кримський міст, спиралися на ізраїльську систему супутникового зв’язку HiSKY\n\n\n\n\n🔸\n Угорщина \nскасувала \nзаборону на в’їзд і перебування в країні для командувача Сил безпілотних систем ЗСУ Роберта (Мадяра) Бровді\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Головні події дня: заборона для медіа та пропозиції щодо служби",
-      "summary": "Президент підписав указ про заборону медіа висвітлювати руйнування інфраструктури та захисних споруд. Офіс Військового омбудсмана напрацював пропозиції щодо звільнення військовослужбовців і прогнозованих термінів служби.",
-      "category": "Україна",
-      "tags": [
-        "Зеленський",
-        "медіа",
-        "армія",
-        "інфраструктура"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/bP_iKOxAJHHRft_JLv4DHkl4fVuhO7aCVeUd3zl-61TQPvkU2_nLuCXQ8XtBoC6j61idCaO_IYlnUZlBv7JXVme9Uwx0QCjXQTuBArqsqx4UehMWkGF-bjoyA4Gq7S5BuWnCWzY7dz6YM5DySiXiQEeo0BPfhh3dyTHR4FqrTM03JEt3T2cDM13gTFtSPK35bSvcaInDiCozeiqpJRLZidAUa6E2jWY5WUFFAZ-t57Swi6J-dh2ZL0aT8mjoBnW5BZS098N3m5LSzeGEi0fI24ZJLVcTPnSFRCGUR2Im8BisxwnDIyeaoXuUEjn5GoMcDtvevtr-qqhohXn2MyRCzA.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "truexanewsua_149640",
-      "source_name": "@truexanewsua",
-      "source_url": "https://t.me/truexanewsua/149640",
-      "published_at": "2026-11-28T20:05:55+00:00",
-      "raw_text": "👀\nПідлітковий період триває до 32 років\n, — \nдослідження\n Кембриджського університету. \n\n\n\n\nВчені проаналізували МРТ мозку 4 тис людей різного віку і з'ясували, що люди проходять п'ять основних етапів розвитку протягом усього життя. Серед них є підлітковий період, \nякий триває з 9 до 32 років\n: протягом цього часу мозок людей активно перебудовується та адаптується, а після досягнення рубежу переходить до іншого етапу розвитку.\n\n\n\n\nТи знаєш, кому це репостнути \n😁\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
-      "title": "Дослідження Кембриджського університету про підлітковий вік",
-      "summary": "Вчені з Кембриджа з'ясували, що підлітковий період триває з 9 до 32 років через активну перебудову мозку. Дослідження базується на аналізі МРТ тисяч людей різного віку.",
-      "category": "Наука",
-      "tags": [
-        "наука",
-        "дослідження",
-        "психологія",
-        "медицина"
-      ],
-      "importance": 1,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/VrVgyGWMod3IevUnxHy2KxcftR-o4c75_GMV5yyZcwx_ayl0FDnOUlay93t6TolCAXTgZbMh8I1GFOFvzyE-3Q_giweV_-u1kuvvqXqE4jdsnxKUsuzw8Tv-iZ5HyYAKVa0tPILieAJffNQi2rZzDlEb7fD-3tdQx4vaBdaL7xUW8YHawSfUNSZD-Jvf_TizhDm7OTbfrqLu13TuvCPNhBV_ahYn68mcJztxIN4btwW2oK1lmSSK8HaevxYebtCQI3joJ-hxUnWy3a1sBDLlnZIxHWO0Bu3Zk_zwBEwvpVRREPwf6D1dHYsbrNSf07VWigNkq89tA35bDhRutaHToA.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TP8A5OUT4Z5S00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-to-step-aside-5-0-los-angeles-earthquake-more",
-      "published_at": "2026-11-28T19:58:36+00:00",
-      "raw_text": "Netanyahu Offers to Step Aside, 5.0 Los Angeles Earthquake, More\n\nSource: Bloomberg, 4:50",
-      "title": "Огляд новин: пропозиція Нетаньягу та землетрус у Лос-Анджелесі",
-      "summary": "Бюлетень новин від Bloomberg містить повідомлення про готовність Нетаньягу піти у відставку, землетрус у Лос-Анджелесі та інші події. Звіт опубліковано о 4:50.",
-      "category": "Світ",
-      "tags": [
-        "огляд",
-        "новини",
-        "світ"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80029",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80029",
-      "published_at": "2026-11-28T19:56:44+00:00",
-      "raw_text": "У Кременчуці на Полтавщині російський безпілотник влучив у двір багатоквартирного будинку. Внаслідок удару \nзагинула\n жінка. Ще шестеро людей зазнали травм. \n\n\n\n\nВибуховою хвилею вибило вікна та пошкодило балкони у квартирах.",
-      "title": "Удар РФ по Кременчуку: загинула жінка, шестеро поранених",
-      "summary": "Російський безпілотник влучив у двір багатоквартирного будинку в Кременчуці. Внаслідок удару загинула жінка, ще шестеро людей травмовані, пошкоджено квартири.",
-      "category": "Війна",
-      "tags": [
-        "Кременчук",
-        "обстріл",
-        "загиблі",
-        "поранені",
-        "Полтавщина"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/uTCS00rVbYDB62N1J2NJv29NmCELQw0GKnkH1Gb_gLcAQlm2p1zCqzQTrie7MSYTmwtaMSZ_ebnqsmYtVh3CszVloeUgkWoxDQ5b2NXPB0DQ6r_DJ7v8DNbQV_Ab5nKkETcSY_P1_QSz0crZTUB8p9-m9Z7OvKODAs9ptPFPWUJ0ijiq-Lb3RzR7nstT-nPE10fHhoC_VteWuuJfVnGHGv_reSlONAJhrYGJwBJw-ydVNfAAnBIJb-mkmitWGE-vboU2UzBMH4DRKVAreBDiVRESY8M4Q9-ld_He22jWP67tacbQXzcEyTRbUFCdVP3HFenJmJikz_774_5dAcVi2A.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/j8sB_kcOJ81tybxTn-Hz44ObXWm4RmePrUgZJc0RY4POKvakyAvPx4zXO9jT_ZKxuK0Pwjs7k0fE64K6caQUMOuXLoghmOwA7GUhBFCkjq3dBVWfPzxjYEuKmnpy6yUrkwE4TZhgECiunqQxo3fDFV14yrPNpgqFxDbAKudt-NR30TmDGuwQ-k0QZcobLnDpH2U5BmHJj_ohkQYM7aILHliOp2YoCaKi1-9e2fZi3VQGqcGiYRvIpzcBHoptRzWWGq0U3DkUhiX8GxHrr-h_KzN4ZUsCzgBB4JN659BS9pIAja6zZySvWqOLV3zio7-6eRQ68xmU5wDrsnfxuqj32A.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/KbWuxHLzBdmMNszCFd1bzaJjUWs6rU_J5_BeisqHORdD9uHQqJb2dtV-NYUpbTge7vKbJd5tSbip3MyOA9rMswD74odvYwolNFXAc8qH68yA3vBZo0tDw3KgcNGnqIbMm4xElhQmp3-inklqPpSnj50BE1BNSXJOuZQNT8z0tOTecMjxun4R9LvbhDIEopISnt-rbIYGdTEG0XDoTuTGj3Zji4ife8gZwbl15xvF78gdT20b6r_wg-Rx4C8uMiE--q6cp-LxRNQagchhrqHW0xUtB7G-QjTE0mmOXbHO8R4gOzex8pTBFht-kWqeXzcMtTNxEL60TjHawGnmP7WwQg.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/ZxsVf2JgSryrqYxUhYq5djQ00HHEFxBnxELPcrIPkBCxE5ml45gC6_f_fTc-mZUOP3VFuZAJFFqDBwGhY7pLwxe754qB3IiF2JWFI6FmXzbraxcPpv5hboGWD7egKOk0hH1PG6HNK7p_VlF2MZ4FAEA-2kkN3_PdKb_-03mIdhznR6AaeFWpKr9lyJoEGYUD_NiXfz1nt0586Dm5nFVkewhI5dxmqERAodRDdGLcr-pgO-YDsh22nnu83ozWNkjZcTLANb_0EP6kUzlCfdSI3sFopIDOZtVvOj-XFHrz1yaf5BOl29jGd_xfv5FZ1GRDpepKxdcRPSNJUA2a4oSEzw.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/KWzFOUGAjcN3uoG5yIgeKecQ6QsnS4gVxno_HOUqhGCTOLPLRfMRB5CGfdO5uXsv7iipNq7-97HOnY8v-XavLXSESbFXgOTpAQqWvW4Am7Ksax3LTVSejBEZLpl8W6PnlgreVJnpJYsTpKNAcE4f69wm9uSYIDgmCeAh4_WCVbY122cod7UGwzcZ0lr8_obygqM2EDWRr8F6iN1c4eKKKMTgfEDz7slD80JRa_ubYKl4N1NzCbqxiutv3KZaKubLSI_8x2qdV5KY30TETKeyqqdqEQetoibGNnZ8pVpQmBB6nO8XpiUyi-KDuJlQm9Md6Xcx1QdMh-2Rm3jPLSJczg.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/t7lza5yY6xbKvR9NsNiL8ETJQ5aEaiC2jPug9Usy-hG1kcbAkNOn8kR4_kMQMgTd--dAHMiF_OhjZLTF29ofXSWFfnxHHfinsbo-dKHCXQHAg1EXFhEO---w8f21MEtqwP6IZHNBoi5TK2_Njnue6zfM8iiAyLK1DwIMpgEP0hX_kDjDTLC2neoNexHJurAhmoidKZg66gl7LCiyXBsKptVgcqK45BjKZZ3U0hOxSd3a-QRNVpFWfYZe1FBRSYV3sqoKKS9tRUQ3MnoStjT1uAKTUtJWs2BqQgBUHnVzlC11s43P6dEvkkn-E0PrPZUqnYu_EVMlDnejeST905OWRw.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/104727",
-          "raw_text": "У Кременчуці на Полтавщині російський безпілотник влучив у двір багатоквартирного будинку. Внаслідок удару загинула жінка. Ще шестеро людей зазнали травм. \n\n\n\n\nВибуховою хвилею вибило вікна та пошкодило балкони у квартирах.\n\n\n\n\nСуспільне Полтава\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
-          "published_at": "2026-11-28T19:12:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "hromadske_ua_91735",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91735",
-      "published_at": "2026-11-28T19:40:23+00:00",
-      "raw_text": "🤝\n Зеленський \nперепросив\n у прем’єрки Італії Джорджі\n \nМелоні за те, що Україна не попередила про атаку на російський корвет біля Лівії.\n\n\n\n\nНепорозуміння виникло саме через недостатню комунікацію, а не через дії України проти росії. Про підготовку цієї операції не знала жодна з європейських країн — координація відбувалася з іншими партнерами.\n\n\n\n\nЗеленський запевнив у готовності налагодити регулярний обмін інформацією між відповідними органами обох країн\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Зеленський вибачився перед Мелоні через атаку біля Лівії",
-      "summary": "Президент України Володимир Зеленський перепросив у прем’єр-інки Італії Джорджі Мелоні за відсутність попередження про атаку на російський корвет біля Лівії. Сторони домовилися налагодити регулярний обмін інформацією.",
-      "category": "Політика",
-      "tags": [
-        "Зеленський",
-        "Мелоні",
-        "Італія",
-        "Лівія"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/GMvBErDk5A7d3YTa4ulGyMWw8QQiHEJebWGI5qG4QDJN9h5qFwLxofYSfllyUaaxEAorc_vkU6fioEoKRB7oh5RlXFx83OFbP0tYddrgdaAZq9759sIDMCaezuE_zQk4EhallLo_Gnos3qXYoDixNndUEtTYdRbL65KsrT2Hzw3wJ8wjPjWl9txNOywJ3iOhh3S3WkjX48LWyV7DOSyp6aK9zynjI5aTgGAEcfvF2tXO-WSWOc77VQ4CP1q0p2xmkdcE06gjhYjpSGvnzSYs3W-rGYoReAyA7AAk7KAqHuRQUI7W7deNcyHiHB-O6HIF-4B-2887ZUVKy4llZ_yyXg.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TP810FN3N08W00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-crypto-venture-s-token-sinks-50-as-billionaire-ups-attack",
-      "published_at": "2026-11-28T19:30:44+00:00",
-      "raw_text": "Trumps’ Crypto Token Sinks 50% as Billionaire Ups Attack\n\nThe Trump family’s flagship crypto venture is facing a fresh bout of turmoil, with one of its digital tokens plumbing record lows, its stablecoin briefly losing its dollar peg and a once-close billionaire backer renewing his attacks on the project.",
-      "title": "Криптотокен родини Трампів впав на 50% на тлі критики мільярдера",
-      "summary": "Криптовалютний проєкт родини Трампів зазнає труднощів: один із його цифрових токенів оновив мінімуми, а стейблкоїн тимчасово втратив прив'язку до долара. Ситуацію погіршили нові атаки з боку колишнього бізнес-партнера.",
-      "category": "Економіка",
-      "tags": [
-        "криптовалюта",
-        "Трамп",
-        "фінанси"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "truexanewsua_149639",
-      "source_name": "@truexanewsua",
-      "source_url": "https://t.me/truexanewsua/149639",
-      "published_at": "2026-11-28T19:25:57+00:00",
-      "raw_text": "США використовували USAID як зброю для зміни режимів по всьому світу, \n– Ілон Маск. \n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
-      "title": "Заява Ілона Маска про USAID",
-      "summary": "Ілон Маск заявив, що США використовували агентство USAID як зброю для зміни режимів у різних країнах світу.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "Ілон Маск",
-        "USAID",
-        "політика"
-      ],
-      "importance": 2,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/gfLL64oc7LTfvBmNM5GXfJlBNxocNgu9ThDom1EiU_l5FObHP-56M9P752bFoZaoPyy2yVzfC3lnc2hv0vUsMSlIqrj-eMKB786McIK3oyYu2_hL948_taqXa10Ir3ojW1eXZsf8CNrE1fyvJKc8Ryx0bD2_0NumMhN302WncueFHOMs-cc74IuMnTchZxRUeyQdX-9whjbkVuh7GUAk2RVN3EsrTCUotiI_3EVuyAHdpws92hx3wAz_oXf2F_q64rBCO-cHKblITeF4lxqAcZBDPCYKEZ8vhGS0x5ig8MazWbahnZIiMXfMVhXDpLqsLC0_LV37biXtNZsloFGQqQ.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80028",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80028",
-      "published_at": "2026-11-28T19:24:35+00:00",
-      "raw_text": "Зеленський \nпідписав\n закон про приєднання України до керівного комітету Спецтрибуналу щодо злочину агресії РФ. Це дасть Україні право впливати на роботу трибуналу, затверджувати його бюджет і вирішувати адміністративні питання. \n\n\n\n\nСам трибунал створюють для розгляду злочину російської агресії проти України. Він працюватиме в Гаазі. Угоду про його створення Україна та Рада Європи підписали 25 червня 2025 року, а 15 липня її ратифікувала Верховна Рада.",
-      "title": "Зеленський підписав закон про приєднання до комітету Спецтрибуналу щодо агресії РФ",
-      "summary": "Президент підписав закон про приєднання України до керівного комітету Спецтрибуналу щодо злочину агресії РФ. Це дозволить Україні впливати на роботу трибуналу в Гаазі та його бюджет.",
-      "category": "Політика",
-      "tags": [
-        "Зеленський",
-        "Спецтрибунал",
-        "Росія",
-        "закон"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/m9ZUO5ctKTwkVUdQBrzIO0EvwYtVj4hgAcza6aqvXXl236iQkzEriN-azPX-OhC89zmgjBcTV7hJn4E2NCJQ-48zL9EGYFaoGSN-VR5UeBnJLW6VWoIIfNxZq23rK95LNcAJNSW-MJOEVNqXtDk35e0cyn07nhbzzkZNp8SNdZtMGZnXTiVrOBw4c1K0DY1913MyBWwnsV3LMPAjnG5JnqSBJWYBSEf2GmrnDZF5Y2sIpO5_gdCoBUTGW0qRAGXC0BitYYmNodAxgj3eqPtWrU0lLRotLQoG4CqnoXuivLctlALeuQdVdFvNoPCpuQc4WcFf0BAGT3aHIB7lODQrNQ.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@truexanewsua",
-          "source_url": "https://t.me/truexanewsua/149633",
-          "raw_text": "ЗМІ заборонено публікувати наслідки прильотів по критичній інфраструктурі,\n – Зеленський підписав \nуказ\n.\n\n\n\n\nЗабороняється публікація інфи про:\n\n\n▪️\nНаслідки руйнувань і терміни відновлення об'єктів критичної інфраструктури.\n\n\n▪️\nЕтапи та стан будівництва захисних споруд на об'єктах критичної інфраструктури.\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
-          "published_at": "2026-11-28T16:17:10+00:00"
-        },
-        {
-          "source_name": "@EurointegrationComUa",
-          "source_url": "https://t.me/EurointegrationComUA/24050",
-          "raw_text": "Зеленський підписав закон про приєднання України до Керівного комітету Спецтрибуналу щодо агресії РФ\n\n\n\n\nПрезидент Володимир Зеленський у суботу, 28 листопада, підписав закон про приєднання України до Розширеної часткової угоди про Керівний комітет Спеціального трибуналу щодо злочину агресії проти України.\n\n\n\n\nДеталі:\n\n\nhttps://www.eurointegration.com.ua/news/2026/11/28/7251017/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-          "published_at": "2026-11-28T15:23:07+00:00"
-        }
-      ]
     }
   ]
 }
