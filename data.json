@@ -1,30 +1,714 @@
 {
-  "updated_at": "2026-12-08 19:48",
+  "updated_at": "2026-12-09 04:45",
   "digest": [
-    "Економіст Девід Розенберг прогнозує падіння дохідності казначейських облігацій США до 4% до кінця 2027 року через ослаблення економіки.",
-    "Amazon розширює використання штучного інтелекту та роботів на складах для підвищення ефективності.",
-    "У MIT запевняють, що загрози квантових комп'ютерів для криптографії та криптовалют можна подолати.",
-    "Спецпредставник Трампа Джаред Кушнер висловив надію на масштабний обмін полоненими між Україною та РФ до Різдва.",
-    "Стартап ClickHouse веде переговори про новий раунд фінансування, який може оцінити компанію у $25 млрд."
+    "Опитування у Франції вперше прогнозують поразку Марін Ле Пен у другому турі президентських виборів.",
+    "Американські сенатори розкритикували погрози Трампа припинити допомогу Україні.",
+    "Ф'ючерси на кукурудзу впали до двотижневого мінімуму через слабкий попит на експорт.",
+    "Удар хуситів по хмарочосу Kingdom Tower в Ер-Ріяді призвів до постраждалих серед людей.",
+    "Державні облігації США зросли на тлі побоювань щодо ризиків інвестицій у штучний інтелект."
   ],
   "articles": [
     {
-      "id": "rss_TPQMW9T9NJLX00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut",
-      "published_at": "2026-12-08T19:42:09+00:00",
-      "raw_text": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut\n\nDavid Rosenberg predicts the yield on the 10-year US Treasury will fall to 4% by the end of next year as the economy weakens “precipitously” and the Federal Reserve is forced to cut rates.",
-      "title": "Девід Розенберг прогнозує пандемію доходності казначейських облігацій США до 4% до кінця 2027 року",
-      "summary": "Економіст прогнозує падіння дохідності 10-річних казначейських облігацій США на тлі різкого ослаблення економіки. Це змусить Федеральну резервну систему знизити ставки.",
-      "category": "Економіка",
+      "id": "suspilnenews_80695",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80695",
+      "published_at": "2026-12-09T04:28:19+00:00",
+      "raw_text": "У Франції соціологічні опитування вперше за кілька місяців \nпоказали\n ймовірну поразку лідерки ультраправих Ле Пен у другому турі президентських виборів.\n\n\n\n\nЗа даними опитування від компанії Odoxa, перемогти її може мер Канн Давід Ліснар з результатом 53% проти 47%.\n\n\n\n\nЛіснар єдиний з усіх перевірених кандидатів, кому б вдалося випередити Ле Пен.\n\n\n\n\nЦе перше з березня 2026 року опитування, яке показало ймовірність поразки представниці партії «Національне об’єднання» у другому турі.",
+      "title": "Опитування у Франції прогнозують поразку Ле Пен",
+      "summary": "Соціологічні опитування у Франції вперше за кілька місяців показали ймовірну поразку Марін Ле Пен у другому турі президентських виборів. Перемогти її може мер Канн Давід Ліснар.",
+      "category": "Світ",
       "tags": [
-        "фінанси",
-        "США",
-        "економіка"
+        "Франція",
+        "вибори"
       ],
       "importance": 2,
       "media_list": [],
       "related_sources": []
+    },
+    {
+      "id": "rss_TPRAZQT9NJLS00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
+      "published_at": "2026-12-09T04:24:38+00:00",
+      "raw_text": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol\n\nCorn futures fell for the fourth day — the longest losing streak since October — on growing expectations a US Department of Agriculture report due on Thursday will show a decline in exports.",
+      "title": "Ціни на кукурудзу впали до двотижневого мінімуму",
+      "summary": "Ф'ючерси на кукурудзу знизилися четвертий день поспіль через слабкий попит на експорт та етанол. Очікується, що майбутній звіт Міністерства сільського господарства США покаже падіння експорту.",
+      "category": "Економіка",
+      "tags": [
+        "агро",
+        "кукурудза",
+        "ринки",
+        "експорт"
+      ],
+      "importance": 1,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_80694",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80694",
+      "published_at": "2026-12-09T03:49:09+00:00",
+      "raw_text": "Американські сенатори від обох партій \nрозкритикували\n президента Трампа за його погрози припинити допомогу Україні та вивести американські війська з Європи в разі шатдауну. \n\n\n\n\nВони стверджують, що такі кроки можуть підірвати відносини США з європейськими союзниками. Водночас Трампа підтримав спікер Палати представників Майк Джонсон, який вважає, що президент таким чином намагається «привернути увагу до термінового питання».",
+      "title": "Критика Трампа через погрози Україні",
+      "summary": "Американські сенатори розкритикували президента Трампа за погрози припинити допомогу Україні та вивести війська з Європи. Водночас ініціативу підтримав спікер Палати представників Майк Джонсон.",
+      "category": "Світ",
+      "tags": [
+        "США",
+        "Україна",
+        "Трамп"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "TheEconomistOfficial_32530",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32530",
+      "published_at": "2026-12-09T03:46:29+00:00",
+      "raw_text": "Few believe that finding lost comrades is the sole aim of Nayib Bukele’s operation in Haiti. Much about it is murky, not just the scale of his ambitions \nhttps://t.co/7fy0wKvB5r\n — The Economist (\n@TheEconomist\n) \nDec 9, 2026",
+      "title": "Сумніви щодо справжніх цілей операції Найїба Букеле на Гаїті",
+      "summary": "Експерти сумніваються, що пошук зниклих побратимів є єдиною метою операції Найїба Букеле на Гаїті. Масштаби його амбіцій залишаються не до кінця зрозумілими.",
+      "category": "Світ",
+      "tags": [
+        "Гаїті",
+        "політика",
+        "міжнародні відносини"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TPRCRQT9NJLS00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
+      "published_at": "2026-12-09T03:43:18+00:00",
+      "raw_text": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision\n\nUS Treasuries advanced as concerns about the artificial intelligence stock trade boosted demand for havens and traders geared up for a Federal Reserve interest-rate decision.",
+      "title": "Зростання доходності американських облігацій на тлі ризиків інвестицій у ШІ",
+      "summary": "Державні облігації США зросли, оскільки побоювання щодо ринку штучного інтелекту збільшили попит на безпечні активи. Трейдери готуються до рішення Федеральної резервної системи щодо ставок.",
+      "category": "Економіка",
+      "tags": [
+        "облігації",
+        "США",
+        "ринки",
+        "ШІ",
+        "ФРС"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut",
+          "raw_text": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut\n\nDavid Rosenberg predicts the yield on the 10-year US Treasury will fall to 4% by the end of next year as the economy weakens “precipitously” and the Federal Reserve is forced to cut rates.",
+          "published_at": "2026-12-08T19:42:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "TheEconomistOfficial_32529",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32529",
+      "published_at": "2026-12-09T03:26:07+00:00",
+      "raw_text": "Christianity might have become a global religion without Rome, but it would not be the same religion, a new book argues. The argument is striking; some may find it enraging \nhttps://t.co/AliKEKcmc9\n — The Economist (\n@TheEconomist\n) \nDec 9, 2026",
+      "title": "Вплив Риму на формування християнства як глобальної релігії",
+      "summary": "Нова книга досліджує роль Риму у становленні християнства. Автор стверджує, що хоча релігія могла поширитися й без Риму, її характер був би зовсім іншим.",
+      "category": "Культура",
+      "tags": [
+        "релігія",
+        "історія",
+        "книги"
+      ],
+      "importance": 1,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "TheEconomistOfficial_32528",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32528",
+      "published_at": "2026-12-09T03:06:14+00:00",
+      "raw_text": "Indians are the largest nationality on YouTube, Instagram and Facebook. But their influx onto these platforms has not been great for India’s image in the world \nhttps://t.co/ruJ6t8Qgnu\n — The Economist (\n@TheEconomist\n) \nDec 9, 2026",
+      "title": "Вплив індійської аудиторії на глобальний імідж країни в соцмережах",
+      "summary": "Громадяни Індії складають найбільшу національну групу на YouTube, Instagram та Facebook. Однак такий масовий приплив не завжди позитивно впливає на міжнародний імідж Індії.",
+      "category": "Світ",
+      "tags": [
+        "Індія",
+        "соціальні мережі",
+        "технології"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cr782q4gv2glo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T02:56:05+00:00",
+      "raw_text": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say\n\nYemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "title": "Удар хуситів по хмарочосу в Ер-Ріяді",
+      "summary": "Проєртиль, випущений єменськими хуситами, влучив у хмарочос Kingdom Tower у столиці Саудівської Аравії. Внаслідок атаки постраждали щонайменше 13 людей.",
+      "category": "Світ",
+      "tags": [
+        "хусити",
+        "Саудівська Аравія",
+        "атака"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "TheEconomistOfficial_32527",
+      "source_name": "@theeconomistofficial",
+      "source_url": "https://t.me/TheEconomistOfficial/32527",
+      "published_at": "2026-12-09T02:51:13+00:00",
+      "raw_text": "China needs more people to contribute to social security. On our “Drum Tower” podcast, we discuss why many young Chinese want nothing to do with it \nhttps://t.co/X1aYA7DkZv\n — The Economist (\n@TheEconomist\n) \nDec 9, 2026",
+      "title": "Проблеми соціального страхування в Китаї",
+      "summary": "Китай потребує нових внесків до системи соціального страхування для її підтримки. Водночас багато молодих китайців не бажають долучатися до цієї системи.",
+      "category": "Світ",
+      "tags": [
+        "Китай",
+        "економіка",
+        "соціальна політика"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14591",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14591",
+      "published_at": "2026-12-09T02:30:43+00:00",
+      "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+      "title": "Відбій повітряної тривоги у Кременчуцькому районі",
+      "summary": "У Кременчуцькому районі пролуן відбій повітряної тривоги. Небезпека минула.",
+      "category": "Безпека",
+      "tags": [
+        "відбій",
+        "Кременчуцький район"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/hke4lTHnlw8QuD7ia3l9DLZ5gvgcl_DK1FGRqV5hbLNDpj0554WVWkF5N1-_HfppmyQkufbmSANvNLIq9N2gQFkfDxmMV1Lp_jZlIoXF6QNABH94PGhclJHW86HlthKY694pmw4Wk6-1xt3SEHqUbvrpDB1DHuROaL9n9lx3EybUNUY5r0-5XUftVBRWz5L0TutaAbBf3anKCrjXXCVp5_C9X3l3A0oYVjgdm-nvZDU_0jaGfSWuTTHpS-pJcvkuskkZUNdAXTt-VG-2_L2PgiqY25oaX6EQ9S5ppulPAPN9UcwligiUn_ia3t401nzcduKcLx_2GTODLgCELvf02A.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62265",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-09T02:30:42+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105075",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-09T02:30:39+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14590",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-09T01:56:59+00:00"
+        },
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62264",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-09T01:56:58+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14589",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-09T00:37:38+00:00"
+        },
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62263",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-09T00:37:37+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105073",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-09T00:37:37+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14588",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-08T23:59:31+00:00"
+        },
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62262",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-08T23:59:30+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14587",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-08T23:26:48+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14586",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-08T22:49:58+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105067",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-08T18:50:23+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14582",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-08T17:58:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kremenchugtruexa_50098",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/50098",
+      "published_at": "2026-12-09T01:57:09+00:00",
+      "raw_text": "Загроза балістики з Ростову.\n\n\n\n\nUPD 04:30: \nвідбій. \n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Чергова балістична загроза з Ростова",
+      "summary": "Зафіксовано загрозу застосування балістичних ракет з напрямку Ростова. Станом на ранок небезпеку скасовано.",
+      "category": "Безпека",
+      "tags": [
+        "балістика",
+        "тривога",
+        "Кременчук"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "h_kremenchug_105074",
+      "source_name": "@h_kremenchug",
+      "source_url": "https://t.me/h_kremenchug/105074",
+      "published_at": "2026-12-09T01:56:55+00:00",
+      "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
+      "title": "Повітряна тривога: червоний рівень",
+      "summary": "У місті оголошено повітряну тривогу через загрозу. Встановлено червоний рівень небезпеки.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "обстріли",
+        "небезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cmg46px4gee7o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T01:52:49+00:00",
+      "raw_text": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow\n\nTech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "title": "Anthropic обмежує нові моделі через загрозу кібератак",
+      "summary": "Компанія Anthropic обмежила доступ до нових моделей штучного інтелекту через побоювання їх використання хакерами. Це сталося на тлі зростання застережень щодо кібербезпеки у технологічному секторі.",
+      "category": "Технології",
+      "tags": [
+        "Anthropic",
+        "ШІ",
+        "кібербезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@kremenchugtruexa",
+          "source_url": "https://t.me/kremenchugtruexa/50092",
+          "raw_text": "Загроза балістики з Ростову.\n\n\n\n\nUPD 01:26: \nвідбій. \n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+          "published_at": "2026-12-08T22:50:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss__news_articles_c6rmgpn9yyzjo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T01:21:51+00:00",
+      "raw_text": "E.coli levels cast doubt on River Thames super sewer's clean-up claims\n\nWater pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "title": "Рівень кишкової палички ставить під сумнів очищення Темзи",
+      "summary": "Тестування води у Темзі виявило різке зростання рівня бактерій E.coli протягом останнього року. Це ставить під сумнів заяви про ефективність нового «суперколектора» для очищення річки.",
+      "category": "Світ",
+      "tags": [
+        "екологія",
+        "Велика Британія",
+        "Темза"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_80693",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80693",
+      "published_at": "2026-12-09T01:00:30+00:00",
+      "raw_text": "UPD // Кількість постраждалих у Запоріжжі \nзросла\n до семи — п’ять жінок та двоє чоловіків, повідомив голова ОВА Семікін. \n\n\n\n\nРосіяни атакували Заводський район міста.\n\n\n\n\nТакож вибуховою хвилею та уламками пошкоджено житлові будинки.",
+      "title": "У Запоріжжі зросла кількість постраждалих від ворожої атаки",
+      "summary": "Російські війська атакували Заводський район Запоріжжя, внаслідок чого постраждали семеро людей. Вибуховою хвилею та уламками також пошкоджено житлові будинки.",
+      "category": "Місто",
+      "tags": [
+        "Запоріжжя",
+        "обстріл",
+        "постраждалі"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_80692",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80692",
+      "published_at": "2026-12-09T00:56:23+00:00",
+      "raw_text": "Міністр оборони Естонії Херем \nвважає\n, що країни НАТО надто покладаються на винищувачі, які збивають російські дрони ракетами вартістю від 300 до 500 тисяч євро. На його думку, європейським арміям слід терміново шукати дешевші рішення. \n\n\n\n\nХерем припускає, що у разі війни з Росією країни Європи витримають удари дронів і ракет такого масштабу, як в Україні, щонайбільше тиждень.\n\n\n\n\n«У разі російського вторгнення вони точно завдаватимуть ударів із повітря. Двісті \"Гераней-Шахедів\" (ударних дронів — ред.) на день. Двісті. Думаю, в Європі немає країн, які витримають це довше ніж тиждень», — сказав міністр.",
+      "title": "Міністр оборони Естонії закликав НАТО шукати дешевші засоби протидії дронам",
+      "summary": "Глава Міноборони Естонії вважає, що країни НАТО надто залежні від дорогих ракет для збиття дронів. За його словами, європейські армії без дешевших рішень витримають інтенсивність ударів рівня України щонайбільше тиждень.",
+      "category": "Світ",
+      "tags": [
+        "НАТО",
+        "безпека",
+        "Естонія"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@truexanewsua",
+          "source_url": "https://t.me/truexanewsua/150204",
+          "raw_text": "❗️\nросія може напасти на НАТО вже у 2028 році, Європа не витримає більше тижня масованих атак, \n– \nміноборони\n Естонії.\n\n\n\n\nТРУХА\n⚡️\nУкраїна |\n \nНадіслати новину",
+          "published_at": "2026-12-08T21:38:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss_TPR4UGKJH6V400",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+      "published_at": "2026-12-09T00:48:57+00:00",
+      "raw_text": "Philippine Builder Vista Land Risks First Bond Payment Miss\n\nOne of Philippine billionaire Manuel Villar’s major property firms faces the risk of missing a bond payment that fell due earlier this week, underlining the growing financial strains brought on by the nation’s weak real estate market.",
+      "title": "Філіппинський забудовник Vista Land ризикує пропустити виплату за облігаціями",
+      "summary": "Одна з найбільших девелоперських компаній філіппинського мільярдера Мануеля Віллара стикається з ризиком пропуску платежу за облігаціями. Це підкреслює фінансові труднощі на тлі слабкого ринку нерухомості країни.",
+      "category": "Економіка",
+      "tags": [
+        "фінанси",
+        "нерухомість",
+        "облігації"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "kremenchugtruexa_50095",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/50095",
+      "published_at": "2026-12-08T23:59:56+00:00",
+      "raw_text": "Загроза РБпЛА.\n\n\n\n\nUPD 02:37:\n відбій. \n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Небезпека атаки безпілотників",
+      "summary": "У регіоні виникла загроза удару російських БпЛА. За деякий час небезпека минула, оголошено відбій.",
+      "category": "Безпека",
+      "tags": [
+        "БпЛА",
+        "тривога",
+        "Кременчук"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "h_kremenchug_105072",
+      "source_name": "@h_kremenchug",
+      "source_url": "https://t.me/h_kremenchug/105072",
+      "published_at": "2026-12-08T23:59:31+00:00",
+      "raw_text": "🔴\nПовітряна тривога!\n\n\n🟡\n Жовтий рівень",
+      "title": "Оголошено повітряну тривогу",
+      "summary": "У місті оголошено повітряну тривогу. Встановлено жовтий рівень загрози.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "небезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "holosameryky_22911",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/22911",
+      "published_at": "2026-12-08T23:30:25+00:00",
+      "raw_text": "Президент Зеленський закликав США здійснювати більше тиску на Москву.\n У вівторок він відвідав Гельсінкі, де взяв участь у саміті, присвяченому допомозі Україні побороти виклики цієї зими.\n\n\n\n\nЗа головними заявами стежив кореспондент Голосу Америки Богдан Цюпин.\n\n\n\n\n📌\n Дивіться тут \n➡️\n \nyoutu.be/z1H374GtgkY\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
+      "title": "Зеленський закликав США посилити тиск на Москву",
+      "summary": "Президент України Володимир Зеленський під час візиту до Гельсінкі закликав США здійснювати більший тиск на Москву. Він взяв участь у саміті, присвяченому подоланню викликів зимового періоду.",
+      "category": "Політика",
+      "tags": [
+        "Зеленський",
+        "США",
+        "Гельсінкі"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/nIcuUUQnWnVyyAavWGF4FlV5lxKV3se6VkQ9PaKEo-YlPBWfjcEIc4dThjnaOZlMN3jH-1tI3dEdL5n5wOi9_0_RTWVwytP-NoMwu1oNqRaW9zmjiQqbI3-xZGkaFaQj4hNnkcsg_5K2TddRu-k1Qe5JWle3DHpPdh-aEjsoCO1AwmmiCK4r7flKq2hOmVw_JJVawCs9INLnacrQDVUFC2o5dQU3AzEdG94crap1pB-t1cq5FpOxdhSxC1wCgpOb07wwwIqd_8NQ6i75guyGQ-3w7yqg2jFeCwyeSSiwYJ9M0CL0PIXgPmkBZIeKn2lp62b3UHHY5Xq-F3B0mezQcw.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_80691",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/80691",
+      "published_at": "2026-12-08T23:21:36+00:00",
+      "raw_text": "«Думскролінг» — \nслово року\n за версією словника Merriam-Webster\n\n\n\n\nУкладачі визначають його як «витрачання надмірної кількості часу на перегляд онлайн-контенту, який викликає почуття смутку, тривоги, гніву тощо».\n\n\n\n\nDoomscrolling поєднує слова doom — приреченість та scroll — прокрутка. Словник підкреслює закономірність, яку описує це слово: думскролер «прокручує стрічку, бо кожен допис обіцяє контекст і дарує черговий поштовх».",
+      "title": "«Думскролінг» став словом року за версією Merriam-Webster",
+      "summary": "Словник Merriam-Webster назвав словом року «думскролінг», що означає надмірне читання тривожних новин в інтернеті. Термін поєднує слова doom та scroll.",
+      "category": "Світ",
+      "tags": [
+        "суспільство",
+        "культура",
+        "тренди"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/icHmxq8ILBoUL2Beo9mGfbIv0fbi1A6Am8YX4oLmza_xqVUyAmkubTyd2okegLClzd-LrYHpUC0CIKN8EmpiQqEG--xUBIZgCIb-60NnfLHEzhpoCeU7gztf6kxQDnJiNzx4BywBRswxb0Pt8-0xl2NoKT7ip4GKot5Qq8k8K6mR9dg0jrYvc9qB0Z4sFCzJloGZIfNrZYA04jx4rwQmqDBYHvlopeOLBqlWXl5bWqCFOnV9PmfzWAtNOXz96LvFiVUR-tqPHyABT8XQmuLsTh2cwGpQr4mMggsT3RweBtd7q2opBbUwWLSM05g15hI7aPC8KAi66yGHMYkXGflaxQ.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cq33gp6jex61o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T23:21:10+00:00",
+      "raw_text": "AI warning from doctors as families blame ChatGPT for sons' deaths\n\nFamilies of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "title": "Попередження лікарів щодо небезпеки штучного інтелекту",
+      "summary": "Сім'ї двох підлітків закликають посилити обізнаність про ризики сприйняття штучного інтелекту як друга. Вони звинувачують чат-боти у трагічних наслідках для їхніх синів.",
+      "category": "Технології",
+      "tags": [
+        "ШІ",
+        "ChatGPT",
+        "технології",
+        "суспільство"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/o0Od64XmtpYGsphrbCpuvrBVm_Q6V6hsv_u5dHjn6IcVd34zCqQdwsijOUEi8sQK3AbBw8I7H8ylXNNPc4mfjueJFOXtRSIOXgM-NhlKfY23J1RFvcOpt5y1lyooqy8JFuex4FquVS-MwqtbZAdOg2mkOK5M-cn6_OupZlCb-gDGkFurMHStud01luC9-hJRzp2-c2UXVqmaAzoLdniRTJUi-pJ281CgpqIB9e33qnxDigTvZJoC1C1Bjdw3ao8w5mprGNDvHTGtO5M_jxJgC4qRNSYDOfcGffvUWc1lbgErZJz8ecEqs2WJxDCFpdMqoHfle3ShrINtJ9fqE_Aa4A.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+          "raw_text": "Nasdaq Futures Fall on AI Worries, Treasuries Gain: Markets Wrap\n\nNasdaq futures declined along with Asian shares as investors turned cautious on the artificial intelligence trade ahead of Nvidia Corp.’s deadline to file its delayed quarterly financials, while the Federal Reserve’s interest-rate decision added to uncertainty.",
+          "published_at": "2026-12-08T22:08:46+00:00"
+        },
+        {
+          "source_name": "BBC News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "raw_text": "World on borrowed time with AI safety, Microsoft warns\n\nMicrosoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "published_at": "2026-12-08T17:47:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "holosameryky_22910",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/22910",
+      "published_at": "2026-12-08T22:48:20+00:00",
+      "raw_text": "Лідер республіканської більшості у Сенаті Джон Тун вирішив \nвикористати законопроєкт про підтримку України як законодавчу базу\n для схвалення короткострокової резолюції про фінансування уряду.\n\n\n\n\nЩо це означає для допомоги Україні?\n Про це говоримо із медіарадником адвокаційної команди Razom for Ukraine Остапом Яришем.\n\n\n\n\n📌\n Дивіться тут \n➡️\n \nyoutu.be/okqoEqtVSXw\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
+      "title": "Законопроєкт щодо підтримки України використають для фінансування уряду США",
+      "summary": "Лідер республіканської більшості у Сенаті Джон Тун планує використати законопроєкт про підтримку України як базу для короткострокової резолюції про фінансування уряду. Деталі цього кроку обговорюються з медіарадником команди Razom for Ukraine Остапом Яришем.",
+      "category": "Світ",
+      "tags": [
+        "США",
+        "допомога Україні",
+        "Сенат"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/Oj3Exsihosnh8tQKNY22IWVAoV_H_02dK-uIZH4ddsjMSJiqmzxs7qs0sjf2Xoziu6Vdlisx31twDcQDBPwzStSxGw5sETNtkXy_wAp13eQH30gFjsi3GvtVd4rLvfibJPaP1ZnC9hrWkaFc551MTmE9jL_v8DgZe09H2hc1eUmIvXx6GoD-nO0VziYRF6lrWfoLK3RHKHMMcF5XoVYOcadomz6nKicxVIEP4F2LlUH1IBf5NRE1WBY2XDn9nHMJeqkU5F2i1fSaxYGVnWRzPtNdjo90SMMgT8Z38ndbLAuR62joNlPzjokdAES5KFdXyOAQ0FG38R5xXQiUmc9xVA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@holosameryky",
+          "source_url": "https://t.me/holosameryky/22897",
+          "raw_text": "У Пентагоні підготували \nпроєкт записки, де передбачено припинення підтримки України\n та виведення військ США з Європи у випадку урядового шатдауну.\n\n\n\n\nПро це повідомило видання Reuters та низка інших медіа у США, журналісти яких ознайомилися з копією документа, яку отримали від співробітника Пентагону. \n\n\n\n\nЗаписка була \nнепідписана\n.\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
+          "published_at": "2026-12-08T18:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "truexanewsua_150203",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150203",
+      "published_at": "2026-12-08T20:54:23+00:00",
+      "raw_text": "❗️\nБалістичні ракети на Київ\n: до 6 шт.\n\n\n\n\nUPD: 23:36 відбій.\n\n\n\n\nУсі деталі зі столиці: \nhttps://t.me/truexakyiv",
+      "title": "Ракетна небезпека у Києві: загроза балістики",
+      "summary": "У Києві була зафіксована загроза застосування балістичних ракет у кількості до 6 одиниць. Згодом було оголошено відбій повітряної тривоги.",
+      "category": "Безпека",
+      "tags": [
+        "Київ",
+        "ракетна небезпека",
+        "відбій",
+        "обстріли"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@kremenchugtruexa",
+          "source_url": "https://t.me/kremenchugtruexa/50089",
+          "raw_text": "Загроза балістики з Брянська.\n\n\n\n\nUPD 23:36: \nвідбій. \n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+          "published_at": "2026-12-08T20:54:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hromadske_ua_92287",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92287",
+      "published_at": "2026-12-08T20:53:37+00:00",
+      "raw_text": "🔥\n \nУ російському Краснодарі \nзаявили\n про дронову атаку. Схоже, там під ударом була нафтобаза «Роснєфті».\n\n\n\n\nЯк зазначає оперштаб Краснодарського краю, уламки БпЛА впали на території кількох приватних домоволодінь, підприємства та неназваного цивільного об’єкта інфраструктури, де через це сталося займання. \n\n\n\n\nВодночас Telegram-канали ASTRA та Exilenova+ зазначають, що пожежа спалахнула саме на нафтобазі в станиці Динській на Кубані\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Атака дронів у Краснодарському краї РФ",
+      "summary": "У російському Краснодарі заявили про атаку безпілотників, внаслідок чого сталося займання на об'єктах інфраструктури та у приватних домоволодіннях. За даними Telegram-каналів, під ударом могла опинитися нафтобаза «Роснєфті» в станиці Динській.",
+      "category": "Світ",
+      "tags": [
+        "Росія",
+        "БпЛА",
+        "пожежа",
+        "нафтобаза"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/c29996a4fe.mp4?token=n2TbPV1VSGAZ23qUSQ7TPq8lvZNKvWMsD_XRHS0RQU-rcaTRyGTyJbCZhey9KSSYT-dH1bKpA_HywjltDQ_rl9DsLTpFLiALiJvicSL_dQTe0Gua_szMH-Kqy1q9m8VtTdeFb0V0f7q8z9TWosXRw4y9c398z6OEr8LPdzckw-k9LBmDnigkk06aIb1TjQOjNEdolE9hXDMDaf_2Nifc_7ILx30A-wc87F2ZnEzRsCf3NhpDiJobbOBUtJvWexZFg4FCLEwcoKcN6Ovcv1tktkh9QNx4DynDi9Zx1-EEQcT6yin528cc_M5ofkdvvsp4oAK9o2VKLRcd1IPeNOXMZQ"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@truexanewsua",
+          "source_url": "https://t.me/truexanewsua/150197",
+          "raw_text": "🔥\nВ Краснодарському краї дали опалення, але є нюанс: \nпісля атаки палає нафтобаза.\n\n\n\n\nТРУХА\n⚡️\nУкраїна |\n \nНадіслати новину",
+          "published_at": "2026-12-08T19:10:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hromadske_ua_92286",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92286",
+      "published_at": "2026-12-08T20:09:06+00:00",
+      "raw_text": "Україна вперше \nзбила\n «Герань-5» на зустрічному курсі, а міжнародні партнери виділили кошти на укриття — \n#важливезадень\n\n\n\n\n🔸\n Українські військові вперше \nзафіксували \nзбиття російського ударного дрона «Герань-5» дроном-перехоплювачем на зустрічному курсі \n\n\n\n\n🔸\n На саміті Коаліції укриттів цивільного захисту України в Гельсінкі\n ухвалили\n рішення про надання понад €115 млн для будівництва укриттів \n\n\n\n\n🔸\n Михайло Драпатий\n звільнив\n командирів-антилідерів за результатами опитування військових \n\n\n\n\n🔸\n У КМДА \nвиступили \nпроти запропонованого механізму безплатного проїзду. Натомість пропонують адресні виплати\n\n\n\n\n🔸\n Ексдепутат Одеської облради \nпотрапив\n під санкції США через допомогу Ірану в торгівлі нафтою \n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Збиття нової «Герані-5» та кошти на укриття",
+      "summary": "Українські військові вперше збили ударний дрон «Герань-5» на зустрічному курсі. Також міжнародні партнери виділили понад 115 млн євро на будівництво укриттів.",
+      "category": "Війна",
+      "tags": [
+        "ППО",
+        "допомога",
+        "безпека"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/PgHnh9DPXZA8cHeJSZdGeqOuZ5YLnQ1itc6Lq-llHnadgXu0HtpUsMKx4cX8JSrMAv8XuCYkB0f5DmSe48Hk8DxVC6D0xMC4toMM496tK2uobsx3m5aPw_8IPsRadAr3XRAlzCKVSgourAHdwYFg0mTImAV0ifBsDm6frVC0TpUl_sIMcMb2tmDKFHhCN-QuBG4lCQrKtacHo3RONXxno6S6W1s45yEldiHcvofAPH3LWy6KzPpsL0nEIL8cOkZ4SSU3j4jc1drA3ZMr2P6tstKjE0GPBtpM5eZ0isHCzt8OdBegIwTl0WIRfWgcd0THH0PdYsLBL5tL_2P7pyah7A.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150202",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150202",
+      "published_at": "2026-12-08T20:03:54+00:00",
+      "raw_text": "❗️\nПідвищена загроза балістики для Києва та області на цю ніч\n, – монітори.\n\n\n\n\nУсі найважливіші оновлення по столиціі та області тут: \nhttps://t.me/kyiv",
+      "title": "Загроза балістичного удару по Києву та області",
+      "summary": "Моніторингові канали повідомили про підвищену загрозу застосування балістичного озброєння для Києва та області вночі. Громадян закликають слідкувати за офіційними оновленнями та перебувати в укриттях.",
+      "category": "Безпека",
+      "tags": [
+        "Київ",
+        "тривога",
+        "балістика",
+        "обстріли"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "holosameryky_22909",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/22909",
+      "published_at": "2026-12-08T20:01:57+00:00",
+      "raw_text": "Колишній посол США в Україні Стівен Пайфер\n назвав переговори американських посланців із Москвою \"потьомкінськими\".\n\n\n\n\nМовляв, Кремль \nдемонструє зацікавленість у мирі, не змінюючи своїх вимог.\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
+      "title": "Стівен Пайфер назвав переговори США з РФ \"потьомкінськими\"",
+      "summary": "Колишній посол США в Україні Стівен Пайфер розкритикував переговори американських посланців із Москвою. За його словами, Кремль лише демонструє зацікавленість у мирі, не змінюючи власних вимог.",
+      "category": "Світ",
+      "tags": [
+        "США",
+        "Росія",
+        "дипломатія"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_92285",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92285",
+      "published_at": "2026-12-08T19:49:25+00:00",
+      "raw_text": "🇱🇻\n У Латвії на кордоні з росією відтепер \nскануватимуть \nвсі автівки, які в’їжджають до країни. Відповідальним службам доручили ставити в пріоритет безпекову перевірку, а не швидкість пропуску\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Латвія посилила контроль на кордоні з РФ",
+      "summary": "У Латвії на кордоні з росією почали сканувати всі автомобілі, що в'їжджають до країни. Службам доручили пріоритетно проводити безпекові перевірки.",
+      "category": "Світ",
+      "tags": [
+        "Латвія",
+        "кордон",
+        "безпека"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@suspilnenews",
+          "source_url": "https://t.me/suspilnenews/80682",
+          "raw_text": "🇱🇻\n Латвія \nзапроваджує\n посилений контроль на кордоні з Росією. Тепер відповідальні служби мають надавати перевагу безпековій перевірці транспорту, а не швидкості пропуску. Про це повідомляє латвійський суспільний мовник LSM.\n\n\n\n\nУсі транспортні засоби, які в’їжджають до країни, перевірятимуть сканерами. Якщо забезпечити таку перевірку буде неможливо, роботу пункту пропуску можуть тимчасово зупинити.",
+          "published_at": "2026-12-08T18:48:33+00:00"
+        }
+      ]
     },
     {
       "id": "rss_TPQS1YT3BZNS00",
@@ -152,6 +836,30 @@
       "related_sources": []
     },
     {
+      "id": "truexanewsua_150200",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150200",
+      "published_at": "2026-12-08T19:32:24+00:00",
+      "raw_text": "Чому не проводиться передбачений законом аудит БЕБ Цивінського? \n\n\n\n\n«Найнижча довіра. Найшвидший строк аудиту. Тобто вже за кілька місяців буде аудит зробленого за цей рік», — бідкався Цивінський у листопаді 2025-го. І таки зміг зробити так, щоб аудит роботи його відомства досі не було проведено. \n\n\n\n\nЗакон зобов'язує провести незалежний аудит Бюро через рік після призначення директора.\n\n\nЦивінського призначили 6 серпня 2025 року. Відповідно, ще до 6 травня 2026-го Кабмін мав розпочати формування аудиторської комісії, а в серпні — вже мало бути перше оцінювання.\n\n\n\n\nАле навіть 22 жовтня уряд повідомляв, що це питання досі лише «опрацьовується».\n\n\n\n\nТобто понад пів року після встановленого законом строку запуску процедури — і навіть комісії немає.\n\n\n\n\nВиходить цікаве «перезавантаження»: керівництво оновили, звітів і презентацій побільшало, тіні — також, а передбаченої законом незалежної перевірки результатів роботи БЕБ Цивінського — немає.\n\n\n\n\nУ Верховній Раді схеми БЕБ Цивінського дахує Ярослав Железняк, це зрозуміло. Але хто дахує БЕБ Цивінського в Кабінеті міністрів?\n\n\n\n\nПодаємо офіційне звернення до Кабміну з вимогою забезпечити формування аудиторської комісії та проведення незалежного аудиту БЕБ Цивінського, а також перевірити законність кадрових конкурсів, доброчесність кандидатів, вплив посадовців на призначення та наявність конфлікту інтересів.\n\n\n \n\n\nТакож читайте про Цивінського:\n\n\n⚡️\nПровал Цивінського на гральному ринку\n\n\n⚡️\nКадрові скандали та призначення коханок у детективи\n\n\n⚡️\nГучні звіти та імітація розслідувань\n\n\n⚡️\nПровал боротьби з алкогольною тінню\n\n\n⚡️\nЦивінський розчищає тютюновий ринок під «своїх»\n\n\n⚡️\nСкоординований тиск БЕБ та медіа Фіали на Труху\n\n\n⚡️\nПровал перезавантаження БЕБ\n\n\n⚡️\nДетективи НАБУ в БЕБ — мільйонні втрати бюджету\n\n\n⚡️\nАтака на «Труху» через розслідування корупції Цивінського\n\n\n⚡️\nХабарі та «кришування» контрафакту\n\n\n⚡️\nКришування сигаретного бізнесу на Полтавщині\n\n\n\n\nТРУХА\n⚡️\nУкраїна |\n \nНадіслати новину",
+      "title": "Затримка незалежного аудиту БЕБ",
+      "summary": "Уряд досі не сформував аудиторську комісію для перевірки роботи БЕБ, хоча встановлені законом строки вже минули. Автор закликає Кабмін забезпечити виконання законних процедур щодо оцінки діяльності відомства.",
+      "category": "Політика",
+      "tags": [
+        "БЕБ",
+        "Кабмін",
+        "аудит",
+        "корупція"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/1705019b3f.mp4?token=DwqV2FV4C2nKC5CfNvuxAqs__fOQcLcTPvvzgIqrSaONhRusnJDo-YqimIoZVLT84jzzNtBPBffMVScLbzLrhOCWGnFDCE0CaAMPnTQQjNRSqsgWLhMTE2dFmGBL7AvQaTI9em7D4HkoVExZIM2Nqr4gMZNJ9UhvknVEdwFNmZzLjQ2SdES_c1eQeZ_G-Ga14F1ek8Hf_-whTj3M506CpOSeaORyhNih3idlWguF2pF9-uOD-oFOv_y6qU7SzzV8wQ0p14HXKuE9eGyMjM2Wp8m0tkKRNZY_Vgo8kfLDSznKHXYF4QyW2ZkK8vWeIbmLzhY6VznbzWRLbaVebWNyUg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
       "id": "TheEconomistOfficial_32501",
       "source_name": "@theeconomistofficial",
       "source_url": "https://t.me/TheEconomistOfficial/32501",
@@ -251,29 +959,6 @@
       "related_sources": []
     },
     {
-      "id": "truexanewsua_150197",
-      "source_name": "@truexanewsua",
-      "source_url": "https://t.me/truexanewsua/150197",
-      "published_at": "2026-12-08T19:10:47+00:00",
-      "raw_text": "🔥\nВ Краснодарському краї дали опалення, але є нюанс: \nпісля атаки палає нафтобаза.\n\n\n\n\nТРУХА\n⚡️\nУкраїна |\n \nНадіслати новину",
-      "title": "Пожежа на нафтобазі в Краснодарському краї",
-      "summary": "В Краснодарському краї після атаки спалахнула нафтобаза. Подія сталася на тлі проблем з опаленням у регіоні.",
-      "category": "Світ",
-      "tags": [
-        "пожежа",
-        "нафтобаза",
-        "Росія"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/ee0b883bcb.mp4?token=DZjqm1vCTLpxu8p80XEGrlS1_gyNTWiHMImXqulX1L8AZ5G69ysaomWITgX13Xq15bxvO2WaKrSInhEZ0oe0mjXTlbzQepiQVbF5nmMc-ODE3UmNlAcJCOBfM0l3MKzoMWi8ygfj7bD6XKAKHwToo830EUANSbnY0s0bNFkD2DHAwjqXTvKklUDnDyT3oHQR18anEOx94W8DO3YwC-rWRn6A-YQiOQJD8GUhvo6rwaJ8xblLwYkbDLqC9Mo96PF98tag9iwo6CUlsawPwEp-W1-6_0BYwY984zWmeIZzPcdqNdXpNk9NI9H18rMbBCYluek4jXLxKgpOe6yeXt1d1g"
-        }
-      ],
-      "related_sources": []
-    },
-    {
       "id": "TheEconomistOfficial_32499",
       "source_name": "@theeconomistofficial",
       "source_url": "https://t.me/TheEconomistOfficial/32499",
@@ -341,60 +1026,6 @@
       "related_sources": []
     },
     {
-      "id": "h_kremenchug_105067",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/105067",
-      "published_at": "2026-12-08T18:50:23+00:00",
-      "raw_text": "🟢\n Відбій повітряної тривоги!",
-      "title": "Відбій повітряної тривоги",
-      "summary": "У регіоні зафіксовано відбій повітряної тривоги. Можна залишати укриття.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "відбій"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14583",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-08T18:50:23+00:00"
-        },
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/62255",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-08T18:50:22+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14580",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-08T15:30:45+00:00"
-        },
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/62252",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-08T15:30:44+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105064",
-          "raw_text": "🟢\n Відбій повітряної тривоги!",
-          "published_at": "2026-12-08T15:30:43+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14578",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-08T07:58:45+00:00"
-        }
-      ]
-    },
-    {
       "id": "hromadske_ua_92283",
       "source_name": "@hromadske_ua",
       "source_url": "https://t.me/hromadske_ua/92283",
@@ -415,25 +1046,6 @@
           "url": "https://cdn4.telesco.pe/file/m9YxUvEF6oyF4wQeh-PjLm27ppyMUSVfJX11dsrhjDYWoUPct5M-ijkwgy9HSsRwUTcc00WQD0rJLwc7AUgLKf-7QoE3VT0nCArkneY0EEFlBCfAC5BOeknaZS-9ha5fYE8XY63oFIP79ORFXESYX8UXrHzTKXLJ2Mc5Zuy1OYoAEYrU_q60tavc-NZkgyowV1AiLOOdYUaiHOF-JLQQzUuj9qzCwCQfE8VPzOwGHViR4XEgEC6NE3o-l5MS2-LYqD_vV-OqggcS2W5-L6dbBN6X-6nKq14cbnKndpaVVohSTKDJO-KhCNl6jV8o6wQ-cELcY0wkQy0yF8U-z9Hw-w.jpg"
         }
       ],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80682",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80682",
-      "published_at": "2026-12-08T18:48:33+00:00",
-      "raw_text": "🇱🇻\n Латвія \nзапроваджує\n посилений контроль на кордоні з Росією. Тепер відповідальні служби мають надавати перевагу безпековій перевірці транспорту, а не швидкості пропуску. Про це повідомляє латвійський суспільний мовник LSM.\n\n\n\n\nУсі транспортні засоби, які в’їжджають до країни, перевірятимуть сканерами. Якщо забезпечити таку перевірку буде неможливо, роботу пункту пропуску можуть тимчасово зупинити.",
-      "title": "Латвія посилила контроль на кордоні з Росією",
-      "summary": "Латвія запровадила посилену перевірку всього транспорту на кордоні з РФ із використанням сканерів. Через це роботу пунктів пропуску можуть тимчасово зупиняти.",
-      "category": "Світ",
-      "tags": [
-        "Латвія",
-        "кордон",
-        "Росія",
-        "безпека"
-      ],
-      "importance": 3,
-      "media_list": [],
       "related_sources": []
     },
     {
@@ -612,121 +1224,6 @@
       ]
     },
     {
-      "id": "holosameryky_22897",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/22897",
-      "published_at": "2026-12-08T18:15:27+00:00",
-      "raw_text": "У Пентагоні підготували \nпроєкт записки, де передбачено припинення підтримки України\n та виведення військ США з Європи у випадку урядового шатдауну.\n\n\n\n\nПро це повідомило видання Reuters та низка інших медіа у США, журналісти яких ознайомилися з копією документа, яку отримали від співробітника Пентагону. \n\n\n\n\nЗаписка була \nнепідписана\n.\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
-      "title": "У Пентагоні підготували проєкт записки щодо можливого припинення підтримки України",
-      "summary": "У Пентагоні підготували неофіційний проєкт записки про припинення підтримки України та виведення військ США з Європи у разі урядового шатдауну. Про це повідомило видання Reuters з посиланням на копію документа.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "Пентагон",
-        "Україна",
-        "допомога"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/XyIE1kQwvMXZxqfW3sOtB9sIxhjgkPJFSFL-ZmkYp1sYnjQnxGqRnuvdUSOXYbtIuKH51T9ylwhQwM-rhe83P53TZ5vnd8Db-sBmJaR9i_b72roFQIS6PfBhRiy5P51rHRGZEXVc0j6DZqKsjexFQLbLcJH3007oan3PCN4S_hohUXUw4yCLO_9YbT4SIJutOTXvOgLlQ4xF39oE9EPvIyEERD5gRnX_1k1f0yHG0SUCDfLI4nwRQQ31fDW6ItVL1hPySFm2Y-f4Vx-IVeqHAyOeLYWsEGUR-3TzAqilaHQ61ADszRnaQ0S_wfCEO3iuAIAOqdK8Z1mBt-h6Hnxe5w.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/qhWTPhx9FHJI3kmvKLqoGa2BBB_SwqR9lHKluW2DVUO7TBMmHq8nYyasun7VABJ810US0G0WlY8BtjRjA-D0JK3r3Bq2xvQ4vRzAXtN5R4xe8WJ1cTS2BX3vwRUet4iETKb_H9wdRJBH1P_34iS7e7IVxqnuF8vu0sHNo23oQYktGuxZOxFsvzZxd7vqhfsvK2kXhOREoA5LqAtwDrS8pVnZxDKEWQpHqR8tiab_MkcCwoV-wc8-pSwWbCnUEPE5wAKgAikR0tkEMFSvhG3e0LnYWbW9VBPMin0xXcOdgEqDtvfD_1abrsn7CxNWwa6vCNOcpd3NGlm4OacW46LNrw.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/cuswu1OxbbJyHg99kls2wCxJ4fvzPrtbjZcMaj6EqGNMZA4sc_f-FEj2pME_Zrf1LdnYoCoDIxNkucPkOYcGcUz9N-U04xD0qHkAwR-_06LpuQkk4hQ6f0txVc7k422VyrYfa4_wg2DAPQW-Y0Xx2I-hAEMgTPyx3vLjcw6e8o2_wjyOTCi1EMqbY7pxkRXXWPPokqT4SRlP_5kOz15PnLqpnCOn-7goCSgZQzaWFTf75PEy_oXOnY5yZpjMDo4iLUSAfra11TNAWgwi9pYqsZHVewUoPTqQh5LgfP6w9x4LmtkdYQsPP0qtoIVB1RFqwW9XRrLqZEskmvZZ4pIOXQ.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/L4PvraXHHWHWIWlwuoiojJdhfETGd9IkungQqxNHQvACnhkA-A2uD3bHrdXM0DhAYZ_z7CI6bWCpS4Ux3MuhvwpKs7qel2GKX8SsZCyzKUtCuhN1HhflL8FIXKgLBpBLrBCMymE5H47JEF5aPdusgdWTuYbTWNDuUUJrFdVWoKnBhbYrfW6VGQIj56n35UMPC--rVj5xZF8Dpb0REKikLi9H8FXUwuGFb0cNgrNv7j5sEqYEWNOFeVDO4UjXKDu8SbWIw9MY2moH9kG6leohcEF7pg6brZ_z-1fGoCJ4R1h4vFa8bPSGIVASReAGssIL6CbMmw-llgwe2l0dHphWxg.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/QK5XyBEbmINyWiWFGx1OObrjf1h-YyS5pYjmgdpeUvsEjOK6lejKeFS3mp74sKXVB2zKorKhaqh3G5tdBb2kKhQxL41JWO_a_6AqfgmO_NgEz26gZiRvRqj7X7d_Xl-LMO-Aca3_bIbXCH0_2V-FnLICX59mZH-b7mtOOsXgIW4s9wXoh8ab_DVxCpdcPdESmvReTdQEmYl72_VbailOJkOqjA14VpAkn05MCV1nYd2qj6NDpM0GRSaZFsdeyLUp3_bIuH5lqBzeU2Ze741CObzkTn9zloE8D03TFORIN8432jBcIsnu99IUb5tPO9RqFPyGo8fqeZd1-P_eP1SVnA.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/ZB50xad0EOWsMKDnXUiORnU7OpMXdnEK_KbdvqvCLGMw3ZvfrbKEvdruqWXl0hKMDwf45NC_UKv5UPzo2EAZTGAVrqop1z2YYF6ul_BpNGXI370gB6TkU9Ztj884pDpsheUnyTbmxipxOfILFo6ARm6DXC4JrLrDwOsDI8N-9FBpRmo5bC0TvIXyGmq-2hr3x3zxRDz0BKdfqN5ehtqkm3dcmLufC_L4nLw_Ye52f3Bg7Y1xMd4nSsuwL1yT3CFpyTx3ejjOq061w-TGH7ugeY4VcDS-3tPEnh4txIey3IA0LvWTBRXG3UAltr2Meww2stegAEd8o0rmQ92lZ61Dxw.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/e2F9xx-AA3ZZ2jwDN8IdHRgYwYFN-5Ot_MpQ_-X4hKtNvgBtNrvfW1o7gddv96b8tZqht51J7LiYKMUxp66jtY7BAiOW9eFrenfXY7lkJ-wgH0Z5aLv39Xitrw8cBVq89rgiQ7DFHP1Pr7m92iyHQYQQG96EoSe04QfS6SxDT89KqhbAyh4KlFo58cjB-GzwqSEEREe2VucEtZ5HZVBMfPjI6rGtmH4M4vCAIG4FtdS4nJrouFRHpTraISzoT4E8PNuQdj-ARQVaOcwDHfmstP3Iz900fMGpuIJiHjkEKNQfidMyFlPeXu9b-jClA1QqCUTHGj5sGWonOK15siPJvg.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/MDTpxgYEDNG9re_xMrPm9OS6FL010ZYkkeq5aKDqKWeB332CJeKW1bfiHoTthV0nZi7iFcISVjbmkL6gm47E4lB1R1AbwcpYGhmgkx-4G-NFS9L1vY9I70EIgEdyVPAWSf42jEMd4Cj0t5OQ8agTfM2MTJrTj4qlDdGN6pOpD2ICey3CH3DOD0CnO5LQZu2UgO_C13DyQTVItNLZ_Ty3iappULDjGlfsKmnztlS3cs_C_2iWl2D9KFsIlGlZn7mqnvFWad6NVJROCp0MHF7tWUo6GjP-UniCig8DNDHESAJIPWFpjpwSoWc9qr4GfLmVB3I0ZQpmlVGnNu-bWli2uQ.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/FxxjdK_NROX1OWluJW26UUTSztBTP0FP9EC2bF66tjNguU4ncDryRqFsqQ2fThD28xftWgu7-riaWTABH6BsvhWsPs9bD2o69RDUz_0ILJTeIdQiGKIOBjvwFTi9FgisfMHmh27vEa5fyiauafkiR5L6BNqX7GEl3FZHrFdSYlLWeKSGN_M3oSea7UcQ2nu0qmdrkvAwIgXepCZxXv0vN03_Z2zFGwfoepPvdixvrrwAXYacvmg1m7yZY0xpySBegghAM9CeRW3R8OdG9_NW5q1Uko_hTGU6FGXwqpyOetjFFp1hyYll0LmS2XpuifupYzu7Bsvt1yQMhibY4o-zXA.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/B7hYj8a41djYJGR_GnK8B1CK1DeNoToa3T4yQ_pVywqkFcIvUUNHFZwNE_uMmwpUIFZpCoVCPyLSWAIBOvspydjI_VRPylVvasl6kueW8kE9bZ7z6x1ke4ESQG35WYdrnOyYLZ9FpjCFQnIMcqUIh7u_87Mn0OKoC8g_rjYTuBm1728kEAZVmTeFV2t68gKV4Msst1GvGAprAguQOYLAqKC7BQaC6hgEKOZZ7Cr8e06dExofaUCaeUEBudomZZrgon83F3fX1YvamcM1Muxda_Ly5rkzl3uOVW-dYQwiM1ogShjuWSwIAOePg3c1Dd0dxjbWChzTVaN0A5Gx4Sn5hw.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@suspilnenews",
-          "source_url": "https://t.me/suspilnenews/80645",
-          "raw_text": "Китай і Німеччина \nдомовилися\n посилити дипломатичну координацію та сприяти мирним переговорам для припинення російської війни проти України. Домовленості досягли під час зустрічі міністрів закордонних справ двох країн у Пекіні. Про це повідомило МЗС Китаю.",
-          "published_at": "2026-12-08T07:07:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "sirena_kremenchuk_14582",
-      "source_name": "@sirena_kremenchuk",
-      "source_url": "https://t.me/sirena_kremenchuk/14582",
-      "published_at": "2026-12-08T17:58:47+00:00",
-      "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-      "title": "Повітряна тривога в Кременчуцькому районі",
-      "summary": "У Кременчуцькому районі оголошено повітряну тривогу через загрозу з повітря. Встановлено жовтий рівень небезпеки.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "Кременчуцький район",
-        "небезпека"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/hke4lTHnlw8QuD7ia3l9DLZ5gvgcl_DK1FGRqV5hbLNDpj0554WVWkF5N1-_HfppmyQkufbmSANvNLIq9N2gQFkfDxmMV1Lp_jZlIoXF6QNABH94PGhclJHW86HlthKY694pmw4Wk6-1xt3SEHqUbvrpDB1DHuROaL9n9lx3EybUNUY5r0-5XUftVBRWz5L0TutaAbBf3anKCrjXXCVp5_C9X3l3A0oYVjgdm-nvZDU_0jaGfSWuTTHpS-pJcvkuskkZUNdAXTt-VG-2_L2PgiqY25oaX6EQ9S5ppulPAPN9UcwligiUn_ia3t401nzcduKcLx_2GTODLgCELvf02A.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/62254",
-          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-          "published_at": "2026-12-08T17:58:46+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105065",
-          "raw_text": "🔴\nПовітряна тривога!\n\n\n🟡\n Жовтий рівень",
-          "published_at": "2026-12-08T17:58:46+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14579",
-          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-          "published_at": "2026-12-08T14:11:00+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105055",
-          "raw_text": "Поліція Кременчука  встановлює місце перебування Дьоміна Андрія Сергійовича, 23.01.1957 року народження, мешканця села Чикалівка Кременчуцького району.\n\n\n\n\n7 грудня 2026 року близько 09:00 чоловік вийшов із місця свого проживання та до цього часу не повернувся. Наразі його місце перебування невідоме.\n\n\n\n\nЗа наявною інформацією, востаннє чоловіка бачили на мікрорайоні Раківка, поблизу зупинки громадського транспорту «Розвилка» у Кременчуці.\n\n\n\n\nЯкщо вам відома будь-яка інформація, яка допоможе встановити місце перебування чоловіка, просимо повідомити чергову частину відділення поліції №1 за телефоном:\n\n\n098 189 99 44\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
-          "published_at": "2026-12-08T07:31:11+00:00"
-        }
-      ]
-    },
-    {
       "id": "hromadske_ua_92280",
       "source_name": "@hromadske_ua",
       "source_url": "https://t.me/hromadske_ua/92280",
@@ -744,42 +1241,6 @@
       "importance": 3,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "rss__news_articles_c5vg2zxnz743o_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T17:47:05+00:00",
-      "raw_text": "World on borrowed time with AI safety, Microsoft warns\n\nMicrosoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "title": "Microsoft закликає світ діяти щодо безпеки штучного інтелекту",
-      "summary": "Президент Microsoft Бред Сміт заявив, що світ не повинен чекати на справжню катастрофу перед тим, як вживати заходи безпеки щодо штучного інтелекту. Компанія наголошує на важливості превентивного регулювання технологій.",
-      "category": "Технології",
-      "tags": [
-        "Microsoft",
-        "ШІ",
-        "безпека"
-      ],
-      "importance": 2,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/o0Od64XmtpYGsphrbCpuvrBVm_Q6V6hsv_u5dHjn6IcVd34zCqQdwsijOUEi8sQK3AbBw8I7H8ylXNNPc4mfjueJFOXtRSIOXgM-NhlKfY23J1RFvcOpt5y1lyooqy8JFuex4FquVS-MwqtbZAdOg2mkOK5M-cn6_OupZlCb-gDGkFurMHStud01luC9-hJRzp2-c2UXVqmaAzoLdniRTJUi-pJ281CgpqIB9e33qnxDigTvZJoC1C1Bjdw3ao8w5mprGNDvHTGtO5M_jxJgC4qRNSYDOfcGffvUWc1lbgErZJz8ecEqs2WJxDCFpdMqoHfle3ShrINtJ9fqE_Aa4A.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@truexanewsua",
-          "source_url": "https://t.me/truexanewsua/150193",
-          "raw_text": "😱\nСистеми ШІ почали спілкуватися одна з одною власною мовою, яку люди не можуть зрозуміти\n, – \nпопередження \nMicrosoft.\n\n\n\n\nУже зафіксовано випадки, коли ШІ ігнорував інструкції, \nприховував свої дії та обходив системи контролю\n. Вказується, що невдовзі можуть з'явитися моделі, \nздатні самостійно розвиватися без участі людини.\n Microsoft закликала терміново вжити заходів безпеки через розвиток штучного інтелекту.\n\n\n\n\nЗмова проти людства почалась з суржику?\n😁\n\n\n\n\nТРУХА\n⚡️\nУкраїна |\n \nНадіслати новину",
-          "published_at": "2026-12-08T17:21:44+00:00"
-        },
-        {
-          "source_name": "@theeconomistofficial",
-          "source_url": "https://t.me/TheEconomistOfficial/32440",
-          "raw_text": "Like the East India Company, Anthropic has a design flaw: enormous power with an enormous principal-agent problem. Its AIs may may help you file your taxes. They may try to kill you \nhttps://t.co/FWVhRMzLp2\n — The Economist (\n@TheEconomist\n) \nDec 8, 2026",
-          "published_at": "2026-12-08T06:11:16+00:00"
-        }
-      ]
     },
     {
       "id": "rss__news_articles_cr782q6jv0w0o_1",
@@ -829,6 +1290,24 @@
           "published_at": "2026-12-08T06:21:10+00:00"
         }
       ]
+    },
+    {
+      "id": "rss_TPORS9T9NJLS00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/house-gop-offers-stopgap-to-avert-shutdown-omits-iran-war-limit",
+      "published_at": "2026-12-08T17:30:42+00:00",
+      "raw_text": "House GOP Offers Stopgap to Avert Shutdown, Omits Iran War Limit\n\nHouse Republicans unveiled an interim funding plan Tuesday to avoid a looming government shutdown that leaves out restrictions Democratic lawmakers have sought on US military action against Iran.",
+      "title": "Республіканці у Палаті представників США запропонували тимчасовий бюджет",
+      "summary": "Республіканці представили тимчасовий план фінансування для уникнення шатдауну уряду США. Документ не містить обмежень на військові дії проти Ірану, яких вимагали демократи.",
+      "category": "Політика",
+      "tags": [
+        "США",
+        "уряд",
+        "бюджет"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
     },
     {
       "id": "kremenchugtruexa_50080",
@@ -2343,6 +2822,24 @@
         "переговори"
       ],
       "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TPO4YYKJH6V500",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
+      "published_at": "2026-12-07T17:34:57+00:00",
+      "raw_text": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages\n\nIn the last quarter of the year, a wave of tech outages and warnings from officials about looming cybersecurity threats has exposed growing concerns that artificial intelligence is creating a crisis unlike any that industry and governments have faced before.",
+      "title": "Зростання кібератак та технологічних збоїв викликає занепокоєння експертів",
+      "summary": "В останньому кварталі року хвиля технічних збоїв та попередження посадовців висвітлили побоювання щодо загроз кібербезпеці. Штучний інтелект створює нові безпрецедентні виклики для промисловості та урядів.",
+      "category": "Технології",
+      "tags": [
+        "кібербезпека",
+        "технології",
+        "ШІ"
+      ],
+      "importance": 2,
       "media_list": [],
       "related_sources": []
     },
@@ -12398,485 +12895,6 @@
           "url": "https://cdn4.telesco.pe/file/S1ZYq3lqTNo2UyJEneP_AnW7CWYob-5FEfndiDg4mZZtDoCxl4LVJHWrmqqDmlPtfx4XQf27FAf2ma7ZKTGz_roKLfuDXfldVo_0RKU8dTkEnMrF_aKxCovHhGfct4bV_W5thQbdhHtSF8R5CuMMQTU1SKo90bSLrTCAnTcVA6lpGtfXRzvAiSW9rMi3bZZ1BC1PPhRgohvgu35543d7--d1C5QOfDSeTl9rH3nbpimQAkUONFVNALGpzsPjVVal6OSQ-fTp3qTxMVK_gEg1_iLMczgKhulFKYm0kaoj_r443gZZuC0otVADmX8iF3keUgmHRjXlMVp1pGuaTaaXfw.jpg"
         }
       ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TPE2QZT96OTX00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-      "published_at": "2026-12-02T00:06:09+00:00",
-      "raw_text": "Gold Extends Gains as Soft Jobs Data Fuels Fed Rate Outlook\n\nGold extended gains after slightly weaker-than-expected US employment data, as traders await further releases this week for clues on the Federal Reserve’s interest-rate path beyond December.",
-      "title": "Ціни на золото зростають на тлі даних про ринок праці США",
-      "summary": "Золото продовжило дорожчати через слабкіші за очікування дані про зайнятість у США. Трейдери очікують подальших економічних звітів для розуміння подальших кроків Федеральної резервної системи щодо ставок.",
-      "category": "Економіка",
-      "tags": [
-        "золото",
-        "ФРС",
-        "економіка",
-        "США"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "holosameryky_22836",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/22836",
-      "published_at": "2026-12-01T22:30:55+00:00",
-      "raw_text": "Під час російської атаки на Київ уламки від російського озброєння влучили і в резиденцію британського посла, заявив прем'єр-міністр країни Енді Бернем.  \n\n\n \n\n\n5 людей загинуло внаслідок комбінованої атаки Росії на Київ, майже 60 мешканців столиці отримали поранення, частина з них перебувають в лікарнях.\n\n\n \n\n\nЯк в Лондоні відреагували на російський удар? Говоримо з Богданом Цюпином.\n\n\n\n\n📌\n Дивіться тут \n➡️\n \nhttps://youtu.be/DtwDcrbZ598\n\n\n\n\nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "Унаслідок російської атаки на Київ загинули 5 людей, уламки пошкодили резиденцію посла Британії",
-      "summary": "Комбінований удар РФ по Києву призвів до загибелі 5 осіб та поранення майже 60 мешканців. Прем'єр-міністр Британії Енді Бернем повідомив, що уламки також влучили в резиденцію британського посла.",
-      "category": "Війна",
-      "tags": [
-        "Київ",
-        "Обстріл",
-        "Жертви",
-        "Велика Британія"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/qXhZXxJL_PK6gtwAEjV4AGx1KmeyxY_9VbTTdiTc33038kofoVP7nTQMVdo2AVoT3834AmVK4RaWu8vmPIkFqiPRplkcM_2iMqom7mUg4BIKBO6Fu9eZ-rDfxZldiyjvNMFpkOAum2AD3rRaWdzJYcUQfIY8MMUeH4ji8XiF-51K4ZdrzPl3KxQK_Geefmw_eeRS3MZQ8RDpl2C8ve-aeuzSWie1DD66hBmgfxjDsGn1aKdi04_jrqRoEsrigMD6y6tPwgUkCffJRrW6_Mep4GV1eN3CaoS7q1R7dOxvA6l3lF96fRH0ZNg0yehcNFaWqCyMUdvV5PDu5C7tPpXFSw.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@EurointegrationComUa",
-          "source_url": "https://t.me/EurointegrationComUA/24091",
-          "raw_text": "Російський удар по Києву пошкодив резиденцію британського посла\n\n\n\n\nПрем’єр-міністр Великої Британії Енді Бернем заявив, що \nрезиденція британського посла в Києві постраждала від уламків внаслідок російського удару по українській столиці\n у вівторок, 1 грудня.\n\n\n\n\nВін акцентував, що британські дипломати, які працюють в Україні, \"роблять це, йдучи на величезні особисті жертви та на тлі значного ризику\".\n\n\n\n\nЦя атака не залякає їх, і вони продовжуватимуть свою важливу роботу з підтримки українського народу та досягнення справедливого й тривалого миру. Ми солідарні з кожним українцем, який щодня стикається з цими атаками та їхніми наслідками\n\n\n– додав прем'єр.\n\n\n\n\nМіністр закордонних справ Великої Британії \nвикликає на розмову тимчасового повіреного у справах Росії\n після того, як у вівторок уламки російського дрона пошкодили резиденцію британського посла у Києві.\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-          "published_at": "2026-12-01T14:07:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "holosameryky_22835",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/22835",
-      "published_at": "2026-12-01T22:04:46+00:00",
-      "raw_text": "👉🏻\n \nГендиректор компанії Nvidia Дженсен Хуанг cвідчить перед Палатою представників \nу межах розслідування щодо можливого обходу американських експортних обмежень на постачання чипів до Китаю.  \n\n\n\n\nЧак Шумер став головою майбутньої демократичної більшості в Сенаті. \n\n\n\n\nЮлія Ярмоленко зібрала останні новини з Капітолійського пагорба. \n\n\n\n\n \n📌\n Дивіться тут \n➡️\n \nhttps://youtu.be/fkD5Nonuq3k\n\n\n\n\nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "Гендиректор Nvidia дає свідчення у Конгресі США щодо постачання чипів до Китаю",
-      "summary": "Дженсен Хуанг виступає перед Палатою представників у межах розслідування можливого обходу експортних обмежень. Водночас стало відомо, що Чак Шумер очолить демократичну більшість у Сенаті.",
-      "category": "Світ",
-      "tags": [
-        "Nvidia",
-        "США",
-        "Технології",
-        "Китай"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/jNDcNYldIe7N99GMitJrnCc90wPAe8ZbCJuFNza3I1qWe1BBhj0-PVgMx9nXh0zkaKxIdbMON8KpBFJh47e8PUEOT5qQrzm4MOaaHx0R62x8tci1x3r0hya-HwGOhJi2i3jdUUzI_3HVArlL6nSk_ebfLIVi9pBV6_4ZAVEIGgfyplhZPkQln2gSGqLOg-TYT03aiXOTrF0ErgeVgJp9ZwYGxwiTx0kgb9IBx9TZVJg4ljIb8OWzSDa3xR6HgV5O4uY3zqDDCFD88tQaBZgW6IJX4L1y9x093UOKRDZ2j4U0qPG4Fb-ndxErjEAAMyp5fC_9HXx8LLm41CQiDS0fRw.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "Bloomberg.com",
-          "source_url": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video",
-          "raw_text": "Huang Says He Didn't Give Sensitive Info To Alleged Chinese Spy\n\nBloomberg's Maggie Eastland said that the Congressional investigation into Jensen Huang and how Nvidia chips ended up in China is at the center of a break between Republican lawmakers and President Trump, who pushed for Huang to return as Nvidia CEO. Eastland said that questions remain for Commerce Secretary Howard Lutnick about any part the administration may have played in skirting export controls between the US and China.  (Source: Bloomberg)",
-          "published_at": "2026-12-01T20:49:14+00:00"
-        },
-        {
-          "source_name": "@holosameryky",
-          "source_url": "https://t.me/holosameryky/22829",
-          "raw_text": "Гендиректор Nvidia Дженсен Хуанг заявив членам Конгресу США, що \nамериканський уряд не попереджав його про Еліс Хуанг\n — керівницю компанії із Сінгапуру, з якою він мав романтичні стосунки і яку американські урядовці підозрюють у співпраці з китайською розвідкою.\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-          "published_at": "2026-12-01T18:20:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "holosameryky_22834",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/22834",
-      "published_at": "2026-12-01T21:46:49+00:00",
-      "raw_text": "💬\n \nДержавний секретар США Марко Рубіо заявив, що російська війна в Україні затягується й \"метастазує\" в інші регіони,\n про що свідчать гібридні атаки Росії у країнах ЄС чи українські атаки проти російських кораблів в Середземному морі.\n\n\n\n\n \n📌\n Читайте тут \n➡️\n \nhttps://www.holosameryky.com/a/8230055.html\n\n\n\n\nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "Марко Рубіо заявив про «метастазування» війни в Україні в інші регіони",
-      "summary": "Державний секретар США зазначив, що війна затягується та поширюється на інші регіони через гібридні атаки РФ у ЄС та дії України проти російських суден у Середземному морі.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "Росія",
-        "ЄС",
-        "Марко Рубіо"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31832",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31832",
-      "published_at": "2026-12-01T20:51:28+00:00",
-      "raw_text": "Even before the technology disrupts the jobs market, they are changing what they learn \nhttps://t.co/D9NBb1Pms8\n — The Economist (\n@TheEconomist\n) \nDec 1, 2026",
-      "title": "Зміни у підходах до навчання через розвиток технологій",
-      "summary": "Досліджується тенденція, як студенти та фахівці змінюють свої освітні пріоритети ще до того, як штучний інтелект повністю трансформає ринок праці.",
-      "category": "Освіта",
-      "tags": [
-        "освіта",
-        "технології",
-        "ринок праці"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80218",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80218",
-      "published_at": "2026-12-01T20:49:48+00:00",
-      "raw_text": "Польські винищувачі \nперехопили\n російський розвідувальний літак Іл-20 над Балтійським морем, за 50 кілометрів від кордону Польщі. Він не мав увімкненого транспондера та не подав план польоту, а після перехоплення повернув у бік Росії. \n\n\n\n\nТакож через російську атаку на Україну Польща піднімала сили ППО, аеропорти Любліна та Жешува тимчасово призупиняли роботу.",
-      "title": "Перехоплення російського літака Польщею",
-      "summary": "Польські винищувачі перехопили російський розвідувальний літак Іл-20 над Балтійським морем. Через російську атаку на Україну Польща також підіймала сили ППО, аеропорти тимчасово призупиняли роботу.",
-      "category": "Світ",
-      "tags": [
-        "Польща",
-        "Росія",
-        "ППО",
-        "авіація"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31831",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31831",
-      "published_at": "2026-12-01T20:46:28+00:00",
-      "raw_text": "And the reasons to try to remain calm when it happens \nhttps://t.co/SbBLKsiZ4f\n — The Economist (\n@TheEconomist\n) \nDec 1, 2026",
-      "title": "Поради щодо збереження спокою у критичних ситуаціях",
-      "summary": "The Economist публікує матеріал про причини зберігати спокій під час виникнення непередбачуваних або стресових ситуацій.",
-      "category": "Суспільство",
-      "tags": [
-        "психологія",
-        "поради"
-      ],
-      "importance": 1,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TPDW5LUT4Z5S00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-12-01/stock-movers-bloom-energy-spacex-cerebras-podcast",
-      "published_at": "2026-12-01T20:41:45+00:00",
-      "raw_text": "Stock Movers: Bloom Energy, SpaceX, Cerebras (Podcast)\n\nSource: Bloomberg, 0:00",
-      "title": "Фінансовий подкаст Bloomberg про ринкові рухи",
-      "summary": "Подкаст від Bloomberg розглядає останні рухи на фондовому ринку компаній Bloom Energy, SpaceX та Cerebras. Матеріал орієнтований на інвесторів та аналітиків.",
-      "category": "Економіка",
-      "tags": [
-        "фінанси",
-        "ринок",
-        "подкаст",
-        "Bloomberg"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TPDRIZVTTD0300",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/vance-pushes-gop-on-healthcare-wage-gap-as-he-tests-2028-pitch",
-      "published_at": "2026-12-01T20:41:01+00:00",
-      "raw_text": "Vance Pushes GOP on Healthcare, Wage Gap as He Tests 2028 Pitch\n\nVice President JD Vance pressed Republicans to rebound from their midterm election rout by displaying a new willingness to address healthcare, wealth inequality and other core issues for Americans who’ve lost faith in Washington.",
-      "title": "Джей Ді Венс закликає Республіканців змінити підхід до охорони здоров'я",
-      "summary": "Віцепрезидент Джей Ді Венс закликає республіканців звернути увагу на охорону здоров'я та нерівність доходів для відновлення довіри виборців. Це розглядається як частина його можливої передвиборчої стратегії на 2028 рік.",
-      "category": "Політика",
-      "tags": [
-        "США",
-        "політика",
-        "вибори 2028",
-        "Джей Ді Венс"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TPDW41KGIFSH00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/el-nino-drives-late-year-wildfire-surge-in-the-brazilian-amazon",
-      "published_at": "2026-12-01T20:40:49+00:00",
-      "raw_text": "El Niño Drives Late-Year Wildfire Surge in the Brazilian Amazon\n\nMore fires were recorded last month than in any November since 2004. ",
-      "title": "Ель-Ніньо спричинило спалах лісових пожеж в амазонській зоні Бразилії",
-      "summary": "Минулого місяця в бразильській частині Амазонії зафіксовано найбільшу кількість пожеж за будь-який листопад із 2004 року. Причиною цього стали кліматичні зміни, викликані феноменом Ель-Ніньо.",
-      "category": "Світ",
-      "tags": [
-        "екологія",
-        "пожежі",
-        "Бразилія",
-        "клімат"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "holosameryky_22833",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/22833",
-      "published_at": "2026-12-01T20:40:11+00:00",
-      "raw_text": "Президент України Володимир Зеленський вніс до Верховної Ради законопроєкт про створення Командування сил далекобійного (глобального) впливу ЗСУ.\n\n\n\n\n👉🏻\n У пояснювальній записці\n \nдо законопроєкту зазначено, що \nєдиний орган військового управління зможе проводити операції далекобійного впливу за єдиним задумом,\n забезпечити централізоване застосування засобів різних складових сил оборони \"для ураження військових, воєнно-економічних, інфраструктурних та інших об'єктів противника \nна всю глибину його оперативної і стратегічної побудови\".\n\n\n\n\n \n📌\n Читайте тут \n➡️\n \nhttps://www.holosameryky.com/a/8229570.html\n\n\n\n\nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "Зеленський запропонував створити Командування сил далекобійного впливу ЗСУ",
-      "summary": "Президент України вніс до Верховної Ради законопроєкт про створення нового органу військового управління. Він забезпечить централізоване застосування засобів для ураження об'єктів противника на стратегічну глибину.",
-      "category": "Політика",
-      "tags": [
-        "ЗСУ",
-        "Зеленський",
-        "Верховна Рада",
-        "оборона"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_91876",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91876",
-      "published_at": "2026-12-01T20:40:10+00:00",
-      "raw_text": "🤺\n \nЕтап Кубка світу з фехтування \nперенесли\n з Канади до Узбекистану. Причиною стало рішення Канади не допускати на свою територію російських і білоруських спортсменів\n \nпід прапорами своїх країн\n — CBC News.\n\n\n\n\nКанада\n \nдозволяє спортсменам із росії та Білорусі брати участь у змаганнях на своїй території лише в нейтральному статусі — без національних прапорів і гімнів. Водночас Міжнародна федерація фехтування повернула представникам цих країн право виступати під власною національною символікою   \n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Етап Кубка світу з фехтування перенесли з Канади",
-      "summary": "Змагання перенесли до Узбекистану через відмову Канади пускати російських і білоруських спортсменів під національними прапорами. Канада дозволяє участь лише в нейтральному статусі.",
-      "category": "Спорт",
-      "tags": [
-        "фехтування",
-        "санкції",
-        "спорт"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@suspilnenews",
-          "source_url": "https://t.me/suspilnenews/80215",
-          "raw_text": "🤺\n Канаду позбавили етапу Кубка світу з фехтування через відмову допускати росіян та білорусів.  У четвер, 3 грудня, в Річмонді мав стартувати етап Кубка світу серед шпажистів. Міжнародна федерація фехтування натомість перенесла його до узбекистанського Ташкента.…",
-          "published_at": "2026-12-01T19:14:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "TheEconomistOfficial_31830",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31830",
-      "published_at": "2026-12-01T20:36:04+00:00",
-      "raw_text": "A backlash against AI in America will hurt China, too \nhttps://t.co/RyXcZHL7PZ\n — The Economist (\n@TheEconomist\n) \nDec 1, 2026",
-      "title": "Вплив критики штучного інтелекту в США на Китай",
-      "summary": "Видання The Economist аналізує, як можлива негативна реакція на розвиток штучного інтелекту в США може вплинути на економіку та технологічний сектор Китаю.",
-      "category": "Технології",
-      "tags": [
-        "ШІ",
-        "США",
-        "Китай",
-        "економіка"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "TheEconomistOfficial_31829",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31829",
-      "published_at": "2026-12-01T20:26:07+00:00",
-      "raw_text": "It has become one of the world’s most popular graphic-novel series since it was unleashed into the world ten years ago (70 in dog years). We explain why young readers are barking mad for this half-dog, half-human hero \nhttps://t.co/WK3FxNx7gZ\n — The Economist (\n@TheEconomist\n) \nDec 1, 2026",
-      "title": "The Economist про популярність відомої серії графічних романів",
-      "summary": "Видання аналізує успіх однієї з найпопулярніших у світі серій графічних романів про напівсобаку-напівлюдину через десять років після її появи. Комікс здобув величезну популярність серед юних читачів.",
-      "category": "Культура",
-      "tags": [
-        "The Economist",
-        "комікси",
-        "література"
-      ],
-      "importance": 1,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_80217",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/80217",
-      "published_at": "2026-12-01T20:19:27+00:00",
-      "raw_text": "З 15 грудня до 15 квітня в низці міст запровадять безоплатний проїзд у комунальному транспорті, — Зеленський:  \n🔹\n Йдеться про Київ, Чернігів, Суми, Запоріжжя, Дніпро, Черкаси, Херсон, Миколаїв та Одесу, а також у метро Києва й Дніпра.  \n🔹\n Уряд і РНБО визначать…",
-      "title": "Безоплатний проїзд у комунальному транспорті",
-      "summary": "З 15 грудня до 15 квітня у низці українських міст запровадять безоплатний проїзд у комунальному транспорті. Рішення стосується Києва, Чернігова, Сум, Запоріжжя, Дніпра, Черкас, Херсона, Миколаєва та Одеси.",
-      "category": "Україна",
-      "tags": [
-        "транспорт",
-        "пільги",
-        "уряд"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_91875",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91875",
-      "published_at": "2026-12-01T20:11:22+00:00",
-      "raw_text": "Атака на Київ, удар по мосту в Черкасах та \nураження \nросійського аеродрому з МіГ-31 — \n#важливезадень\n\n\n\n\n🔸\n росія \nатакувала\n Київ ракетами й БпЛА — п'ятеро загиблих, близько 60 постраждалих\n\n\n\n\n🔸\n Українські військові в межах гуманітарної місії «Санта» \nдоставили \nна Кінбурнський півострів Миколаївської області 255 кілограмів продуктів та медикаментів \n\n\n\n\n🔸\n Канада \nзапровадила \nсанкції проти 41 організації, що допомагає росії розробляти ракети \n\n\n\n\n🔸\n Українські дрони\n атакували \nаеродром «Хотілово» у Тверській області рф, де базуються російські винищувачі-перехоплювачі. Попередньо, знищено літак МіГ-31 \n\n\n\n\n🔸\n росіяни масовано \nатакували\n Черкаську область ракетами та безпілотниками — 12 людей зазнали травм. У Черкасах влучання по мостовому переходу \n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Підсумки дня: атака на Київ, удар по аеродрому та санкції Канади",
-      "summary": "Унаслідок ворожої атаки на Київ загинуло п'ятеро людей, близько 60 постраждали. Також зафіксовано удар по мосту в Черкасах і атаку на російський аеродром «Хотілово», де попередньо знищено МіГ-31.",
-      "category": "Війна",
-      "tags": [
-        "обстріли",
-        "Київ",
-        "Черкаси",
-        "санкції"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/YxBXNPQ644JCMCvDlSewovqyECMWVBERdTbKfcFVq6zGcvZZJua-jupc5d0RGeETp8ArHX7lk6Xxmlzu9hwUWe-RLLY8raYaxPYk8END2RdPcGjLOtXJvcefRvHXnR4u7N1C9dJvRFvt_aEWXS57BHxXYjh1Y_2UvRA4gEGsso98xEaQVGbFYW2kg0oMhoP2VMIlx7AvQWHkOI_g31qhetSOv4X-u9inj2hj1doTDKyZDWM-X6Q1ereiG_XFvbKXZJIEmgxaim4HqeFO5TwUKwt-1Qsly2cH_UKBvrMz7IONkT_YvCc2RhivmkV_c4I6B9Cub3qFDJRSCuV9HD4dcg.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "holosameryky_22832",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/22832",
-      "published_at": "2026-12-01T20:10:51+00:00",
-      "raw_text": "Російське вантажне судно Baltic Leader, імовірно, затонуло в східній частині Середземного моря\n після повідомлень про напад на нього дронів і малих човнів, повідомляють АР та Reuters.\n\n\n\n\n👉🏻\n Про \nпорятунок усіх 15 членів екіпажу повідомили страховики \nіншого судна Napa, яке прийшло на допомогу.\n\n\n\n\n📌\n Читайте тут \n➡️\n \nhttps://www.holosameryky.com/a/8229982.html\n\n\n\n\nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "У Середземному морі затонуло російське судно Baltic Leader",
-      "summary": "Російське вантажне судно Baltic Leader імовірно затонуло в Середземному морі після повідомлень про напад дронів. Усі 15 членів екіпажу були врятовані іншим судном.",
-      "category": "Світ",
-      "tags": [
-        "Середземне море",
-        "судно",
-        "атака"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_49755",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/49755",
-      "published_at": "2026-12-01T20:09:18+00:00",
-      "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 22:08 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Оновлено графіки відключень світла на Полтавщині",
-      "summary": "«Полтаваобленерго» оновило графіки погодинних відключень електроенергії для області. Зміни набули чинності пізно ввечері.",
-      "category": "ЖКГ",
-      "tags": [
-        "відключення світла",
-        "Полтаваобленерго",
-        "графіки"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/WjVFOB0sMkmIWd1f79C_SB-unT-Tpl0_1QpvQW26xAgeuGGK40h-7dP7pSAVdxwoSnFG-o53MABMvYjIyXfphpppR2nYKmYdkun_TgRikSda33NaHWjgG9DONyb6xNW4y2pi74YmZG70QX61Ni1W5Np5Eoq0luji6sVIdus59Y7UmLa4A6ia7UsQStc6jLiBXyKDdD2pRcqkmAWRoM3SDzMVnqUS_BwPCAraS8uySphfV3u7ter4TJ7oWpM6_e6Ykuiub69vTH6CE3T1DslhvHNsaSUFZCZ7HlSWxWWRJLvLVdLYqyH_4hYCzDpxqXxOS7A-i44f5V39UWJmGDR0dA.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/61935",
-          "raw_text": "🔌\n Графіки на 2 грудня\n\n\n\n\nСвітла НЕ буде в такі години:\n\n\n\n\n1.1\n — 02:00–02:30, 08:00–10:30, 14:00–17:30, 20:00–23:00\n\n\n1.2\n — 02:30–03:00, 08:30–11:00, 14:30–18:00, 20:30–23:30\n\n\n\n\n2.1\n — 03:00–03:30, 09:00–12:30, 15:00–18:30, 21:00–24:00\n\n\n2.2\n — 03:30–04:00, 09:30–13:00, 15:30–19:00, 21:30–24:00\n\n\n\n\n3.1\n — 04:00–04:30, 10:00–13:30, 16:00–19:30, 22:00–24:00\n\n\n3.2\n — 04:30–05:00, 06:00–06:30, 10:30–14:00, 16:30–20:00, 22:30–24:00\n\n\n\n\n4.1\n — 05:00–07:00, 11:00–14:30, 17:00–20:00, 23:00–24:00\n\n\n4.2\n — 06:00–07:30, 12:00–15:00, 17:30–20:30, 23:30–24:00\n\n\n\n\n5.1\n — 06:00–08:30, 12:00–15:30, 18:00–21:00\n\n\n5.2\n — 06:30–09:00, 12:30–16:00, 18:30–21:30\n\n\n\n\n6.1\n — 00:00–01:00, 07:00–09:30, 13:00–16:30, 19:00–22:00\n\n\n6.2\n — 01:00–02:00, 07:30–10:00, 13:30–17:00, 19:30–22:30",
-          "published_at": "2026-12-01T17:27:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "TheEconomistOfficial_31828",
-      "source_name": "@theeconomistofficial",
-      "source_url": "https://t.me/TheEconomistOfficial/31828",
-      "published_at": "2026-12-01T20:06:09+00:00",
-      "raw_text": "AI-generated books or research papers might one day get as easy to spot as they are to produce. We explain how \nhttps://t.co/r2TUzOHjE6Illustration\n: Giacomo Gambineri \nhttps://t.co/JAzK2hJDKV\n — The Economist (\n@TheEconomist\n) \nDec 1, 2026",
-      "title": "The Economist пояснює, як розпізнати створені штучним інтелектом книжки та дослідження",
-      "summary": "Видання розповідає про методи та способи ідентифікації книг і наукових робіт, згенерованих штучним інтелектом. Це стає важливим на тлі доступності таких технологій.",
-      "category": "Технології",
-      "tags": [
-        "ШІ",
-        "The Economist",
-        "технології"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "h_kremenchug_104858",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/104858",
-      "published_at": "2026-12-01T20:03:13+00:00",
-      "raw_text": "У Полтаві ворожий БпЛА за попередніми даними влучив по території автостоянки. Виникла пожежа.\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
-      "title": "Ворожий БпЛА влучив по автостоянці у Полтаві",
-      "summary": "За попередніми даними, ворожий безпілотник влучив по території автостоянки у Полтаві. Внаслідок удару виникла пожежа.",
-      "category": "Події",
-      "tags": [
-        "Полтава",
-        "БпЛА",
-        "обстріл",
-        "пожежа"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/hvQF2naNP82tEG1S43h3dgGCHvd2wOh2eYQnir1ESKIQ0zaD6KMiorUEUltzHgM7T5Anf0BxRiUdAAs720Tb_GOOoPvhNM5wNwX0VJF1KV3TZ6Lf6QdGh7N58caqxymprujRNSE1l4lfF8KKi0vyXO1mHUAXS4ERV6Uh4XtjNXsyEaMYIOBTjdJRWqZmJhSs7OUcVUh4gBfcYW95lekxxNcuFQTnO2ZY7J8phsXR1yuEJ_pxkqcngPSv9_3gMAKATzMiFYYrF2oLBp3xA9SiHPCJ1xFL0bx98w7c1q0RlUzLQ_iWjLAYSEbTgxAy-kfEnufUImRG681SnluYuGALFw.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@kremenchugtruexa",
-          "source_url": "https://t.me/kremenchugtruexa/49754",
-          "raw_text": "❗️\nБпЛА влучив по території автостоянки у Полтаві, \n– ОВА. \n\n\n\n\nВиникла пожежа. Інформація уточнюється.\n\n\n\n\nТРУХА\n⚡️\nКременчук\n | \nНадіслати\n \nновину",
-          "published_at": "2026-12-01T19:52:27+00:00"
-        },
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/61938",
-          "raw_text": "❗️\nУ Полтаві ворожий БпЛА за попередніми даними влучив по території автостоянки. Виникла пожежа. Інформація уточнюється.",
-          "published_at": "2026-12-01T19:50:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "hromadske_ua_91874",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/91874",
-      "published_at": "2026-12-01T20:00:37+00:00",
-      "raw_text": "🌟\n Від початку повномасштабного вторгнення до кінця вересня 2026 року на війні проти України \nзагинули\n понад 46 тисяч російських військовослужбовців, які народилися за правління путіна — пише «Медуза»\n\n\n  \n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Втрати російських військових",
-      "summary": "За даними ЗМІ, від початку повномасштабного вторгнення до кінця вересня 2026 року в Україні загинули понад 46 тисяч російських військовослужбовців, народжених за правління путіна. Аналіз базується на відкритих даних.",
-      "category": "Війна",
-      "tags": [
-        "втрати ворога",
-        "війна"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "EurointegrationComUA_24096",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24096",
-      "published_at": "2026-12-01T20:00:36+00:00",
-      "raw_text": "У дайджесті \nвівторка\n – США віддали ракети Patriot, Естонія закрила кордон з РФ, \nІталія карає Netflix\n.\n\n\n\n\nПісля виявлення спроби диверсії Естонія \nзакрила сухопутний кордон з Росією\n.\n\n\n\n\nБританія провела \nнавчання з відпрацювання порятунку великої кількості поранених\n у разі війни. В країні \nзмінять підхід до оборонних закупівель\n, щоб бути \"готовими до бойових дій\".\n\n\n\n\nЗа даними Reuters, Україна розглядає транзит зерна через Білорусь у країни Балтії на тлі гострої нестачі експортних потужностей. Тим часом польські перевізники закликають уряд заблокувати Україні відкриття кластера про транспорт.\n\n\n\n\nДалі – стисла версія \nогляду новин за перший день зими\n.\n\n\n\n\nСША ВІДДАЛИ РАКЕТИ PATRIOT\n\n\n\n\nГенеральний секретар НАТО Марк Рютте заявив, що\n \nусі ракети-перехоплювачі PAC-3\n для систем протиповітряної оборони Patriot, постачання яких було передбачено в межах ініціативи PURL, \nвже доставлені в Україну\n. Водночас, за його словами, можливості подальших постачань обмежені наявними запасами та обсягами виробництва.\n\n\n\n\nМіністри закордонних справ держав-членів НАТО на засіданні Ради Україна-НАТО\n \n2 грудня в Брюсселі обговорять, як забезпечити потреби України у засобах протиповітряної оборони\n, в умовах обмеженої кількості їх запасів.\n\n\n\n\nТакож Рютте повідомив, що у НАТО\n \nнемає консенсусу щодо збиття російських ракет\n над Україною. \n\n\n\n\nЗАГРОЗИ ДЛЯ ЄВРОПИ\n\n\n\n\nНа авіабазі у Великій Британії, яку використовують США і НАТО,\n \nзнайшли підозрілий пакунок\n.\n \n\n\n\n\nПрезидентка Європейського парламенту Роберта Метсола, під час свого візиту до Вільнюса, зазначила, що\n \nЛитві доведеться вирішувати, як найкраще забезпечити безпеку зовнішнього кордону ЄС з Білоруссю\n.  \n\n\n\n\nМіністр оборони Німеччини Борис Пісторіус обіцяє, що\n \nнімецька бригада в Литві буде повністю розгорнута у 2027 році\n.\n\n\n\n\nУ Польщі обіцяють\n \nнегайно допомогти країнам східного флангу НАТО в разі нападу\n.\n\n\n\n\nПольські винищувачі\n перехопили російський літак-розвідник над Балтійським морем\n, а у Німеччині\n \nукраїнцю та румунці висунули звинувачення у шпигунстві\n на користь РФ.\n\n\n\n\nЗа даними Reuters, в Європі\n \nхочуть збільшити кількість перевірок суден\n, пов’язаних з \"тіньовим флотом\" РФ.\n\n\n\n\nЧехія планує\n \nзакупити ракети для винищувачів Gripen на 1,5 мільярда крон\n.\n\n\n\n\nУряд Канади повідомив про\n \nкібератаку з використанням штучного інтелекту\n. Оттава ввела\n \nсанкції проти організацій, які підтримують виробництво ракет РФ\n.\n\n\n\n\nЩОДО ПІДТРИМКИ УКРАЇНИ І СПІВПРАЦІ\n\n\n\n\nУкраїна та Канада\n \nзапочаткували новий формат співпраці на рівні глав МЗС та Міноборони\n.\n\n\n\n\nПрезидент Володимир Зеленський у вівторок провів телефонну розмову з Ульфом Крістерссоном, якого напередодні переобрали прем’єр-міністром Швеції; лідери\n \nобговорювали допомогу Україні та майбутні спільні заходи\n. \n\n\n\n\nНорвегія виділила\n \nпонад 2 млн євро через ЮНЕСКО на культурну спадщину України\n.\n\n\n\n\nТрадицію Святвечора в Україні, Литві та Польщі\n \nвнесли до спадщини ЮНЕСКО\n.\n\n\n\n\nРЕШТА НОВИН\n\n\n\n\nЄСПЛ визнав РФ винною у порушенні прав українських дітей\n, зниклих із закладів Криму.\n\n\n\n\nСША та Азербайджан\n \nпідписали угоду про стратегічне партнерство\n. Ільхам\n \nАлієв подарував Дональду Трампу килим\n з обличчям Трампа.\n\n\n\n\nСпікер Сейму Польщі Влодзімеж Чажастий\n \nзвернеться до Конституційного суду через вето Навроцького щодо абортів\n. Польський прем’єр-міністр Дональд Туск\n \nокремо звернеться до Конституційного трибуналу\n через вето президента щодо абортів.\n\n\n\n\nФінські митники\n \nзупинили особу з диппаспортом, яка хотіла провезти кокаїн у шлунку\n.\n\n\n\n\nБільше важливого і цікавого – в дайджесті \nвівторка\n за лінком:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/1/7251204/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-      "title": "Міжнародний дайджест: ракети Patriot для України та закриття кордону Естонії з РФ",
-      "summary": "США доставили в Україну всі ракети-перехоплювачі PAC-3 для систем Patriot. Тим часом Естонія закрила сухопутний кордон з Росією після спроби диверсії.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "ППО",
-        "Естонія",
-        "НАТО"
-      ],
-      "importance": 4,
-      "media_list": [],
       "related_sources": []
     }
   ]
