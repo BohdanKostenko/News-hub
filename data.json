@@ -1,12 +1,347 @@
 {
-  "updated_at": "2026-12-18 23:39",
+  "updated_at": "2026-12-19 02:37",
   "digest": [
-    "Китай отримує доступ до передових чіпів США через закордонні дата-центри, попри триваючі розслідування Конгресу щодо постачань Nvidia.",
-    "Луїджі Манджоне засуджено до 35 років тюрми за ідеологічне вбивство гендиректора UnitedHealthcare Браяна Томпсона.",
-    "Дональд Трамп підтвердив намір звільнити членкиню правління ФРС Лізу Кук і проводить переговори з президентом Південної Кореї у Флориді.",
-    "Унаслідок хакерської атаки на держслужбу фінансів Бельгії викрадено персональні дані 600 тисяч громадян."
+    "Нічні обстріли Харкова: зафіксовано чотири влучання дронів у різних районах міста, є пошкодження.",
+    "Наслідки атак по Україні: у Дніпрі та Запоріжжі внаслідок ворожих ударів є постраждалі та руйнування інфраструктури.",
+    "Єврокомісія посилила правила видачі віз росіянам, зобов'язавши їх підтверджувати відсутність участі у війні."
   ],
   "articles": [
+    {
+      "id": "suspilnenews_81260",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81260",
+      "published_at": "2026-12-19T02:32:08+00:00",
+      "raw_text": "Росія обстрілює Харків: упродовж ночі зафіксовано чотири влучання  Удари дронами прийшлися по Немишлянському, Київському, а також на межі Салтівського та Слобідського районів.  За інформацією міського голови Терехова, у Немишлянському районі безпілотник впав…",
+      "title": "Нічні обстріли Харкова",
+      "summary": "Російські війська здійснили атаку дронами по Харкову, зафіксовано чотири влучання у різних районах міста. За попередньою інформацією міського голови, є пошкодження.",
+      "category": "Війна",
+      "tags": [
+        "Харків",
+        "обстріл",
+        "БПЛА"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81259",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81259",
+      "published_at": "2026-12-19T02:09:32+00:00",
+      "raw_text": "Росіяни, які подаються на шенгенську візу відтепер мають \nпідтвердити\n, що не брали участі у війні проти України. Рішення про посилення перевірки ухвалила Єврокомісія.\n\n\n\n\nДо підтверджувальних документів тепер входить анкета щодо проходження військової служби, декларація про самостійне підтвердження відповідних відомостей. Окрім того, під час перевірки тепер можуть вимагати військовий квиток.\n\n\n\n\nОновлені рекомендації також передбачають посилення обмежень щодо туристичних віз і поїздок окремих митців до ЄС.",
+      "title": "Єврокомісія посилила правила видачі віз росіянам",
+      "summary": "Росіяни, які подаються на шенгенські візи, тепер зобов'язані підтверджувати відсутність участі у війні проти України. Єврокомісія також посилила обмеження щодо туристичних поїздок.",
+      "category": "Світ",
+      "tags": [
+        "ЄС",
+        "візи",
+        "Росія",
+        "санкції"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQ9SIPO32FWG00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/audio/2026-12-19/luigi-mangione-gets-35-years-conviction-in-maduro-betting-case",
+      "published_at": "2026-12-19T02:06:25+00:00",
+      "raw_text": "Luigi Mangione Gets 35 Years, Conviction in Maduro Betting Case\n\nSource: Bloomberg, 5:54",
+      "title": "Луїджі Манджоне засуджено на 35 років у справі про ставки Мадуро",
+      "summary": "Луїджі Манджоне отримав 35 років ув'язнення за обвинуваченням у справі про ставки, пов'язані з Мадуро. Інформацію надано агентством Bloomberg.",
+      "category": "Події",
+      "tags": [
+        "Суд",
+        "Світ",
+        "Криміналітет"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
+          "raw_text": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO\n\nLuigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
+          "published_at": "2026-12-18T23:28:20+00:00"
+        },
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
+          "raw_text": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case\n\nA US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.",
+          "published_at": "2026-12-18T22:42:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss_TQ9G9BKK3NYA00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
+      "published_at": "2026-12-19T01:42:53+00:00",
+      "raw_text": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse\n\nBlackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
+      "title": "Blackstone Mortgage Trust стягує борг за Термінал Верехаус у Нью-Йорку",
+      "summary": "Blackstone Mortgage Trust Inc. розпочинає процедуру стягнення за кредитом на суму 244 мільйони доларів щодо проєкту реконструкції поблизу Манхеттена. Раніше група інвесторів вклала в цей проєкт близько 2 мільярдів доларів.",
+      "category": "Нерухомість",
+      "tags": [
+        "Blackstone",
+        "Нью-Йорк",
+        "Нерухомість",
+        "Фінанси"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQ9OPNKK3NY900",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/australian-discounter-kmart-joins-hacked-brands-blaming-yotpo",
+      "published_at": "2026-12-19T01:25:08+00:00",
+      "raw_text": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo\n\nOne of Australia’s biggest discount retailers, Kmart, joined the long list of businesses that have lost data because of a cyberhack at third-party service provider Yotpo Ltd.",
+      "title": "Kmart постраждала від кібератаки через сервіс Yotpo",
+      "summary": "Австралійський ритейлер Kmart повідомив про витік даних через хакерську атаку на стороннього постачальника послуг Yotpo Ltd. Компанія поповнила список бізнесів, які постраждали від цього інциденту.",
+      "category": "Технології",
+      "tags": [
+        "кібербезпека",
+        "злом",
+        "Kmart",
+        "Yotpo"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81258",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81258",
+      "published_at": "2026-12-19T01:17:51+00:00",
+      "raw_text": "У Дніпрі пошкоджений навчальний заклад \nвнаслідок\n атаки РФ по місту ввечері 18 грудня. Поранені двоє людей — 17-річний хлопець та 48-річний чоловік госпіталізовані у стані середньої тяжкості. \n\n\n\n\nРуйнувань зазнав корпус Дніпропетровського мистецько-художнього коледжу культури, офісні приміщення та ліцей. Вчителі, які живуть поруч, а також директор закладу Юрій прийшли прибирати наслідки атаки.\n\n\n\n\n«Вибило вікна, вибило двері, побило деяку апаратуру, понівечили речі особисті, речі дітей деякі. Але ми тримаємось, все буде добре», — сказав директор.",
+      "title": "Наслідки вечірньої атаки РФ на Дніпро",
+      "summary": "У Дніпрі внаслідок ворожої атаки поранені двоє людей, пошкоджено навчальний заклад, коледж культури, офіси та ліцей. Зруйновано вікна та двері, тривають роботи з ліквідації наслідків.",
+      "category": "Війна",
+      "tags": [
+        "Дніпро",
+        "обстріл",
+        "постраждалі",
+        "руйнування"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/kdp4KHvNFXlFf3fgSqw22oA6hZYAgZVkOX31GBHzVw_0LZG7mWk6iT8E6gdqcORP66-P-U8qtm3C6JPzNJK4Pio2L2--1Kw75HAcLcA8hg4cA5urQyol6HEbax7rW6d9acx30tVpAAW0lD9AaccrNytaQz5oqgH8_OWBWEnpnx2Zvetu1JTRZ4R7-_ZrECJ-UziYKI_oR8Z2PvIEK8QZ6_ylAB8dlXWCdW5cXCYUNHy9Q9StZhaVxvny5BOyPOINSXZP8ezuH_3njOG6FbG7YfjVzMJFxkEVDakyM07ZGup6EZVLVkQM-oZQZG283zQd1r4A8GqoGLl1UiQPANn_Sg.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/o8VlC5PAYeAtbK9eo1AJistwbvZ-5MtuWNEgCyWcAZwypojPijPvlysjLhYZVUltVBQNxuQRTK3W7heqNBPc1XjWmRDqVsYfC90fXz76rIgwcEDelXow5QSRPp5FcMBwKdQ2HnhwTtCgYDp86Ypbb_xBQ6hpKeVQ7qX7vM1q2cfz_5Hhdk7Fx_k3FiMiZBQU3-bTZV8zs020IW-HnCPPYuOZHnFQVCobbmM-5ArTuPGR4nCpbQp93_OG3XIyb5kiFgZJ0IZFNiLqg5bt6mV3z-FB7vYLn-eQeoptk1Vi5QVMjxgCMOjwu5FqUSBCWBRE2Np9-x9QVxQ9Db5-Z9i2WA.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/kFgHwqYRvQ7fonmq_55j6EV4A3eWDfggGGh1M2bhS5Z0PKCCx448ZIcDKgZeoUTIZbmgSf1WCaV5Ev4ODAEBXzHX2v-72yJDPPgFsPXWaikiqqY3KFFvBPKNbin_j34gnsXUpp2K-bZ4xgVV8ADxzHyCIxGsjFlQt_fHKBFXLh94Eqo81Zbibxp0N1B9uDqbwH4QkYTN336hyTdASIrCIjDZ4PXzQYPjVoJ4e2csIR1qFmRmZaTypTdqux-AVXS26YIPvO132zq9br1vqUHWxXTuzlcH3aq441tHGVJSewUEQCgJyz97pRS75oMrGcBCbE9S7QDlmkkwK-zvrcB4yQ.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@hromadske_ua",
+          "source_url": "https://t.me/hromadske_ua/92812",
+          "raw_text": "😡\n У Дніпрі внаслідок російської атаки\n \nпостраждали\n \nдвоє людей, а також пошкоджено корпус мистецько-художнього коледжу\n\n\n\n\nпідписатися\n \n|\n \nпідтримати",
+          "published_at": "2026-12-18T21:16:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "h_kremenchug_105425",
+      "source_name": "@h_kremenchug",
+      "source_url": "https://t.me/h_kremenchug/105425",
+      "published_at": "2026-12-19T01:14:06+00:00",
+      "raw_text": "🟢\n Відбій повітряної тривоги!",
+      "title": "Відбій повітряної тривоги",
+      "summary": "У місті закінчилася повітряна тривога. Ситуація стабілізувалася.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "відбій"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14754",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-18T21:48:47+00:00"
+        },
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62738",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-18T21:48:46+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105423",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-18T21:48:35+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14752",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-18T20:40:31+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14750",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-18T18:37:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_81257",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81257",
+      "published_at": "2026-12-19T00:58:22+00:00",
+      "raw_text": "Росіяни атакували Вознесенівський район Запоріжжя. За попередньою інформацією, постраждали двоє людей, повідомив очільник ОВА Семікін.  Пошкоджено багатоповерховий житловий будинок, де також виникла пожежа.  Фото: Telegram/Михайло Семікін",
+      "title": "Удар по Запоріжжю: є постраждалі та руйнування",
+      "summary": "Внаслідок атаки РФ на Вознесенівський район Запоріжжя постраждали двоє людей. Пошкоджено багатоповерховий житловий будинок, де виникла пожежа.",
+      "category": "Війна",
+      "tags": [
+        "Запоріжжя",
+        "обстріл",
+        "постраждалі",
+        "пожежа"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81256",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81256",
+      "published_at": "2026-12-19T00:45:59+00:00",
+      "raw_text": "РФ \nатакувала\n енергетичний об’єкт у Нововолинську, що у Волинській області, повідомив міський голова Борис Карпус.",
+      "title": "Атака на енергооб'єкт у Нововолинську",
+      "summary": "Російські війська здійснили атаку на енергетичний об’єкт у Нововолинську на Волині. Про це повідомив міський голова Борис Карпус.",
+      "category": "Війна",
+      "tags": [
+        "Волинь",
+        "Нововолинськ",
+        "обстріл",
+        "енергетика"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQ7PHJT96OSI00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+      "published_at": "2026-12-19T00:34:52+00:00",
+      "raw_text": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania\n\nAmazon.com Inc. plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp.’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out and other operations.",
+      "title": "Amazon інвестує в ядерний проєкт Vistra у Пенсильванії",
+      "summary": "Amazon планує інвестувати у будівництво нових малих реакторів на ядерній станції Vistra у Пенсильванії. Цей крок спрямований на забезпечення енергією потреб штучного інтелекту та інших операцій компанії.",
+      "category": "Технології",
+      "tags": [
+        "Amazon",
+        "Енергетика",
+        "Штучний інтелект",
+        "Ядерна енергетика"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cmlydvp4wdw5o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T00:27:37+00:00",
+      "raw_text": "Married at First Sight UK cast members urge Ofcom to investigate show\n\nThe hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+      "title": "MAFS UK cast members urge Ofcom investigation",
+      "summary": "Cast members of Married at First Sight UK are calling for an Ofcom investigation following the show's cancellation. The suspension came after rape allegations emerged, which the accused men deny.",
+      "category": "Шоу-бізнес",
+      "tags": [
+        "TV",
+        "investigation",
+        "UK"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_uk_news_videos_c68x0x8pp517o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T00:16:22+00:00",
+      "raw_text": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing\n\nLuigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "title": "Luigi Mangione's sentencing details",
+      "summary": "Luigi Mangione received a prison sentence of over 35 years after pleading guilty to killing healthcare boss Brian Thompson in New York in 2024. The sentencing featured an apology and testimonies from the family.",
+      "category": "Світ",
+      "tags": [
+        "court",
+        "crime",
+        "USA"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "BBC News",
+          "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "raw_text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n\nBefore the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+          "published_at": "2026-12-18T23:54:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "sirena_kremenchuk_14755",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14755",
+      "published_at": "2026-12-18T23:59:26+00:00",
+      "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+      "title": "Повітряна тривога на Полтавщині",
+      "summary": "У Кременчуцькому районі оголошено повітряну тривогу. Встановлено жовтий рівень небезпеки.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "Кременчуцький район",
+        "Полтавщина"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62739",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-18T23:59:25+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105424",
+          "raw_text": "🔴\nПовітряна тривога!\n\n\n🟡\n Жовтий рівень",
+          "published_at": "2026-12-18T23:59:24+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14753",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-18T21:03:44+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14751",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-18T20:11:52+00:00"
+        }
+      ]
+    },
     {
       "id": "rss_TQ9LECR24U9200",
       "source_name": "Bloomberg.com",
@@ -58,32 +393,6 @@
       ]
     },
     {
-      "id": "rss_TQ9L6YKIP3IY00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-      "published_at": "2026-12-18T23:28:20+00:00",
-      "raw_text": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO\n\nLuigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
-      "title": "Луїджі Манджоне засуджений до 35 років тюрми за вбивство гендиректора UnitedHealthcare",
-      "summary": "Луїджі Манджоне отримав 35 років федеральної в'язниці за вбивство гендиректора UnitedHealthcare Браяна Томпсона. Суддя назвав цей злочин ідеологічним вбивством, спрямованим на надсилання повідомлення про систему охорони здоров'я.",
-      "category": "Світ",
-      "tags": [
-        "суд",
-        "США",
-        "злочин",
-        "здоров'я"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "BBC News",
-          "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-          "raw_text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n\nThe sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-          "published_at": "2026-12-18T22:41:40+00:00"
-        }
-      ]
-    },
-    {
       "id": "rss_TQ9H2AKJH6V600",
       "source_name": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-renews-wish-to-fire-fed-s-lisa-cook-with-report-due-soon",
@@ -116,25 +425,6 @@
         "хакери",
         "кібератака",
         "витік даних"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ7N7YKK3NY800",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-      "published_at": "2026-12-18T22:42:28+00:00",
-      "raw_text": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case\n\nA US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.",
-      "title": "Американського військового визнано винним у шахрайстві через ставки щодо Мадуро",
-      "summary": "Військовослужбовця США засуджено за шахрайство через ставки на платформі Polymarket щодо захоплення Ніколаса Мадуро. Це перший кримінальний судовий процес щодо ймовірного інсайдерського трейдингу на ринку прогнозів.",
-      "category": "Технології",
-      "tags": [
-        "США",
-        "суд",
-        "криптовалюта",
-        "ринок прогнозів"
       ],
       "importance": 3,
       "media_list": [],
@@ -219,60 +509,6 @@
       "importance": 4,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "sirena_kremenchuk_14754",
-      "source_name": "@sirena_kremenchuk",
-      "source_url": "https://t.me/sirena_kremenchuk/14754",
-      "published_at": "2026-12-18T21:48:47+00:00",
-      "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-      "title": "Відбій повітряної тривоги на Кременчуччині",
-      "summary": "У Кременчуцькому районі пролунав відбій повітряної тривоги. Ситуація стабілізувалася.",
-      "category": "Безпека",
-      "tags": [
-        "відбій",
-        "Кременчуцький район"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/62738",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-18T21:48:46+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105423",
-          "raw_text": "🟢\n Відбій повітряної тривоги!",
-          "published_at": "2026-12-18T21:48:35+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14752",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-18T20:40:31+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105421",
-          "raw_text": "🟢\n Відбій повітряної тривоги!",
-          "published_at": "2026-12-18T20:40:29+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14750",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-18T18:37:01+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105419",
-          "raw_text": "🟢\n Відбій повітряної тривоги!",
-          "published_at": "2026-12-18T18:37:01+00:00"
-        }
-      ]
     },
     {
       "id": "truexanewsua_150765",
@@ -367,37 +603,6 @@
       ]
     },
     {
-      "id": "hromadske_ua_92812",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/92812",
-      "published_at": "2026-12-18T21:16:56+00:00",
-      "raw_text": "😡\n У Дніпрі внаслідок російської атаки\n \nпостраждали\n \nдвоє людей, а також пошкоджено корпус мистецько-художнього коледжу\n\n\n\n\nпідписатися\n \n|\n \nпідтримати",
-      "title": "Наслідки атаки на Дніпро: двоє постраждалих",
-      "summary": "У Дніпрі внаслідок російського удару постраждали двоє людей. Також зафіксовано пошкодження корпусу мистецько-художнього коледжу.",
-      "category": "Війна",
-      "tags": [
-        "Дніпро",
-        "обстріл",
-        "постраждалі"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/kdp4KHvNFXlFf3fgSqw22oA6hZYAgZVkOX31GBHzVw_0LZG7mWk6iT8E6gdqcORP66-P-U8qtm3C6JPzNJK4Pio2L2--1Kw75HAcLcA8hg4cA5urQyol6HEbax7rW6d9acx30tVpAAW0lD9AaccrNytaQz5oqgH8_OWBWEnpnx2Zvetu1JTRZ4R7-_ZrECJ-UziYKI_oR8Z2PvIEK8QZ6_ylAB8dlXWCdW5cXCYUNHy9Q9StZhaVxvny5BOyPOINSXZP8ezuH_3njOG6FbG7YfjVzMJFxkEVDakyM07ZGup6EZVLVkQM-oZQZG283zQd1r4A8GqoGLl1UiQPANn_Sg.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/o8VlC5PAYeAtbK9eo1AJistwbvZ-5MtuWNEgCyWcAZwypojPijPvlysjLhYZVUltVBQNxuQRTK3W7heqNBPc1XjWmRDqVsYfC90fXz76rIgwcEDelXow5QSRPp5FcMBwKdQ2HnhwTtCgYDp86Ypbb_xBQ6hpKeVQ7qX7vM1q2cfz_5Hhdk7Fx_k3FiMiZBQU3-bTZV8zs020IW-HnCPPYuOZHnFQVCobbmM-5ArTuPGR4nCpbQp93_OG3XIyb5kiFgZJ0IZFNiLqg5bt6mV3z-FB7vYLn-eQeoptk1Vi5QVMjxgCMOjwu5FqUSBCWBRE2Np9-x9QVxQ9Db5-Z9i2WA.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/kFgHwqYRvQ7fonmq_55j6EV4A3eWDfggGGh1M2bhS5Z0PKCCx448ZIcDKgZeoUTIZbmgSf1WCaV5Ev4ODAEBXzHX2v-72yJDPPgFsPXWaikiqqY3KFFvBPKNbin_j34gnsXUpp2K-bZ4xgVV8ADxzHyCIxGsjFlQt_fHKBFXLh94Eqo81Zbibxp0N1B9uDqbwH4QkYTN336hyTdASIrCIjDZ4PXzQYPjVoJ4e2csIR1qFmRmZaTypTdqux-AVXS26YIPvO132zq9br1vqUHWxXTuzlcH3aq441tHGVJSewUEQCgJyz97pRS75oMrGcBCbE9S7QDlmkkwK-zvrcB4yQ.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
       "id": "ok_kremen_62736",
       "source_name": "@ok_kremen",
       "source_url": "https://t.me/ok_kremen/62736",
@@ -443,6 +648,12 @@
           "source_url": "https://t.me/kremenchugtruexa/50592",
           "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 18:59 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
           "published_at": "2026-12-18T16:59:19+00:00"
+        },
+        {
+          "source_name": "@kremenchugtruexa",
+          "source_url": "https://t.me/kremenchugtruexa/50604",
+          "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 23:09 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+          "published_at": "2026-12-18T21:09:17+00:00"
         }
       ]
     },
@@ -497,35 +708,23 @@
       ]
     },
     {
-      "id": "sirena_kremenchuk_14753",
-      "source_name": "@sirena_kremenchuk",
-      "source_url": "https://t.me/sirena_kremenchuk/14753",
-      "published_at": "2026-12-18T21:03:44+00:00",
-      "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-      "title": "Повітряна тривога у Кременчуцькому районі",
-      "summary": "У Кременчуцькому районі оголошено повітряну тривогу, встановлено червоний рівень небезпеки. Жителів закликають перебувати в укриттях.",
+      "id": "truexanewsua_150764",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150764",
+      "published_at": "2026-12-18T21:05:22+00:00",
+      "raw_text": "Балістика на Полтавщину\n.\n\n\n\n\nUPD: Канів - вибухи.\n\n\n\n\nЗахисти себе та близьких. Всі сповіщення про небезпеку тут: \nhttps://t.me/monitor_ua",
+      "title": "Загроза балістики та вибухи",
+      "summary": "На Полтавщину зафіксовано загрозу балістичного озброєння. Згодом стало відомо про вибухи в районі Канева.",
       "category": "Безпека",
       "tags": [
-        "тривога",
-        "Кременчуцький район",
-        "небезпека"
+        "балістика",
+        "вибухи",
+        "Полтавщина",
+        "Канів"
       ],
       "importance": 5,
       "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14751",
-          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-          "published_at": "2026-12-18T20:11:52+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14749",
-          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-          "published_at": "2026-12-18T18:26:12+00:00"
-        }
-      ]
+      "related_sources": []
     },
     {
       "id": "truexanewsua_150763",
@@ -1838,6 +2037,25 @@
           "url": "https://cdn4.telesco.pe/file/a072051884.mp4?token=uHlp2q8J61cp67BOT5kR2PyD14J9hv8cFzSps9RkHcbf3sIhLh7da4F-2MKIeBzZlx6DP_XAQWmQQV6JdGXT4MvuCi8bpmsk1K9PWp6Wg7yEyF3D75T2JVbllJEIj5devSXXmDJdM8wq-4wgKwmC5Qk5C5EKR6rTkJv6qtbdD3HmjWxwACtXNcm16sPdiU3-nuM14BY2IMjHWQ7d0zwAQlBghuCQrLydoZfPOI2UNVJUadW7UoHtquwkCHKMK5XCyQSSGT9WP7nu3MxIlWeM_izfnR_x0ALc3Oz8cf72tSJigkHFwAkOkkJrHX7RbWzbDlJfdQz5JCukpSFAz8nPfQ"
         }
       ],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQ8FFVT96OSQ00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
+      "published_at": "2026-12-18T10:39:25+00:00",
+      "raw_text": "China Returns to Fiscal Austerity With Growth Goal in Reach\n\nChina cut budget expenditure again in November after providing a brief relief to the economy in the previous month, as policymakers likely held back resources for next year with growth on track to hit their 2026 target.",
+      "title": "Китай повертається до фіскальної економії на тлі досягнення цілей зростання",
+      "summary": "У листопаді Китай знову скоротив бюджетні видатки після короткочасного стимулювання економіки у попередньому місяці. Політики, ймовірно, приберігають ресурси на наступний рік, оскільки економічне зростання відповідає планам.",
+      "category": "Економіка",
+      "tags": [
+        "Китай",
+        "Економіка",
+        "Бюджет",
+        "Фінанси"
+      ],
+      "importance": 3,
+      "media_list": [],
       "related_sources": []
     },
     {
@@ -11030,43 +11248,6 @@
         "ООН",
         "Україна",
         "безпека"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TPTEK5N3N08W00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
-      "published_at": "2026-12-12T01:00:00+00:00",
-      "raw_text": "Modi Eyes Key Trade Deals in Global Trip as US Talks Drag On\n\nIndian Prime Minister Narendra Modi is looking to seal two major trade deals in just over a week, seeking to shed his country’s protectionist image and build new partnerships in the face of still uncertain US ties.",
-      "title": "Моді прагне укласти нові торговельні угоди",
-      "summary": "Прем'єр-міністр Індії Нарендра Моді планує укласти дві важливі торговельні угоди під час закордонного турне. Це спрямовано на зміцнення партнерств на тлі невизначеності у відносинах зі США.",
-      "category": "Світ",
-      "tags": [
-        "Індія",
-        "торгівля",
-        "політика"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss__news_articles_c8zx9qzlpwk9o_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T00:11:39+00:00",
-      "raw_text": "Outdated 'no water' advice for surgery patients scrapped by NHS\n\nRather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
-      "title": "NHS скасувала заборону на воду перед операціями",
-      "summary": "Згідно з новими рекомендаціями NHS, пацієнтам більше не потрібно повністю припиняти прийом рідини за дві години до хірургічного втручання. Більшості дозволено пити воду аж до початку операції.",
-      "category": "Здоров'я",
-      "tags": [
-        "NHS",
-        "медицина",
-        "здоров'я",
-        "операція"
       ],
       "importance": 3,
       "media_list": [],
