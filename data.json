@@ -1,13 +1,834 @@
 {
-  "updated_at": "2026-12-22 03:53",
+  "updated_at": "2026-12-22 11:28",
   "digest": [
-    "На Полтавщині оновлено графіки погодинних відключень світла, а у Сумах пролунали вибухи.",
-    "Конгрес США схвалив законопроєкт про AI-чипи та готує обмеження на американські хмарні сервіси для Китаю.",
-    "Південна Корея знизить тарифи на електроенергію в регіонах для стимулювання інвестицій.",
-    "Ціни на мідь стабілізувалися вище 12 000 доларів за тонну через побоювання щодо постачання з Чилі та Конго.",
-    "Японська компанія Ibiden завантажена замовленнями зі США і не має потужностей для клієнтів з Китаю."
+    "Єврокомісія виділила Україні 9,85 мільярда євро фінансової підтримки в межах Ukraine Support Loan.",
+    "Президент України призначив нових послів у 13 держав, зокрема в Австрію, Хорватію та Бразилію.",
+    "На Харківщині зафіксовано рух безпілотників у напрямку Полтавщини, у Кременчуцькому районі оголошено тривогу.",
+    "На дамбі у Світловодську сталася ДТП, водіїв просять враховувати це при плануванні маршруту."
   ],
   "articles": [
+    {
+      "id": "ok_kremen_62859",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/62859",
+      "published_at": "2026-12-22T11:25:32+00:00",
+      "raw_text": "2 бандеролі через Харківщину на Полтавщину. Можуть знову до нас за тим же маршрутом",
+      "title": "Загроза руху безпілотників через Харківщину",
+      "summary": "Зафіксовано рух двох об'єктів через Харківську область у напрямку Полтавщини. Існує вірогідність повторення попереднього маршруту загрози.",
+      "category": "Безпека",
+      "tags": [
+        "загроза",
+        "Харківщина",
+        "Полтавщина",
+        "ПВО"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14781",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14781",
+      "published_at": "2026-12-22T11:24:55+00:00",
+      "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+      "title": "Повітряна тривога у Кременчуцькому районі",
+      "summary": "У Кременчуцькому районі оголошено повітряну тривогу, встановлено червоний рівень небезпеки. Жителів закликають перебувати в укриттях.",
+      "category": "Безпека",
+      "tags": [
+        "Кременчук",
+        "повітряна тривога",
+        "небезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62858",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-22T11:24:53+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105500",
+          "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
+          "published_at": "2026-12-22T11:24:52+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14778",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-22T09:47:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_81410",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81410",
+      "published_at": "2026-12-22T11:22:02+00:00",
+      "raw_text": "🇪🇺\n Європейська комісія \nвиділила\n Україні ще 9,85 мільярда євро підтримки в межах фінансового інструменту Ukraine Support Loan. Про це повідомили на сайті Єврокомісії.",
+      "title": "Єврокомісія виділила Україні 9,85 млрд євро",
+      "summary": "Європейська комісія спрямувала Україні 9,85 мільярда євро фінансової підтримки. Кошти надано в межах інструменту Ukraine Support Loan.",
+      "category": "Економіка",
+      "tags": [
+        "Єврокомісія",
+        "фінанси",
+        "допомога"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cjqllvyeql4yo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T11:20:18+00:00",
+      "raw_text": "Sixth man jailed for sexual abuse of Joanne Young\n\nMohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
+      "title": "Шостого чоловіка засуджено за сексуальве насильство над Джоанн Янг",
+      "summary": "Мохаммад Хассан став одним із чоловіків, які напали на Джоанн Янг після того, як її чоловік підірвав наркотиками та рекламував незнайомцям в мережі.",
+      "category": "Світ",
+      "tags": [
+        "суд",
+        "кримінал",
+        "насильство",
+        "велика британія"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cqpvv2mp9evvo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T11:15:34+00:00",
+      "raw_text": "Cases like Joanne Young 'more common than previously thought', rape charity says\n\nRape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+      "title": "Справа Джоан Янг вказує на поширеність насильства",
+      "summary": "Благодійна організація Rape Crisis попереджає, що випадки, коли жінок накачують наркотиками та вчиняють над ними насильство, є набагато поширенішими, ніж вважалося раніше. Це підтверджується резонансними справами, подібними до історії Джоан Янг.",
+      "category": "Суспільство",
+      "tags": [
+        "злочин",
+        "насильство",
+        "суспільство"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_62857",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/62857",
+      "published_at": "2026-12-22T11:11:49+00:00",
+      "raw_text": "❗️\n На дамбі в Світловодську ДТП. Майте на увазі.",
+      "title": "ДТП на дамбі у Світловодську",
+      "summary": "На дамбі у Світловодську сталася дорожньо-транспортна пригода. Водіїв просять враховувати цю інформацію при плануванні маршруту.",
+      "category": "Події",
+      "tags": [
+        "ДТП",
+        "Світловодськ",
+        "дорога"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/uoBQw986qaq4Bo7e4gj4K8WG12VXYhfH0nAmfmJYCMruJMjIEfQuRozWEU5ZB0JKSmuSZcQTS1mWdmPylLsQTeSCrOsiyqNYkIiq4WM9u6PZuX6FJxDkxdM6b6C9QwsJnyRSzwYh_G5WL6B9pZXOirWNQll3URfvWT7tIrvlPEHcW0jpNyTZVeE_sOAEdt_JykiYQXZweLQnDegyr8LrQb25sr1XfN3wRKGFXS4P94PYMENtVtESa-QeTguxUO4abWeSk5Zn7WtYITTKR-NTAEcFMuExePRSypW7djEvZJdR1oz0-2S35zsNF0VLpct9v_MN-IgwRjWeyb2DSQtdPA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81409",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81409",
+      "published_at": "2026-12-22T11:07:26+00:00",
+      "raw_text": "Зеленський призначив послів України у 13 країнах. Згідно із указами президента, нові призначення отримали посли:\n\n\n🔹\nв Австрії — Артем Рибченко;\n\n\n🔹\nу Хорватії — Наталія Задорожнюк;\n\n\n🔹\nу Чорногорії — Олена Ялова;\n\n\n🔹\nу Бразилії — Інна Огнівець;\n\n\n🔹\nв Уругваї — Кіра Спиридонова;\n\n\n🔹\nу Панамі — Оксана Дякун;\n\n\n🔹\nв Ефіопії — Віктор Нікітюк;\n\n\n🔹\nу Киргизстані — Наталія Сіренко;\n\n\n🔹\nу Таджикистані — Геннадій Брескаленко.\n\n\n\n\nЯк йдеться в указах, ще чотири призначення здійснені за сумісництвом:\n\n\n🔹\nу Шри-Ланці — Олександр Поліщук, чинний посол в Індії;\n\n\n🔹\nу Кабо-Верде — Марина Михайленко, чинна посолка в Португалії;\n\n\n🔹\nу Палау та Маршаллових Островах — Юрій Лутовінов, чинний посол у Японії.\n\n\n\n\nНаразі указів про призначення нових послів України у США, Франції, Польщі та Чехії не оприлюднено.",
+      "title": "Зеленський призначив послів України у 13 країнах",
+      "summary": "Президент України підписав укази про призначення нових послів у 13 держав. Зокрема, нових представників отримали Австрія, Хорватія, Бразилія та інші країни, а ще чотирьох призначено за сумісництвом.",
+      "category": "Політика",
+      "tags": [
+        "політика",
+        "Зеленський",
+        "дипломатія"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/XpK4rUyyOrLBV3FIJgnBOibTiyYNKEQ5I53iwQnsCRVEsmoJpdM6xM3KmBUaszMzpHD3JlRwfalwYHEtRmjmbG53Df6ECHnUBB5bGz7T_UvyPbFPs2XAIHHpxYyJeVQmI_OLU0ukmQ-pIW8lDcnCiYVR35TEtIQsgffqtINbMj00nAL_3EFvvv9X9Q0NgQ3sVJllsdtZVDykPodF3NE2Wai7AffN7SjojDqnrUKAdulIBXkoNINCcdfthfxjSD_m3k-SCRrE7lJ1Ptj2MpEgkw-XueWUmYn476hdf8NJgjC3GWNV9_a_Ljc0X_T_l4YjlqawLvwBfldB28MJdy4j_Q.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/FWmp1zPEZEtNvUJpm3Y9Q0zcmk_YfcEv_lIAtsK4h1iPWlIgLs0CYgbepUGGBGQ6VY3Mg_0zDdtCKhU3aUmY-4ZWVj1NktS8qkRdXY_ngqcsEDhePv2mhdKIVa9A2pOQgDzxllWCneRlVyCWPYep9fKOyN99nqmbQUfJ_YsLQ20pnZmHpu36ENYmMKa-hlDo4EDu5wQ1vKbhdILioWEuU_rFFcXezeACSd_yWM0J1JWK0lPzOPmkQkoDTo5bn6SLhrIFNsOXpx_MCPh_4u7Cjuwg1-4jeKdWoBJQ2kT4frdFnuQUhLbHXu-KlGGRwciB9smYNrVdhOV0b_g_LcSqtA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@EurointegrationComUa",
+          "source_url": "https://t.me/EurointegrationComUA/24395",
+          "raw_text": "Зеленський обрав нових послів у США і Британії – туди поїдуть посли з Норвегії та Данії\n\n\n\n\nПрезидент України Володимир Зеленський, вітаючи українських дипломатів на урочистому зібранні у Києві, повідомив, що запропонує послу України в Норвегії \nОлексію Гавришу\n (на першому зліва фото) продовжити роботу в якості посла у Сполучених Штатах Америки.\n\n\n\n\nА чинному послу у Данії \nАндрію Яневському\n – пропоную очолити посольство у Британії\n\n\n– додав він.\n\n\n\n\nНовина за лінком:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/22/7252654/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+          "published_at": "2026-12-22T10:49:45+00:00"
+        },
+        {
+          "source_name": "@hromadske_ua",
+          "source_url": "https://t.me/hromadske_ua/92925",
+          "raw_text": "🇺🇦\n Зеленський \nзапропонував\n послу України в Норвегії Олексію Гавришу очолити посольство у США,\n а послу України в Данії Андрію Яневському — посольство у Великій Британії.\n\n\n\n\nКрім того, президент запропонував колишньому міністру закордонних справ Павлу Клімкіну очолити посольство України у Франції.\n\n\n\n\nЩо відомо про потенційного посла у США — читайте \nу новині\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+          "published_at": "2026-12-22T10:23:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "holosameryky_23040",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/23040",
+      "published_at": "2026-12-22T11:04:44+00:00",
+      "raw_text": "Андрій Курков визнає, що штучний інтелект здатен наслідувати його літературний стиль. \n\n\n\n\nАле письменника це не турбує. У чому людина досі має перевагу над ШІ і чи так буде завжди – дивіться у відео.\n\n\n\n\nДивіться повний запис подкасту на YouTube-каналі Голосу Америки Українською  \n➡️\n \nhttps://youtu.be/UD2KzpugozE?si=YImVVhwN6uRXHr6b\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
+      "title": "Андрій Курков про штучний інтелект у літературі",
+      "summary": "Письменник Андрій Курков визнає здатність штучного інтелекту наслідувати його стиль, але не хвилюється через це. У відео він розповідає про переваги людини над ШІ.",
+      "category": "Культура",
+      "tags": [
+        "Андрій Курков",
+        "ШІ",
+        "література",
+        "інтерв'ю"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/8f9e3c6fc5.mp4?token=PlEjQEmDrZ1AgZfk3SbQdF5vNCf-PIYf2lQd8nQtGFxVhz2iws3fXLI4tkJsCCfrqZnQJEoqY8F2F_2p30uUq1ZVKIx6-Xj_YQh32BO9C25Eo9B_4wI30oFSU1222VyAFQU7S9qk0O4DAjye84WPpMlySB5K3SP_l1JEwo9U4QNDRtrNmQpR4wHkEGtS02upQd_uMF8Uezzd45TxMpvd4PEEuQ46xNzFN6bLF-Ic5JXa24VSqQ3R35Cfo02j2xCHTsaWThe7ikue2uYKwS-bpkhE-29-m7BAG7WEaRFikdMRNL7VO_L0JoG1MwuZMSJJ2YHXQs27BfiC3RvONq_PAqRn65B5TZpIz0kHT8yP5SkVw2J770k3fLEVtpIVI8JUGK8z5IXbbnm8lp2ZtD0GGi48jdG2PEfMdOY4-eyO6Hzm2fZ3FIS7sDvYaMW9G8XSnyCuuxc6zFW0SmwWYTj4r-HUpZHNfQd94xIjM6KnXs-rGmCH0clMkVy2ogh9zWr6_OqcXl6RsQVOeoWY8rT1dXeDm4cXw4Ztl6yilZ0qftRnFsv4qtbEtxn3crAc-_UdPIjUJZidHQcphmxsp17_n0dSEc-vZlYIWfaPztrjvLdNeZLv2XMWu2AJ2edKdJYaIlPe5Fh4cvnFKEEVhEbZ01NVm4vLdYh69vmY9JO1cdQ"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_92927",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92927",
+      "published_at": "2026-12-22T11:02:39+00:00",
+      "raw_text": "🇺🇦\n \nЗеленський \nзаявив\n, що не отримував від Залужного повідомлення чи дзвінка щодо наміру звільнитися з посади посла України у Великій Британії\n.\n\n\n\n\nПро рішення Залужного він дізнався від міністра закордонних справ\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Зеленський прокоментував інформацію щодо звільнення Залужного",
+      "summary": "Президент заявив, що не отримував особисто від Валерія Залужного повідомлень чи дзвінків про наміри звільнитись з посади посла у Великій Британії. Про це рішення він дізнався від міністра закордонних справ.",
+      "category": "Політика",
+      "tags": [
+        "Зеленський",
+        "Залужный",
+        "Велика Британія",
+        "посол",
+        "МЗС"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@truexanewsua",
+          "source_url": "https://t.me/truexanewsua/150911",
+          "raw_text": "«Рабства у нас нема. Країна бореться за свободу», – \nЗеленський уперше прокоментував рішення про відставку Залужного з посади посла України у Великій Британії.\n\n\n\n\nЗа словами президента, він не отримував від посла ні дзвінка, ні повідомлення про бажання звільнитися. Крім того заявив, що очевидно Залужний «\nхоче займатися чимось іншим».\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+          "published_at": "2026-12-22T10:56:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss_TQ2XD1KIP3IE00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/eisenkot-s-trip-to-us-provides-first-chance-for-israel-reset",
+      "published_at": "2026-12-22T11:02:21+00:00",
+      "raw_text": "Eisenkot’s Trip to US Provides First Chance For Israel Reset\n\nIsraeli Prime Minister Gadi Eisenkot arrives in Florida buoyed by international support for his ouster of Benjamin Netanyahu, but faces a daunting task restoring the country’s global standing.",
+      "title": "Візит Гаді Айзенкота до США",
+      "summary": "Прем'єр-міністр Ізраїлю Гаді Айзенкот прибув до США з візитом. Він прагне відновити міжнародний авторитет країни після усунення Беньяміна Нетаньяху.",
+      "category": "Світ",
+      "tags": [
+        "Ізраїль",
+        "США",
+        "політика"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81408",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81408",
+      "published_at": "2026-12-22T10:51:07+00:00",
+      "raw_text": "Залужний написав заяву на звільнення з посади посла України у Великій Британії з формулюванням «за власним бажанням» з 1 січня 2027 року, завчасно попередивши про рішення президента та очільника МЗС. Цю інформацію підтвердила Суспільному його медіарадниця…",
+      "title": "Валерій Залужний подав у відставку з посади посла у Великій Британії",
+      "summary": "Валерій Залужний написав заяву на звільнення з посади посла України у Великій Британії за власним бажанням з 1 січня 2027 року. Інформацію підтвердила його медіарадниця.",
+      "category": "Політика",
+      "tags": [
+        "Залужний",
+        "Велика Британія",
+        "відставка",
+        "дипломатія"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_92926",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92926",
+      "published_at": "2026-12-22T10:43:01+00:00",
+      "raw_text": "💔\n Внаслідок російської атаки на Запоріжжя \nзагинув\n 32-річний скрипаль Академічного симфонічного оркестру Запорізької обласної філармонії Анатолій Ревуцький.\n\n\n\n\n«Того дня він, як і завжди, поспішав на роботу — на репетицію, щоб творити музику й дарувати світло людям. Ворожий удар обірвав життя молодого, світлого та безмежно відданого своїй справі музиканта», — йдеться в повідомленні філармонії\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "У Запоріжжі внаслідок ворожої атаки загинув музикант Анатолій Ревуцький",
+      "summary": "Під час російського удару по Запоріжжю загинув 32-річний скрипаль філармонії Анатолій Ревуцький. Музикант якраз поспішав на репетицію.",
+      "category": "Суспільство",
+      "tags": [
+        "Запоріжжя",
+        "обстріл",
+        "загиблі",
+        "війна",
+        "культура"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/ezkfDdv7UAj5XILh7o-2aeuLb_EKhJfm2P-MMpusaODCwfWpSxChjl4seAQG-fWBoDGLuzx4K-VmukK7Po_2cQvs6-bHml0Ih4OhLoB8ASw9tM2IZkB6hh-IVRLe1hafBkn9XR6p3i0Wd0HIHrG_J105kF7g6UDYeZ_DnNQvNl5-NZfz-rgDEcccG1QV9puXAJyRcQLOxWA1SH_WSNNHaInRpcvlWlzpiRGtARb91ya_3FORoP1GQLZ2SLa67HTn0cJP6TzD6n3zg1Ssqly6I7UuESx_oTrS6kl74JQhFkrTB5aJ-8Q5KOkBc0agJH37sCuGOkAZSKfIvSEhOgRGhw.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@suspilnenews",
+          "source_url": "https://t.me/suspilnenews/81391",
+          "raw_text": "Внаслідок російської атаки на Запоріжжя поранені двоє людей, \nповідомив\n т.в.о. очільника ОВА Семікін.",
+          "published_at": "2026-12-21T23:21:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "h_kremenchug_105499",
+      "source_name": "@h_kremenchug",
+      "source_url": "https://t.me/h_kremenchug/105499",
+      "published_at": "2026-12-22T10:33:10+00:00",
+      "raw_text": "ДТП на перехрестті Сумська - Левка Лук’яненка\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
+      "title": "ДТП на перехресті Сумська — Левка Лук’яненка",
+      "summary": "На перехресті вулиць Сумська та Левка Лук'яненка сталася дорожньо-транспортна пригода. Деталі щодо постраждалих та ускладнень руху уточнюються.",
+      "category": "Події",
+      "tags": [
+        "ДТП",
+        "аварія",
+        "рух"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/584a70e166.mp4?token=Wu-g6BkDtqdbT9zyr8PMWK9M5qdbhvPnEW2WvPlYwUESbTbVTh5882AEag9fWOywMBojdVjwbOYzLYqPBkuPCKSSlUTduVtSzFXi5bIO-zWVz4_mcKaRIQbXCrwJ-bGbYhu37bsEORO2FLkJkz71Yy52eady7ksK9-j5QMirUs3gjNkI72Y_MZ2ISpyGRl3V8Xx2YPArvnz1vPI1l42zzK35f6yhh639Q9Cf5wSQ9o1qcCtTNvS_glZwZnjF8LdO3G4W5Qy52x_e0np7Uo6cQV1UbRBCDZr-Layv0vJd0xI_dXVFNiSejFtJsWotIVUw2-DkwCxgj2JjP-WC5wBbxw"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14780",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14780",
+      "published_at": "2026-12-22T10:31:34+00:00",
+      "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+      "title": "Відбій повітряної тривоги",
+      "summary": "У Кременчуцькому районі пролунав відбій повітряної тривоги. Ситуація стабілізувалася.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "Кременчук",
+        "відбій"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/62856",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-22T10:31:33+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105498",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-22T10:31:32+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14777",
+          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+          "published_at": "2026-12-22T09:19:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_81407",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81407",
+      "published_at": "2026-12-22T10:28:38+00:00",
+      "raw_text": "❗️\nОлександр Міщенко стане послом України у Польщі, \nповідомили\n Суспільному в Офісі президента. Зараз він є заступником міністра закордонних справ України Сибіги.\n\n\n\n\nРаніше Зеленський уточнив, що Олексія Гавриша розглядають на посаду посла України в США, Андрія Яневського — у Великій Британії, а Павла Клімкіна — у Франції.",
+      "title": "Олександр Міщенко стане новим послом України у Польщі",
+      "summary": "В Офісі президента підтвердили призначення Олександра Міщенка послом України у Польщі. Наразі він обіймає посаду заступника міністра закордонних справ.",
+      "category": "Політика",
+      "tags": [
+        "Міщенко",
+        "Польща",
+        "дипломатія",
+        "МЗС"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/nGhR3FvHXwhLELMapJTf25pDkl7YhBdeNvBcsKJEPSR9besUSIHIHs41nrVw1f6m5R2G262L_s8YhAMqkmYQHkbdK_91MtEE_0TN-QctzoMaHBtWNBgjCZ7So9o2pPGnsOSDxPIrkIWKRpRw2dXar3aH4V9xFSbNckgBh48LNEE8TIVReYCu4d-WkVECM6wmyEwFBTQbS_7y4h-1XN5BbNa5_sOEejXRyzsTPI6AI1T6lpTG-LEExEn4W7oZIJB9KZNrsdkKY3C6DY3Eg9RQuf2cgRvaySA5xarfGkOtjEh8sZVC1zDM5UAQZ-ki1MOYXPy-c0rXtRJ2T4gKzuHBuA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "kremenchugtruexa_50757",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/50757",
+      "published_at": "2026-12-22T10:27:15+00:00",
+      "raw_text": "❗️\nПерекрито рх транспорту мостом через Дніпро у Кременчуці, – поліція.  Обмеження діятимуть до завершення необхідних робіт.  Труха\n⚡️\nКременчук | Надіслати новину",
+      "title": "У Кременчуці обмежено рух мостом через Дніпро",
+      "summary": "Поліція повідомила про перекриття руху транспорту мостом через Дніпро у Кременчуці через проведення робіт. Обмеження триватимуть до їх завершення.",
+      "category": "Місто",
+      "tags": [
+        "Кременчук",
+        "транспорт",
+        "міст"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@kremenchugtruexa",
+          "source_url": "https://t.me/kremenchugtruexa/50756",
+          "raw_text": "❗️\nПерекрито рх транспорту мостом через Дніпро у Кременчуці\n, – поліція.\n\n\n\n\nОбмеження діятимуть до завершення необхідних робіт.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+          "published_at": "2026-12-22T10:24:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "h_kremenchug_105497",
+      "source_name": "@h_kremenchug",
+      "source_url": "https://t.me/h_kremenchug/105497",
+      "published_at": "2026-12-22T10:25:58+00:00",
+      "raw_text": "У зв’язку з тимчасовим перекриттям руху на мосту через р. Дніпро змінюються маршрути руху громадського транспорту.   На правобережжі маршрути курсуватимуть до мосту та в зворотному напрямку до своїх кінцевих зупинок. На лівобережжі рух здійснюватиметься по…",
+      "title": "Зміна маршрутів громадського транспорту через перекриття мосту",
+      "summary": "Через тимчасове перекриття мосту через річку Дніпро змінюється організація руху громадського транспорту. На правобережжі та лівобережжі автобуси курсуватимуть до мосту та у зворотному напрямку до кінцевих зупинок.",
+      "category": "Місто",
+      "tags": [
+        "транспорт",
+        "міст",
+        "зміни руху"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/qZOgElTlU4l-PdjEll42bso6T23DbseKzLvDTxH55mKeWpBOC0rsTVpxGIFDIgu9jFlDVVT1v7K3Xc1VkAHnKMY5umLcxEVoKZ-oOScEJkA3_ogGa0Xi8U0EKuZ1P4ScBxe6wp_k8QYrjfDAxMNDc0cFZn9CSTaorzEVsi4cSmBMqTbU8dUmIpKbfOFkdvBfnfUE8PIcbiG-uEBWOqGd0s81U09XvsKSvn79f53-ih-XT5K3SGaZSRFi4jLTpjee68OFiOVJTtDLbHL35BLRzMA7RMqdDHCMBnVuDPgKCb435DcoCmKwmyGsR8UubFH89OVjha_xpglZVK3t6MOnvg.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81406",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81406",
+      "published_at": "2026-12-22T10:19:51+00:00",
+      "raw_text": "❗️\nПавло Клімкін може стати послом України у Франції. Про це заявив президент України Зеленський, \nпередає\n кореспондентка Суспільного.\n\n\n\n\nРаніше Зеленський уточнив, що Олексія Гавриша розглядають на посаду посла України в США, а Андрія Яневського — у Великій Британії.",
+      "title": "Павло Клімкін може очолити посольство України у Франції",
+      "summary": "Президент України Володимир Зеленський заявив про можливе призначення Павла Клімкіна послом України у Франції. Також розглядаються кандидатури інших послів у США та Великій Британії.",
+      "category": "Політика",
+      "tags": [
+        "Клімкін",
+        "Зеленський",
+        "дипломатія",
+        "Франція"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/UJxR8_qzeBuVZBptKz8jxK_9u7r067GbSYEveDU0cQNsgCckukQageswUVEz1KCgNFa0GmxKzeC8rwVwosU22r0fFU_f1Iqojthu6Cknw8EWz-5ghc1OJ3YkPKZhROMF4qLNRVKCUEkPkZRURdJePJrxLR-pEeqGnatIauVXTDvKUtWFV3_J22t6-rI_0MgibvWbnJFOztp2L-M8CtOh7dC6dB8OKHJaPGg_T0TXBRTAfGjz-JCtMRpLD-ZgRsY7AxfEEwmPuv5-4m7MP0-R4SkSfewfXYHTWrle-mxLScUSngyK7RGzR2dAWQ-668A4fQTU2qq_gj6wkAlptoTW-g.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_92924",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92924",
+      "published_at": "2026-12-22T10:08:17+00:00",
+      "raw_text": "🪖\n Богдан Кротевич \nстверджує\n, що повернувся до армії, бо з війська пішов Олександр Сирський.\n\n\n\n\nПісля звільнення Сирського для Кротевича, за його словами, «більше не існувало жодної причини, яка б стримувала від повернення на військову службу». Щодо 42 бригади, яку він очолив, військовий пояснив, що обирав її не сам, а з Михайлом Драпатим\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Богдан Кротевич пояснив своє повернення до армії",
+      "summary": "Богдан Кротевич заявив, що повернувся на військову службу після звільнення Олександра Сирського. Очолити 42 бригаду йому запропонував Михайло Драпатий.",
+      "category": "Війна",
+      "tags": [
+        "ЗСУ",
+        "Кротевич",
+        "Сирський"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "holosameryky_23039",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/23039",
+      "published_at": "2026-12-22T10:03:39+00:00",
+      "raw_text": "📱\n Регулятори ЄС оштрафували TikTok \nна майже два млрд євро\n за те, що вони називають «шкідливим дизайном», який сприяє залежності.\n\n\n\n\nУ ЄС вимагають, щоб компанія вимкнула функцію нескінченного прокручування і \nзаборонила неповнолітнім користуватися сервісом уночі.\n\n\n\n\n📌\n \nДивіться тут\n \n➡️\n \nyoutu.be/WBSKaDXjBRQ\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
+      "title": "ЄС оштрафував TikTok на мільярди євро",
+      "summary": "Регулятори Європейського Союзу оштрафували TikTok на майже два млрд євро за «шкідливий дизайн», що викликає залежність. ЄС вимагає скасувати нескінченне прокручування та заборонити нічне використання для неповнолітніх.",
+      "category": "Технології",
+      "tags": [
+        "ЄС",
+        "TikTok",
+        "штраф",
+        "технології"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/Prox_IJZBKZdPHJg6S7_sMZ-0nVr6zb61Ag1kqP9WwNdoVMtnTCj5ny3kQdwEquX5oKhbA09N23TkRYt3Qq9OxliMb1T-EgRge3pNVfK2yN9XTV7zaByxdheDMnsbsKjVzdQtOejRp8r-FrG0e89VuCzXZ1uHPdHumJSaFoD4kSjURX-ok7gYchQULJGlyLmgHSEOdP1TMukHynfVlACsmccpZjwOokiasp4rjHLvRZHcUVw1KbmRCuW8wK42gUsG342CU9vgoiYUPswltKNyCQ4yeemzqNxXaB7HDeawC5iHkIErRoRsMmt-yjo82zOA0tfs_1z6jK1SmaVEMKRNA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14779",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14779",
+      "published_at": "2026-12-22T10:01:53+00:00",
+      "raw_text": "Вибухи повторні\n‼️",
+      "title": "Повторні вибухи",
+      "summary": "У регіоні зафіксовано повторні вибухи. Деталі та наслідки уточнюються.",
+      "category": "Безпека",
+      "tags": [
+        "вибухи",
+        "Кременчук",
+        "небезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150910",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150910",
+      "published_at": "2026-12-22T10:01:27+00:00",
+      "raw_text": "❗️\nСтрілянина у Львові: «Ухилянт врізався у машину поліції та наїхав на поліцейського під час мобілізаційних заходів. Після чого втік»\n, — прокуратура Львівської області.\n\n\n\n\nТікав до свого дому. На подвір’ї чоловік двічі вистрелив у повітря з \nмисливської рушниці.\n Його затримали.\n\n\n\n\n🔴\nКадри з місця: \nhttps://t.me/+3beVfV_X_lJmYjVi",
+      "title": "Стрілянина у Львові під час мобілізаційних заходів",
+      "summary": "Водій врізався в автомобіль поліції, наїхав на правоохоронця та втік до свого дому, де здійснив два постріли у повітря з мисливської рушниці. Чоловіка затримала прокуратура Львівської області.",
+      "category": "Кримінал",
+      "tags": [
+        "Львів",
+        "стрілянина",
+        "поліція",
+        "мобілізація"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/rm8OiVltlMJizNRfDBkd1btceG-6aqPq1kUuDZbWThOOlmQ-r4_msa7sYGokxvfYDS0DC5EiFLDldh25qbzpjs6U50uKrxW8VK4dI3JplNl76jdWnmXQT__D02JC3qZA1nggFUwa6HIofii-mozZ58kdsR18g0GRfCHvQQyY21gotTQglmVKG67vklm8yN4gNRfITwIQIkbJ2WvsX3COBR1fqaOO5O4GyPRfr5y1Wb022AgO-DCJjz_inDv-2YKCy-V9M8blC3jQ63ATkmhBL5geOFy_bZ39R6bQTwQQN3XvTUelL3IdXphOeeGbElwQrMibIF0CMCAA0BGFlNwUmg.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_92923",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/92923",
+      "published_at": "2026-12-22T09:51:01+00:00",
+      "raw_text": "👤\n У Львові чоловік двічі вистрілив із рушниці, після чого зачинився у власному будинку.   Унаслідок події ніхто не постраждав. Правоохоронці встановили особу чоловіка. За попередньою інформацією, він озброєний   \n🧡\n підписатися | підтримати",
+      "title": "У Львові чоловік стріляв із рушниці та зачинився в будинку",
+      "summary": "У Львові зафіксовано інцидент, коли озброєний чоловік здійснив два постріли з рушниці та зачинився у помешканні. Попередньо, ніхто не постраждав, правоохоронці працюють на місці події.",
+      "category": "Місто",
+      "tags": [
+        "Львів",
+        "надзвичайна подія",
+        "поліція"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150909",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150909",
+      "published_at": "2026-12-22T09:37:11+00:00",
+      "raw_text": "Під вивіскою «Цитрус» купили схему мінімізації податків\n\n\n\n\nНа початку літа гігант із продажу електроніки «Цитрус» повернув свій домен і перейшов у нові руки. Угоду одразу охрестили сірою оборудкою, а журналісти-розслідувачі викрили мутні деталі.\n\n\n\n\nНовий власник Артур Гатунок, запорізький підприємець, власник мережі магазинів техніки Apple Yabluka та політик, не мав підтверджених власних коштів для придбання мережі. Про це, за даними журналістів, свідчать його статки, задекларовані під час перебування на посаді депутата облради.\n\n\nВидання SPILNO \nпов’язує\n угоду з іншим впливовим запорізьким бізнесменом Веміром Давітяном, якому приписують кураторство на митниці та в силових структурах. Саме з його участю журналісти пов’язують вирішення питання з доменом та позбавлення від старих юридичних осіб із боргами.\n\n\n\n\nЗа угодою, яку Forbes Ukraine \nоцінив\n у $10–20 млн, Гатунок напряму придбав лише ТОВ «Т-Рент» із річним доходом у 311 тис. грн, якому належать права на торговельну марку «Цитрус».\n Водночас реальний операційний бізнес та багатомільярдні обороти мережі розподілені між іншими компаніями, оформленими на довірених осіб.\n\n\n\n\nПопри заявлену прозорість після перезапуску, «Цитрус» продовжує дробити виторг на безліч ФОПів, щоб не сплачувати 20% ПДВ, пише портал «Чорні схеми».\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Розслідування щодо зміни власників мережі «Цитрус»",
+      "summary": "Журналісти викрили деталі угоди з продажу мережі електроніки «Цитрус» новому власнику Артуру Гатунку. За даними розслідувань, угода може містити схеми мінімізації податків та бути пов'язана з іншими впливовими бізнесменами.",
+      "category": "Бізнес",
+      "tags": [
+        "Цитрус",
+        "розслідування",
+        "податки"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/r08zFzb-JWVsF-6xwCLNTrvsF6fMcCVZJA2evHIcrxamB-2k7uCkH_v49T0g28sVANQRHiSDkz5T-jDBLLTxVI93pDpWaLvv5aZmeZrk9z6_g2R7OFkdtyLB_a6uYw7PjUcqQEbHUfYAAMeB625GfUVS3jw9qz5-xDeUD-bGC217ROM11qxcyrdRQbvEOPa_wQkZu1s_hWSj57eiIAHYwr5vtfCB04oj2cYFj1sCGtyX2e-ubmY-vVodkD9wJ22q9rjwbeiE8Ruf2zhp5Trc76_ZnaQrvK1vEV1cPgMLdYKA5OU2VhvCKmbO3cQz4uK9Ckoo_Ifjqzmwlgi4kCs2vw.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150908",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150908",
+      "published_at": "2026-12-22T09:28:30+00:00",
+      "raw_text": "Бронювання 75% і до 95% отримають лише прифронтові підприємства, які реально працюють, а не просто зареєстровані\n — \nМінрегіон\n.\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Мінрегіон: бронювання до 95% отримають лише прифронтові підприємства",
+      "summary": "За заявою Мінрегіону, високий відсоток бронювання працівників надаватимуть виключно тим підприємствам, що реально працюють у прифронтових зонах. Формально зареєстровані компанії таких пільг не отримають.",
+      "category": "Економіка",
+      "tags": [
+        "бронювання",
+        "Мінрегіон",
+        "економіка"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "EurointegrationComUA_24394",
+      "source_name": "@EurointegrationComUa",
+      "source_url": "https://t.me/EurointegrationComUA/24394",
+      "published_at": "2026-12-22T09:17:36+00:00",
+      "raw_text": "Росіяни підняли прапор СРСР на кордоні з Литвою у Калінінградській області\n\n\n\n\nУ місті Віштитіс помітили радянський прапор, його почепили по російський бік кордону в Калінінградській області.\n\n\n\n\nВони встановили флагшток позаминулого року і почали час від часу піднімати радянський прапор\n\n\n– сказав Анатоліюс Лесніцкас, голова адміністрації Віштитіса.\n\n\n\n\nЗа його словами, росіяни також підняли бойові прапори двох військових частин.\n\n\n\n\nЛесніцкас зазначив, що невідомо, чи стоїть флагшток на приватній, чи на громадській території.\n\n\n\n\nЩе подробиці:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/22/7252636/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+      "title": "У Калінінградській області РФ підняли прапор СРСР біля кордону з Литвою",
+      "summary": "У місті Віштитіс поблизу кордону з Литвою помітили радянський прапор та бойові стяги військових частин РФ. Місцева влада зазначає, що наразі невідомо, чи встановлений флагшток на приватній чи громадській території.",
+      "category": "Світ",
+      "tags": [
+        "Росія",
+        "Литва",
+        "кордон",
+        "провокація"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/cG5PGVQRDj_xP5eqRxJZBRzcQQQXq64q4EWhGFDqD1lEaCjdEfXCUXZ3TKvnRjjaJaD_LtdFHKopb41MtEfV1fjQOB6ZcJU-VDdeEiGghjjYMUH0zAIfMPWe928b0C1TW4SisisxRuq7XUvvf6cNlCg5awttCJu8AZPKl2prAHpHasJekhcPD4eewGvdcUVoB6Bgsfy8RVRdhbicpHasmN6rZinAERLuyCDt72eq3NUaYwg8sAdSvX6jI-gAXmdhnv4BcM3g93GXtOumUIYU0oWbb8h24REEsbpb23J1wfx4nPAv0ht-JRv4aY165eE9Ocvq0OE-l0j5nN0KJQqvwA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14776",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14776",
+      "published_at": "2026-12-22T08:55:18+00:00",
+      "raw_text": "Вибух!",
+      "title": "Повідомлення про вибух",
+      "summary": "У системі зафіксовано короткий допис про вибух без додаткових деталей. Інформація потребує перевірки на тлі можливої небезпеки.",
+      "category": "Події",
+      "tags": [
+        "вибух",
+        "надзвичайна подія"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_150907",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/150907",
+      "published_at": "2026-12-22T08:54:56+00:00",
+      "raw_text": "❗️\nУкраїнська балістика (!) вперше на 100 % успішно вразила російську ціль\n, – Зеленський.\n\n\n\n\nЙдеться про ракету FP-7. Що про неї відомо:\n\n\n▪️\nРозробка замислювалася як \nдешевший аналог ATACMS \n— адаптація аеродинамічної концепції радянської 48Н6 під мобільний пуск і сучасну електроніку.\n\n\n▪️\nтести стартували на початку 2026-го, у жовтні повідомлялося про перше бойове застосування;\n\n\n▪️\nдальність до 200–300 км, бойова частина ~150–200 кг, швидкість до ~1500 м/с, заявлений КІВ ~14 м, наведення з корекцією по GNSS.\n\n\n\n\nАтакувала ракета місце \nдислокації росіян\n на території бази відпочинку «Посейдон» та «Таврія» на Херсонщині.",
+      "title": "Українська балістична ракета вперше успішно вразила ворожу ціль",
+      "summary": "Президент Володимир Зеленський повідомив про перше стовідсотково успішне бойове застосування української балістичної ракети FP-7. Вона уразила базу росіян на Херсонщині.",
+      "category": "Війна",
+      "tags": [
+        "Зеленський",
+        "зброя",
+        "балістика",
+        "Херсонщина"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/a9c592c107.mp4?token=nDFWoFbZDgzgydURusZgivUUTfAJW7n7XJupXAxd2PyBH7_Y2yWI0TVKEHzlZxmbYtw4vJc_LFS1s0I8zD6fqhqgm590fP91N0lbIS2frojLtvaecPVq6hX50GWPBPWgvBfvyuBxfW9blODMcZ0-ATxEuEul37fXauuD2gT4K8EqMsrYIChNm8vKURrURhKscJ28jCBwnL1wOLKlp0v37ymR5GcDoRoBxqH5rXByMVnHa7oNCAvJ5XXtALvWju9ivZrGoBev35PRmU127LJt_TZpko7wu55yS6GLRoMqR8Qf1wJIvzXWW9NqIlxQW0aqAe0Iw0wvlMQvPQcidqlPgw"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "EurointegrationComUA_24393",
+      "source_name": "@EurointegrationComUa",
+      "source_url": "https://t.me/EurointegrationComUA/24393",
+      "published_at": "2026-12-22T08:20:30+00:00",
+      "raw_text": "У Молдові оператора Yandex Go зобов’язали змінити власника протягом 90 днів\n\n\n\n\nКомпанія Ridetech має передати контроль над своєю діяльністю інвестору, який не пов’язаний із нинішньою групою, що здійснює контроль.\n\n\n\n\nТаке рішення 15 грудня ухвалила Рада з розгляду інвестицій, що мають значення для безпеки держави (CEIISS), виявивши \nризики\n, зокрема пов’язані з доступом до \nданих користувачів у Молдові\n.\n\n\n\n\nБільше тут:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/21/7252621/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+      "title": "У Молдові зобов'язали оператора Yandex Go змінити власника",
+      "summary": "Рада з розгляду інвестицій Молдови зобов'язала компанію Ridetech передати контроль над Yandex Go іншому інвестору. Рішення ухвалили через ризики безпеки та доступ до даних користувачів.",
+      "category": "Світ",
+      "tags": [
+        "Молдова",
+        "Yandex Go",
+        "безпека",
+        "технології"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/BLNtLGqZU0oog98X4ac0vRrYDaZSnkx0SfOmqkuQDqeosJqHZMOpcHe7ot7INxbSF_eoCMvNRPckmUNoG2LUbaG7yEO1MvHCBrQzaaxEcdv_fpLiM-ZoEySpASziMPBQ7e9pAtMxCiwWccstzRGHvNrOJaYTh9Lt_IgXQkJ8Fi3d6JT_bsS65aTI5ZUxRNvekU9ELHJ14h1FTfZIoimvGx591dt-8rmyFTBzmKBUYlt-Iw3G9m4MtQWZOEIZljzDRjPFgHEiEz-9VIEH5yFIsE5k5MMGjEn2d4lW7xcb_hdhpekE8ZokOKPqtB_mFAtJZdzntYhmur8LGVCNOFOGTg.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "EurointegrationComUA_24392",
+      "source_name": "@EurointegrationComUa",
+      "source_url": "https://t.me/EurointegrationComUA/24392",
+      "published_at": "2026-12-22T07:39:04+00:00",
+      "raw_text": "Чеський підприємець і власник фінансової групи Partners Петр Борковець переказав 10 мільйонів чеських крон (близько 410 тисяч євро) на допомогу Україні від імені голови Палати депутатів парламенту Чехії Томіо Окамури.\n\n\n\n\nДеталі:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/21/7252620/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+      "title": "Чеський підприємець переказав 10 мільйонів крон на допомогу Україні",
+      "summary": "Чеський бізнесмен Петр Борковець перерахував 410 тисяч євро на допомогу Україні від імені голови Палати депутатів парламенту Чехії Томіо Окамури. Кошти спрямовані на підтримку українців.",
+      "category": "Світ",
+      "tags": [
+        "Чехія",
+        "допомога",
+        "Україна",
+        "фінанси"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/lVM02AncIz-x2vrG2HdInPxkNtPWAbgWEborThsA7X4T0jold_fTN0Dh7YAEAjeNT0BPPUsIK3mY1Zyymub6OAdFOuWKZIB0NEOKoiVScOQS0fBfOG_9f1g0s8om-yUMGE3rC0oq5TwBQJ_9n3oGR1x5PIGYPJmJ5yjFMH4GbHAtd1-BAOZXx6HyHVgJTDW8cY5jgRSzAKP-Kv68MsWUb9RNespIbD3JeOTUlL8OCnN_HTHEaIBrMDw4Qibby0-aVqto-vdZGjoDfuaZQbf7-3SUUXZHxl-sNkdctK995R7empGlDzFdQEBUUwQCAAjZYOP419VPGp9o4udcImEVJw.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_ckq66r34m9z0o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:54:51+00:00",
+      "raw_text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal\n\nChina and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "title": "Конгрес США схвалив обмеження на експорт чипів штучного інтелекту",
+      "summary": "Рішення ухвалено на тлі скандалу навколо Nvidia. Китай та Європейська комісія розкритикували законопроєкт, причому Пекін пригрозив заходами у відповідь.",
+      "category": "Технології",
+      "tags": [
+        "США",
+        "Китай",
+        "штучний інтелект",
+        "економіка"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/audio/2026-12-22/ai-chip-bill-passes-congress-us-plans-china-ai-cloud-limits",
+          "raw_text": "AI Chip Bill Passes Congress, US Plans China AI Cloud Limits\n\nSource: Bloomberg, 0:00",
+          "published_at": "2026-12-22T03:43:56+00:00"
+        },
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
+          "raw_text": "Moonshot, Tencent Unveil AI Models Focusing on Affordability\n\nChina’s Moonshot AI and Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency at a time that Washington is trying to slow down China’s technology development with new curbs.",
+          "published_at": "2026-12-22T02:21:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "EurointegrationComUA_24391",
+      "source_name": "@EurointegrationComUa",
+      "source_url": "https://t.me/EurointegrationComUA/24391",
+      "published_at": "2026-12-22T06:33:30+00:00",
+      "raw_text": "Вже не \"Містер Вето\": як Конгрес переміг Трампа і чи втратить він вплив на республіканців\n\n\n\n\nМинулого тижня Конгрес США вперше за другу каденцію Дональда Трампа зміг подолати його вето. Ба більше, \nнайбільшою за всю історію Конгресу перевагою\n голосів. \n\n\n\n\nЦе справді знакова подія, адже Республіканська партія продовжує утримувати більшість в обох палатах до січня. Й досі не було жодних реальних шансів навіть на голосування за скасування президентського вето.\n\n\n\n\nВето – один з найвпливовіших інструментів в арсеналі президента США, здатний \"поховати\" будь-який висунутий Конгресом законопроєкт.\n\n\n\n\nОтже, Трамп втрачає підтримку своєї партії. Причому не лише серед тих, хто відмежовувався від президента раніше, а й серед своїх вірних досі прихильників.\n\n\n\n\nВодночас це позитивний сигнал для України.\n\n\n\n\nПро те, як нинішній Конгрес вперше зміг сказати \"ні\" Трампу та чого очікувати далі, читайте в статті \nжурналістки \"Європейської правди\" Ольги Ковальчук\n за лінком:\n\n\nhttps://www.eurointegration.com.ua/articles/2026/12/21/7252591/",
+      "title": "Конгрес США вперше подолав вето Трампа",
+      "summary": "Конгрес США вперше за другу каденцію Дональда Трампа зміг подолати його вето рекордною кількістю голосів. Це свідчить про певну втрату його впливу на республіканців та є позитивним сигналом для України.",
+      "category": "Світ",
+      "tags": [
+        "США",
+        "Трамп",
+        "Конгрес",
+        "політика"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/T7iWMw2VAVB4CsB0HAfln0EHpJOJG7Bm2WlyAfLUrZ8baz56PfPmd_22oySrmRrXbS7STWAw0BhIr5w8e6_G-J2gN_rQbP3MAxFpzBlnNbSMnIJVe9Qg3Xri8ykuq6trVgPdgTaI-nEqDAF0JjsC8YEIFL0tO5_K9Fg1cLLzr_TlbFeajLUzH3x2M_P4pmWEnTTjEXIUP1nqK2IFpvozfyQMl8FrgM0rQPCbjyWEwTPx-amWY6OikmbpR2wYl57isIjWJYUIGbTQKZhOc2JlPpw7GvoJ0d4Tzq0e5152oghKr8cv9xdY0aV5jbQ0cl2-9BZLTt60f9oRxFnhYW5VjA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cmeqq5wqy1jxo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:15:16+00:00",
+      "raw_text": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager\n\nThe boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
+      "title": "Оприлюднено відео з батьками 14-вбивці підлітка",
+      "summary": "На камерах спостереження поліції зафіксовано, як батьки благають 14-річного хлопця поговорити про вбивство дівчини. Засудженого підлітка чекає вирок наступного року.",
+      "category": "Світ",
+      "tags": [
+        "суд",
+        "злочин",
+        "кримінал"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "holosameryky_23038",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/23038",
+      "published_at": "2026-12-22T06:03:45+00:00",
+      "raw_text": "Вибухи в Сербії на збройному заводі – це наслідок диверсійних дій\n, за якими може стояти російська військова розвідка. Про це New York Times повідомляє з посиланням на неназвані джерела в американських розвідках.\n\n\n\n\nРосійський міністр, який у понеділок відвідував Белград, назвав ці повідомлення\n спробою Заходу зашкодити близьким відносинам Сербії та Росії.\n\n\n\n\nБогдан Цюпин \nрозповідає детальніше\n \n➡️\n \nyoutu.be/FcCoEb5ekiA\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
+      "title": "Вибухи на збройному заводі в Сербії пов'язують з РФ",
+      "summary": "За даними американської розвідки, вибухи на збройному заводі в Сербії можуть бути наслідком диверсій російської військової розвідки. Російська сторона відкидає ці звинувачення.",
+      "category": "Світ",
+      "tags": [
+        "Сербія",
+        "Росія",
+        "розслідування",
+        "вибухи"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/Jtj4qNj4JxGEqzLHPv8OjWDiBH6-Iy22SyPRDiDWjpImbcoZ-xzSPJKndjD0O4zuv8_y0C_gRepNJZ_4Kj5OXiUi3NHLG3PHWtzD9ofYJ2pHWW5cIJKMnaFNI3RQM7lsG1ArCWou_TshQy0JvTLNOffTBgxNCm9rAeHZyid07WvSSNCAJK6P7qW4vg1ik4Sq5kZO6QQWQArMR63aOv6E1RYRyJYlvYhaqexx37D42xlNhK0tR8cr00oAZZ8TvGqTjAgwzu_hFY2wU9V8B0c44p-ISQOLKQkzRMefZr3V9qT47bmVc8TdZToN6eK_gu9gKkuZH3mIra9FYUGwGEwL5w.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQFFSYKK3NY900",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+      "published_at": "2026-12-22T04:40:03+00:00",
+      "raw_text": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks\n\nCorn retreated from the highest in more than a week as concerns over persistently weak US exports outweighed supply worries fueled by adverse weather in Brazil.",
+      "title": "Ціни на кукурудзу знизилися через слабкий експорт зі США",
+      "summary": "Кукурудза подешевшала після досягнення тижневого максимуму. Опасіння щодо слабкого експорту зі США перевиважили побоювання щодо несприятливої погоди в Бразилії.",
+      "category": "Економіка",
+      "tags": [
+        "економіка",
+        "ринок",
+        "сільське господарство"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
     {
       "id": "kremenchugtruexa_50725",
       "source_name": "@kremenchugtruexa",
@@ -64,44 +885,6 @@
       "related_sources": []
     },
     {
-      "id": "rss_TQFH18WWD62O00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-12-22/ai-chip-bill-passes-congress-us-plans-china-ai-cloud-limits",
-      "published_at": "2026-12-22T03:43:56+00:00",
-      "raw_text": "AI Chip Bill Passes Congress, US Plans China AI Cloud Limits\n\nSource: Bloomberg, 0:00",
-      "title": "Конгрес США ухвалив законопроєкт про чипи та планує обмеження на хмарні AI-сервіси для Китаю",
-      "summary": "Конгрес США схвалив новий законопроєкт щодо чипів для штучного інтелекту. Окрім цього, влада країни планує запровадити ліміти на використання китайськими компаніями американських хмарних AI-сервісів.",
-      "category": "Політика",
-      "tags": [
-        "США",
-        "Китай",
-        "ШІ",
-        "Технології"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "BBC News",
-          "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "raw_text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal\n\nLawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-          "published_at": "2026-12-22T01:35:15+00:00"
-        },
-        {
-          "source_name": "Bloomberg.com",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
-          "raw_text": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal\n\nCongress passed tougher restrictions on China’s ability to access artificial intelligence chips and advanced chipmaking equipment, sending to President Donald Trump a measure that marks a major escalation of US export controls in a move that risks reprisal by Beijing.",
-          "published_at": "2026-12-21T21:34:48+00:00"
-        },
-        {
-          "source_name": "@holosameryky",
-          "source_url": "https://t.me/holosameryky/23032",
-          "raw_text": "Сенат США ухвалив законопроєкт, спрямований на посилення обмежень щодо експорту передових чипів штучного інтелекту до Китаю та низки інших країн.\n\n\n\n\n\"За підтримки обох партій ми ухвалили пакет заходів, який \nзахистить наші технології,\n посилить експортний контроль і притягне до відповідальності недобросовісних гравців\",\n\n\n – написав сенатор-республіканець Піт Рікеттс у соціальній мережі X.\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-          "published_at": "2026-12-21T17:45:12+00:00"
-        }
-      ]
-    },
-    {
       "id": "rss_TQFDNRT96OSL00",
       "source_name": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
@@ -141,25 +924,6 @@
       "related_sources": []
     },
     {
-      "id": "rss_TQE712T9NJLS00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
-      "published_at": "2026-12-22T02:21:30+00:00",
-      "raw_text": "Moonshot, Tencent Unveil AI Models Focusing on Affordability\n\nChina’s Moonshot AI and Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency at a time that Washington is trying to slow down China’s technology development with new curbs.",
-      "title": "Moonshot та Tencent представили нові бюджетні моделі штучного інтелекту",
-      "summary": "Китайські компанії Moonshot AI та Tencent Holdings випустили моделі штучного інтелекту, орієнтовані на економічну ефективність. Це відбувається на тлі спроб Вашингтона обмежити розвиток технологій у Китаї за допомогою нових санкцій.",
-      "category": "Технології",
-      "tags": [
-        "ШІ",
-        "Китай",
-        "Tencent",
-        "Moonshot AI"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
       "id": "suspilnenews_81392",
       "source_name": "@suspilnenews",
       "source_url": "https://t.me/suspilnenews/81392",
@@ -193,25 +957,6 @@
         "BBC"
       ],
       "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_81391",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/81391",
-      "published_at": "2026-12-21T23:21:52+00:00",
-      "raw_text": "Внаслідок російської атаки на Запоріжжя поранені двоє людей, \nповідомив\n т.в.о. очільника ОВА Семікін.",
-      "title": "У Запоріжжі двоє поранених внаслідок ворожої атаки",
-      "summary": "Внаслідок російського удару по Запоріжжя постраждали двоє людей. Про це повідомив тимчасово виконувач обов'язків очільника ОВА Семікін.",
-      "category": "Війна",
-      "tags": [
-        "Запоріжжя",
-        "обстріл",
-        "поранені",
-        "ОВА"
-      ],
-      "importance": 5,
       "media_list": [],
       "related_sources": []
     },
