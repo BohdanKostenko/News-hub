@@ -1,13 +1,644 @@
 {
-  "updated_at": "2026-12-25 09:30",
+  "updated_at": "2026-12-25 16:51",
   "digest": [
-    "Глава МЗС України Андрій Сибіга разом із послом Німеччини, Франції та Великої Британії виконав колядку на Михайлівській площі.",
-    "В Україні запроваджують щомісячну зимову допомогу у розмірі 1000 грн для понад десяти категорій громадян.",
-    "На фронті за добу зафіксовано 101 бойове зіткнення, найбільше атак — на Костянтинівському та Покровському напрямках.",
-    "Папа Римський закликав до встановлення миру на тлі оголошеного різдвяного перемир'я.",
-    "На Мальдівах заборонили святкування Різдва та публічну демонстрацію релігійних символів інших конфесій."
+    "Зберігається загроза масованого удару до вечора 30 грудня, громадян закликають реагувати на тривоги.",
+    "Україна залучила понад $1,4 млрд від Світового банку для фінансування соцсфери, медицини та освіти.",
+    "Кабмін переглянув критерії критичності підприємств, через що частина організацій може втратити бронь у січні.",
+    "Папа Римський згадав Україну та помолився за жертв війни у своєму традиційному різдвяному посланні."
   ],
   "articles": [
+    {
+      "id": "kremenchugtruexa_50927",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/50927",
+      "published_at": "2026-12-25T16:43:04+00:00",
+      "raw_text": "❗️\nЗагроза масованого удару, зберігатиметься відсьогодні й до вечора 30 грудня, –\n монітори.\n\n\n\n\nВи хоч трохи відпочили за ці два дні перемир'я? \n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Попередження про загрозу масованого удару",
+      "summary": "Моніторингові канали попереджають про збереження загрози масованого удару до вечора 30 грудня. Громадян закликають реагувати на сигнали тривоги.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "обстріли",
+        "безпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_93121",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/93121",
+      "published_at": "2026-12-25T16:40:26+00:00",
+      "raw_text": "«Нас намагаються вбити, а ми жартуємо»,\n — Катерина Осадча розповіла, чому українцям важливо відволікатися навіть під час війни.\n\n\n\n\nУ подкасті «СучЦукрМуз» телеведуча поділилася історіями зі своєї кар’єри та розповіла, як телевізійна впізнаваність допомогла їй організувати пошук зниклих українців. Також Осадча пояснила, чому «Світське життя» вже не повернеться у звичному форматі, та висловилася щодо російської культури в Україні після війни.\n\n\n\n\nПро залаштунки талант-шоу, майбутнє артистів за кордоном, Олю Полякову та різдвяні традиції\n — \nу матеріалі\n \nАльберта Цукренка на сайті",
+      "title": "Катерина Осадча розповіла про пошук зниклих та майбутнє телебачення",
+      "summary": "Телеведуча Катерина Осадча поділилася історіями про те, як медійність допомогла їй організувати пошук зниклих українців під час війни. Вона також заявила, що програма «Світське життя» не повернеться у звичному форматі.",
+      "category": "Суспільство",
+      "tags": [
+        "Катерина Осадча",
+        "інтерв'ю",
+        "війна"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81601",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81601",
+      "published_at": "2026-12-25T16:16:30+00:00",
+      "raw_text": "Папа Римський Лев XIV згадав про Україну у своєму традиційному різдвяному посланні. Звертаючись з центральної лоджії базиліки Святого Петра у Ватикані, понтифік помолився за жертв війни.",
+      "title": "Папа Римський згадав Україну у різдвяному посланні",
+      "summary": "Понтифік звернувся з лоджії базиліки Святого Петра у Ватикані та помолився за жертв війни в Україні. Послання пролунало у рамках традиційного різдвяного звернення.",
+      "category": "Світ",
+      "tags": [
+        "Ватикан",
+        "Папа Римський",
+        "Різдво",
+        "Україна"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "BBC News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "raw_text": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds\n\nThe pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+          "published_at": "2026-12-25T09:02:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hromadske_ua_93120",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/93120",
+      "published_at": "2026-12-25T16:15:32+00:00",
+      "raw_text": "💰\n Україна \nотримала\n понад $1,4 млрд від Світового банку за підтримки Японії, — Корецький.\n\n\n\n\nЗ них $307,5 млн спрямують на освіту, $380 млн — на медицину, $280 млн — на соціальний захист населення та $460 млн — на підтримку «Укрзалізниці»\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Україна отримала понад $1,4 млрд від Світового банку",
+      "summary": "Україна залучила понад $1,4 млрд від Світового банку за підтримки Японії. Кошти спрямують на фінансування освіти, медицини, соціального захисту та підтримку «Укрзалізниці».",
+      "category": "Економіка",
+      "tags": [
+        "Світовий банк",
+        "фінансування",
+        "Японія",
+        "економіка"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@suspilnenews",
+          "source_url": "https://t.me/suspilnenews/81600",
+          "raw_text": "💰\n Україна \nотримала\n від Світового банку понад 1,4 мільярда доларів за підтримки Японії, повідомив прем’єр Корецький. \n\n\n\n\nГроші вже надійшли до бюджету: 307,5 мільйонів підуть на шкільну освіту, 380 мільйонів — на медицину, 280 — на соціальну підтримку, ще 460 — на пасажирські перевезення та фінансову стійкість «Укрзалізниці».",
+          "published_at": "2026-12-25T15:38:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "truexanewsua_151102",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151102",
+      "published_at": "2026-12-25T16:10:13+00:00",
+      "raw_text": "❗️\nПонад 3,2 тис організацій можуть втратити можливість бронювання вже в січні: \nКабмін переглянув статус критично важливих підприємств.\n\n\n\n\nСкасовано автоматичне бронювання для громадських організацій, \nрезидентів «Дія.City», ЗМІ, отримувачів грантів і перевізників.\n\n\n\n\nПри цьому медіа імперія Томаша Фіали зробила цілу інформаційну кампанію про ніби-то тиск на них. Провернули цілий спектакль: в УП \nпрекрасно знали, що не відповідають критеріям бронювання, \nі знали що бронювання з ряду ЗМІ знімуть, завдяки тісній дружбі \nголовреда УП з міністеркою культури. \nТому розіграли карту тиску вчасно, бо якби бронь «пішла» разом з усіма, грати жертв режиму не вийшло б. \n\n\n\n\nСеред організацій, які опинилися під переглядом, — «Клуб рибалок України», фітнес-клуби, кіберспортивні компанії, власники комп’ютерних клубів, розробники сайтів знайомств і кулінарних застосунків.\n\n\nУряд пояснює зміни необхідністю запровадити єдині правила бронювання, щоб \nстатус критично важливих отримували лише ті, чия діяльність справді має значення \nдля держави під час війни.\n\n\n\n\nТРУХА\n⚡️\nУкраїна |\n \nНадіслати новину",
+      "title": "Кабмін переглянув критерії критичності підприємств для бронювання",
+      "summary": "Понад 3,2 тисячі організацій, зокрема громадські об'єднання, ЗМІ та перевізники, можуть втратити право на бронь у січні. Уряд пояснює це необхідністю встановити єдині правила під час війни.",
+      "category": "Політика",
+      "tags": [
+        "бронювання",
+        "Кабмін",
+        "економіка",
+        "ЗМІ"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/fh5wH_YSlVJZFbLrpPSHML4wnvIEdIC-sZ0iSSVpsluzMjha4a49YQ4eDwxg9i4SlWhXbLOt89KJPq3axUK6xJ2V_nDPW_A2LAETfNTfCj6nvmlaKrC643g5MqZbHU5Jggow7wqXctpHizHRNBcavZad0fD2ljkyGWcrqrfJ58U9129LjbCADqkRXoQjULzFDnxa-Rm7m-faVbbvxtPwblpVXNU-gJR0VZ28-fOuMxgDQTjxpN8f39DnKtefd6yxwpsPVy3ObBouMA0yYBQTmOWHy0SIAmg2hy1sDcmm8ni6l4kUejO2v2w8KG698sSx0AIXBWWjFB9HNeC5S1Gojg.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/DUUFQJAIo1vwcBrtxX-mEY7ztHVUfrBqpNXj8LvNSxPZMK-z5dOC43YtLuGKICKhE5NIaESH5NJGxOCIUYmNEgQvnJKhVi0uTT8WweAiAay3k6nRnoEsy1bSqyWDGCGVbqoFWKn9WfuTOSQiC8bv5zY4AERvxNSN66FCJ8iW7nsE2tTXKZ-rBuJ0voMPdaccVaMnG9i9ADoCDuj4aE5AbUzPEzAV5iGbHLBJr6_oCujNkIl5mUOcG1qCRNYJCyhuBe5mYbAxfg-9BF09QEjoh8qWJsy1YII6fzj5uYGkzrpQhECXJg6u8ohrVDmD3dM2ckRwGPPqtxAYEByzlYxEnA.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/KKqaKOUL1MqmwYV7V-Y8CVTXI6pKS1wzuyHppOvg6kZyH9qQGwZiJI9VgU4yoxk0qtRE1alICnHg-SQ7_eaCyzR7JwOu0isnukjP3GkoYUHVUWf2Q7cz_-L9LFoxc2tRn2IlP7KEqox30saZhe3sxK0c9ClbBO6cdTb3_YJMGsRf6XcRWQpTGU9H8BjSes_jxTMIb_hgOfQ3cEfr-0lyPU-_AhNVGKmow8Ea9aJXOr3TSyLJ0d997PpeqkFLKo0X4dUzeXtm7-2RyQF9Z4_DTcG5JOfimnnUV3SwdlhKaHQSKsRYe3v9EwF-kA51hIFLabylQk3wgeyGbVhoi57T9Q.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/qusYPuX-icTZNgOb1CitNliy-KfJkkjbJYI8rNGX7x193hlT51glTOiTGUM1V5zA5VGRgCbhkEH6nt1-_Ci3BCy4Pdo_FSg80OnHJUyKCoGLPwRMX3hN7xGPxNZpHIaxcRx5s8Xq8qPPPomrgvfcGKfm-Ta2S7xe8vyvfoWVDHyhjRXwgJuJsqlyCqe3raSWYuL22rdue55HLrR9x7elFs9qEEWwQpPFLbP1z1kwdJibgMNo5YHYqvY-oA5kN9hFPvCX6bSAptxAVKyCryU9ZSzk1bbbJoaH5iy9Ne5TdUQV2h99ee5O4rgqliiciKW5UBIqJmeUmvvBfy-lrI_DiA.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/r46JtQGK0rYbcRKyd1G74TIGLIEKmRSwDDfCwL4YktXRR5o55jS3KbUmxWqEHsZq1GhsdVuONpoNT0xQXQahBuVabf_gBgqOQNtoyK6rm2dyaEI-l5KXF0ZXqb3XnmMHnloXobKosGYq6pMj2NreidcxBXj6KqMlzNFP-FuT0IxqwX1hHnyF-AieKB0zp9_th7ux7FZ6bPe_MR6HfelfZQB4_Eu_rh5Vj-B47rHnHF2GGrlJkW4tjiNYJC6P2ZuWioCBiKmhYtlKzswNtsIum5Pydh4iCrO-m3ow_eGaAVj6e-cd5jE_I0RfHCS9D0y7mDUzWjPozPUHGrPYRLr4SA.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/aiG8J8sQWXjiY8xZwj_ryPvbD9A3EV_YVNCWVjex92c3rToZcMbS_NqsM2TwdxuZUgPkI_yoBHqv_bvTPzy4WAlYteo1-l2XETFRgtFybyjzMKKUoqoOQ-jMlyxGUuCAdIwECQYznQs-J5hB6qz-ENRKaE4CsbU6UeDvJ9CD0FGR7LS8SRPlwHzPFuGBkGOgqOyBvBfMQdlzf6IEtntPVE4_lgHgsvjZECtmHv2ewUkAqhFGJywjdEYIM3FmmBJke7143q034Xlu17VC-tVao9MNX7-gK-JC_uo5pDwNWKMmIeAH7OF4xYtODAKwGEZ2khVzkcZhITt0DpO9_1fWAA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQLZK7WWD62O00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-russian-missile-trinidad-tobago-backs-off-cuba",
+      "published_at": "2026-12-25T16:09:43+00:00",
+      "raw_text": "Finland Downs Russian Missile, Trinidad & Tobago Backs Off Cuba\n\nSource: Bloomberg, 0:00",
+      "title": "Фінляндія збила ракету, а Тринідад і Тобаго змінює відносини з Кубою",
+      "summary": "Фінляндія збила російську ракету, тоді як Тринідад і Тобаго дистанціюється від Куби. Події висвітлено за даними Bloomberg.",
+      "category": "Світ",
+      "tags": [
+        "Фінляндія",
+        "Росія",
+        "Куба",
+        "політика"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba",
+          "raw_text": "Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba\n\nTrinidad and Tobago downgraded relations with Cuba by withdrawing diplomatic personnel from Havana, further isolating the island as the Trump administration ramps up pressure on its communist government.",
+          "published_at": "2026-12-25T15:31:52+00:00"
+        },
+        {
+          "source_name": "@hromadske_ua",
+          "source_url": "https://t.me/hromadske_ua/93118",
+          "raw_text": "🇫🇮\n \nФінляндія \nвикликала\n посла росії після збиття російської ракети Х-101 над своєю територією\n.\n\n\n\n\nГельсінкі вимагає від москви пояснень щодо порушення повітряного простору країни 23 грудня.\n\n\n\n\nУ НАТО та ЄС засудили дії росії, висловили солідарність із Фінляндією та наголосили на необхідності посилення оборони східного флангу\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+          "published_at": "2026-12-25T15:22:50+00:00"
+        },
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-suspected-russian-missile-trump-to-sign-chip-bill",
+          "raw_text": "Finland Downs Suspected Russian Missile, Trump to Sign Chip Bill\n\nSource: Bloomberg, 0:00",
+          "published_at": "2026-12-25T14:45:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kremenchugtruexa_50925",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/50925",
+      "published_at": "2026-12-25T15:59:09+00:00",
+      "raw_text": "🚆\n Чотири нові потяги із 26 грудня\n \nзапускають з Кременчука.\n\n\n\n\nВони \nкурсуватимуть\n за такими напрямками:\n\n\n\n\n▪️\n№246/245 Кременчук-Київ; \n▪️\n№66/65 Кременчук-Івано-Франківськ; \n\n\n▪️\n№61/62 Кременчук-Чернівці; \n▪️\n№249/250 Кременчук-Ворохта.\n\n\n\n\nПотяг до столиці курсуватиме щодня через Полтаву. До Івано-Франківська та Чернівців – через день.\n\n\n\n\nТРУХА\n⚡️\nКременчук\n | \nНадіслати\n \nновину",
+      "title": "Нові залізничні рейси з Кременчука",
+      "summary": "З 26 грудня запускають чотири нові потяги з Кременчука до Києва, Івано-Франківська, Чернівців та Ворохти. Деякі з них курсуватимуть щодня, інші — через день.",
+      "category": "Транспорт",
+      "tags": [
+        "Укрзалізниця",
+        "потяги",
+        "Кременчук"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/NNaSnhCkp-uejB7UJRKtPSSXetr33r6rfL4aFtsrR9oZAE_yfsnNZIfbDHVv4VLEPLANDXF48SGiNPiyIdGAn9STXfI8jLWdNYTZmIHbMofTkNqLukC6dqZ5gkaLBdfCweV2UNEfiq0hexunbsFjLJMIew4sLqiXREZXRvCaP_mtkb5sQZwlG9keQRfE9HSm9Ffl5QcsgFMGqKsosArtiEJTGD0Hgq_j8CaPWAmokAGQgNrelqk4Ch2YA3JqRvoyUZsqfv7buP7sVocXyP5MGcGHv4Kt1QWr-7w_y7rrriCZCh1Lamv9RHvWQQAa2Iz9_yP_pxWp6yRMd2qxQvrwQg.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_93119",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/93119",
+      "published_at": "2026-12-25T15:56:50+00:00",
+      "raw_text": "🔴\n \nУкраїна та росія\n не повідомляли\n про «значні» атаки з великої відстані за останні 24 години різдвяного перемир’я — EUCOM\n.\n\n\n\n\n«Після майже п’яти років війни з моменту набрання чинності перемир’я жодна зі сторін не повідомляла про значні атаки з великої відстані. Сім’ї по обидва боки проводять Різдво в дещо спокійнішій атмосфері», — зазначили в Європейському командуванні Збройних сил США\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "EUCOM: за добу різдвяного перемир'я не було значних атак",
+      "summary": "За даними Європейського командування ЗС США, за останні 24 години різдвяного перемир'я Україна та росія не повідомляли про значні атаки з великої відстані. Сім'ї по обидва боки провели свято у спокійнішій атмосфері.",
+      "category": "Світ",
+      "tags": [
+        "перемир'я",
+        "EUCOM",
+        "війна"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_151101",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151101",
+      "published_at": "2026-12-25T15:50:26+00:00",
+      "raw_text": "🤬\nросіяни зруйнували Святвечір родини в Херсоні, – в багатоповерхівку влетів дрон.\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Удар дроном по багатоповерхівці в Херсоні",
+      "summary": "Російський безпілотник влучив у багатоквартирний будинок у Херсоні на Святвечір. Інформація про постраждалих та руйнування уточнюється.",
+      "category": "Війна",
+      "tags": [
+        "Херсон",
+        "обстріл",
+        "атака дронів"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/g-y1ZG7YjXmZrlzrpvVykP44auWyTGePVwPRvaPlX-7nNbqzUoH42nfaZG00bmsELSsUzw0KpBDCSP-eFRZZjBnKgsJF3L3-xl0MmFAWfjJRdXUjs1fZLAhmPNaOPWHEsTQ5Un8woOqiKAJH2XjanQPG360AVqnZ0Uz3bWQVgJqeK3h-KtP7YFyvFHPQseNYgEUrMg-id67CNbCEtXdVzbBJysFaBiVW-VrLRppJ1rK7cqGKe7JyaNAYgmodUtQMw6ogMSlvd9GiLtfTW5u4_8QA82WsRAQoN6vLdPdMdCyYe-kOK0P7rJCkiStZC0sHwoiXXsihmP1-AjpX7zfXdA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_62986",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/62986",
+      "published_at": "2026-12-25T15:45:05+00:00",
+      "raw_text": "🔌\n Графік на 25 грудня  Світла НЕ буде в такі голини:  1.1 — 13:00–14:00, 19:00–20:30 1.2 — 08:00–08:30, 13:30–14:30, 19:30–21:00  2.1 — 08:00–09:00, 14:00–15:00, 20:00–21:30 2.2 — 08:30–09:30, 14:30–15:30, 20:30–22:00  3.1 — 09:00–10:00, 15:00–16:00, 21:00–22:30…",
+      "title": "Графік відключення світла на 25 грудня у Кременчуці",
+      "summary": "Оприлюднено погодинні графіки відключення електроенергії для черг 1.1, 1.2, 2.1, 2.2 та 3.1 на 25 грудня. Світла не буде у визначені години протягом дня.",
+      "category": "ЖКГ",
+      "tags": [
+        "світло",
+        "відключення",
+        "графік",
+        "Кременчук"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_c9m2201g30l7o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T15:33:54+00:00",
+      "raw_text": "Technology must never eclipse light of humanity, King says in Christmas broadcast\n\nThis year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+      "title": "King Charles delivers Christmas broadcast",
+      "summary": "King Charles III delivered his traditional Christmas message, recorded at his private home. He emphasized that technology must never eclipse the light of humanity.",
+      "category": "Світ",
+      "tags": [
+        "King Charles",
+        "Christmas",
+        "UK"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "BBC News",
+          "source_url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+          "raw_text": "Watch: The King's Christmas message in full\n\nKing Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+          "published_at": "2026-12-25T15:10:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_81597",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81597",
+      "published_at": "2026-12-25T15:03:50+00:00",
+      "raw_text": "У Києві на Різдвяну ходу \nвинесли\n зірки з іменами ув'язнених Росією журналістів з Криму.\n\n\n\n\nКолишня політв'язнена Леніє Умерова присвятила свою зірку кримськотатарському громадянському журналісту Асану Ахтемову, якого Росія утримує в колонії в Архангельській області. \n\n\n\n\nЗірки виготовили під час майстер-класу, організованого Центром прав людини ZMINA, аби висловити солідарність із журналістами, які зустрічають Різдво в російському ув'язненні.\n\n\n\n\nФото та відео: Суспільне Крим",
+      "title": "У Києві на Різдвяній ході вшанували ув'язнених РФ журналістів",
+      "summary": "Під час ходи у Києві винесли зірки з іменами ув'язнених Росією журналістів з Криму. Акцію організували для висловлення солідарності з політв'язнями.",
+      "category": "Суспільство",
+      "tags": [
+        "Київ",
+        "журналісти",
+        "політв'язні",
+        "Крим"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/86f8d124d7.mp4?token=aUoOjPQhvsDlTli1eTQWj-z3G9xpEU2_spciEQG6IFRjFY6wiNOYKxyACnrpdgQg4-UQLhcy4Y05AJm4WRiCuAZvjTb45dWy5Yk8eILJ8pV_PWLsiYNBUdHLRCQvlI3sB92OFwVnW_6h4ZMOhqMtteQRmS8xzFCnlKAEm5yG6XKOyXjMJ2AP3xPN6Dsj_6l7EWnr3cbFl5nvDL5_uzfan773t7ME4uOKFbxqe-bFCtNHrKZb5bQ4KbXb2o_sqHo4usPWKuxDvJk4srbOdqvN4sPL-M3t0-P46bNA2HkaKfnZD_weZBnBaHkKUUeBiV_5-xhhCNGFF6n2qi5drFoV3g"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14821",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14821",
+      "published_at": "2026-12-25T15:02:32+00:00",
+      "raw_text": "Головне за 25 грудня:  \n\n\n\n\n📌\n На війні з окупантами загинув військовий з Кременчука \nШило Володимир та Вовк Микита\n.\n\n\n\n\n📌\n Дружина ветерана може оформити \nпільги на комунальні послуги\n замість нього.\n\n\n\n\n📌\n \n100 тис грн\n отримають цивільні українці, чиї родичі загинули через агресію рф.\n\n\n\n\n📌\n Як кременчужанам отримати базову соціальну допомогу замість кількох виплат? Детальніше \nТУТ\n.\n\n\n\n\n📌\n У Дії запустили e-Wallet — \nцифровий гаманець із документами\n європейського зразка.\n\n\n\n\n📌\n Юна легкоатлетка з Кременчука \nотримала стипендію Президента України.\n\n\n\n\n📌\n Куди сходити кременчужанам і гостям міста на вихідних — дізнайтесь \nТУТ\n.\n\n\n\n\n📌\n \nПодаткова моніторить соцмережі українців\n: шукає підставу для донарахування податків.\n\n\n\n\n📌\n \nПогода на завтра\n, 26 грудня буде хмарно. Вночі дощ, в північних районах області з мокрим снігом, вдень невеликі опади. Температура: північно-східний \n↙️\n, 5-10 м/с.\n\n\n\n\nПідписатися на канал «СИРЕНА КРЕМЕНЧУК»",
+      "title": "Головні новини Кременчука та України за 25 грудня",
+      "summary": "У Кременчуці повідомили про загибель військових та досягнення спортсменки, а також нагадали про соціальні виплати, пільги на комуналку та роботу податкової. Крім того, у «Дії» з'явився новий цифровий гаманець.",
+      "category": "Місто",
+      "tags": [
+        "Кременчук",
+        "підсумки дня",
+        "соціальні виплати",
+        "Дія"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_62985",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/62985",
+      "published_at": "2026-12-25T15:00:27+00:00",
+      "raw_text": "💵\n \nДиректора туристичного бюро з Полтавщини посадили на 7 років\n\n\n\n\nУпродовж листопада 2017-лютого 2019 років директор під приводом організації подорожей за кордон ошукав 29 клієнтів та незаконно заволодів понад мільйоном гривень.\n\n\n\n\n🔹\nУ 2019 році чоловік виїхав до рф. У зв’язку з переховуванням обвинуваченого від слідства та суду, його оголошено в міжнародний розшук.\n\n\n\n\n🔹\nУ кримінальному провадженні здійснювалося спеціальне досудове розслідування. Чоловіку інкриміновано ч. ч. 1, 2 ст. 364-1, ч. ч. 2, 3 ст. 191 КК України.\n\n\n\n\n🔹\nУ грудні цього року за\n публічного обвинувачення прокурорів\n Полтавської окружної прокуратури чоловіка заочно засуджено до 7 років ув’язнення.",
+      "title": "Директора турбюро з Полтавщини заочно засудили до 7 років ув'язнення за шахрайство",
+      "summary": "Протягом 2017-2019 років керівник ошукав 29 клієнтів на понад мільйон гривень під приводом організації подорожей. У 2019 році він втік до РФ, його оголосили в міжнародний розшук і тепер засудили заочно.",
+      "category": "Кримінал",
+      "tags": [
+        "Полтавщина",
+        "суд",
+        "шахрайство",
+        "розшук"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/KlzWCo0RQthHLT6fr107pcw0Ru2vCaQlzs0Dgx8rovlQ17NBgGc__G0hVc98fAn6Hmef0B6LfgnLhJkRZVzZvXleXTYzxjKEXMLysLkvTAEc9dTjXRkvYdZlG4GQLBUuyb87Wtdcw78hdUstnd7gFfKTf6oueINO_8Z4L0FIfC2hLFE4Qko3wxo1TQT2sp5ncOS1-WbVH3363yLABYpxLwQKcB3JzDViupwtTMBR2xnlg049Ee2dHjWZsifLoo5gnu2dM2imdUo0257OJxTjgypL5A_540euWXQdu-dDVqh812hdn2RtQZh0meWrWsMq8Js0mkEcZLTLm32bRijr4w.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_151100",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151100",
+      "published_at": "2026-12-25T14:59:47+00:00",
+      "raw_text": "🤬\nУ топ-10 Apple Music України за грудень потрапили 4 альбоми російських реперів: Miyagi, OG Buda та Icegergert.\n\n\n\n\nА на першому місці Macan, який рік відслужив у Нацгвардії рф \n🤷‍♂️\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Російські виконавці очолили українські чарти Apple Music",
+      "summary": "У топ-10 українського сегмента Apple Music за грудень потрапили чотири альбоми російських реперів. Перше місце посів виконавець Macan, який служив у Нацгвардії РФ.",
+      "category": "Культура",
+      "tags": [
+        "Apple Music",
+        "музика",
+        "скандал",
+        "російська пропаганда"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/W3HnWfjRI0RXyALzlCo4e2WYU1WCXQfIwwkUM_VYRLUdHKwXaC5JEjXHn-oHTLDpKD_-TTY_sFCh_6WgxwhnOrhZ-JuuG5aQYHPb8hL8gXmhVPuTpxC0mjTrYVa0aJZCZwmor_KUpm7fb1Yw8LO-e6ncI35dMXh2tf9hQTjj-pKdHxSe07wdKsbE1utbqkSfsyQ3xO-cuwyBaDM4U_pyt2Wz-SETcAFZPqC8iUB79PFcLhNMdLkZhQAgYH0gqSeaHW3FuFa8y--WmxfMirwN3xdD1jTVe1yfYvmgxmFpMt_HhF5H5OjA-wOrC16YitzNFG5qh1hfhEwFtAYDua89FQ.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_151099",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151099",
+      "published_at": "2026-12-25T14:48:29+00:00",
+      "raw_text": "Як виглядає Різдво в Україні \n💔\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Як виглядає Різдво в Україні в умовах війни",
+      "summary": "Емоційний фотодопис про те, як українці зустрічають різдвяні свята в умовах повномасштабної війни.",
+      "category": "Суспільство",
+      "tags": [
+        "Різдво",
+        "Україна",
+        "війна"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/7325fbb536.mp4?token=Uz3a7R7-c2RQnkGfVhemJ4NqF7NZ5U-WyiHKwDRvU7Si35Pc2pTCfX5OEcSDFxNixRg6bZsAmMNw4-cf59cMzewyc-LnRrMq0QOhXU3xn8YENrUY83Bes4UZQuutDVaBPEGWnjjG__lxiUqZLz3lXtyPOLhZTDxOvNYvVlWlS8AUhI7J0RIhtTU5Vu2n27VrK4LhwmM6kqRjOWMwbsozxpqBTBd1lCHx31ZCFRTRK76K5lI5XH6jZAoCaCPwBJ8viVGo3L8qQRDon4b2hq1nwD2vR64hKO99y_U-ZCpr1Y-g-rKAOacqos_VBJNMVuYnD8scknvcygC3OjLC_QtiFQ"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "hromadske_ua_93117",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/93117",
+      "published_at": "2026-12-25T14:39:08+00:00",
+      "raw_text": "👥\n \nУкраїна \nмає\n достатньо російських військовополонених для обміну «всіх на всіх» та готова повернути 989 захисників із «сірого» полону\n.\n\n\n\n\nВід початку повномасштабного вторгнення рф офіційно підтвердила через МКЧХ утримання 12 343 українських військових. Водночас відомо про ще 989 захисників, які перебувають у російському полоні, але рф офіційно цього не підтверджує.\n\n\n\n\nУкраїна готова у стислі терміни організувати окремий обмін для повернення цих військових. Натомість російська сторона має надати список своїх військових, яких вважає непідтвердженими через МКЧХ\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Україна готова до обміну «всіх на всіх»",
+      "summary": "Україна має достатньо російських військовополонених для обміну у форматі «всіх на всіх». Також влада готова повернути 989 захисників із «сірого» полону, які не підтверджені офіційно через МКЧХ.",
+      "category": "Політика",
+      "tags": [
+        "полонені",
+        "обмін",
+        "війна"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81596",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81596",
+      "published_at": "2026-12-25T14:26:48+00:00",
+      "raw_text": "Генсек НАТО Рютте назвав інцидент із ракетою у Фінляндії ще одним небезпечним наслідком війни РФ проти України та заявив про подальше зміцнення східного флангу Альянсу.  «Ці провокації лише зміцнюють європейську єдність та нашу рішучість допомогти Україні…",
+      "title": "Генсек НАТО прокоментував інцидент із ракетою у Фінляндії",
+      "summary": "Марк Рютте назвав інцидент із ракетою у Фінляндії наслідком війни Росії проти України. Він заявив про подальше зміцнення східного флангу Альянсу та зміцнення європейської єдності.",
+      "category": "Світ",
+      "tags": [
+        "НАТО",
+        "Фінляндія",
+        "Росія",
+        "безпека"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/TEnwxLHNr9d7xT-nupVISbJmYXb-TjjQ1JCIyFRSe8wQ9va6AqqBPCX9yG4KFVkyWNXo0138MkaueS0srCVFHk5GXfBdaFFIlGEl6c8brkpTbFRiUnktVUSrUezta7n-s3tiCcZdGv0nNQI-i84aZV9khtsR5R2wg5KlZKZ1nv284uDDHE4bhf_XRundL6e059Ldxe3ldcLM6dDplhpQrolsnXYmR05W9BWgSKRz8dchSec6xTPCp7L0gC2nfMPIjuDw1jykRWP-62CT-Jn3w8D-gyhbnghZbPP1mP9AoL7Mqy1ar7IwiGpQUIWDQQ5zoVNxGmf3B6OG8V-b_LquCA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@EurointegrationComUa",
+          "source_url": "https://t.me/EurointegrationComUA/24441",
+          "raw_text": "Генсек НАТО відреагував на новини про збиття російської ракети у Фінляндії\n\n\n\n\nГенеральний секретар НАТО Марк Рютте заявив, що збиття російської ракети над Фінляндією стало ще одним небезпечним інцидентом, спричиненим війною Росії проти України.\n\n\n\n\nДеталі: \n\n\nhttps://www.eurointegration.com.ua/news/2026/12/25/7252819/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+          "published_at": "2026-12-25T13:12:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kremenchugtruexa_50924",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/50924",
+      "published_at": "2026-12-25T14:04:18+00:00",
+      "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 16:03 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Оновлення графіків відключень на Полтавщині",
+      "summary": "Компанія «Полтаваобленерго» оновила графіки погодинних відключень електроенергії в регіоні. Зміни набули чинності у другій половині дня.",
+      "category": "Суспільство",
+      "tags": [
+        "світло",
+        "відключення",
+        "Полтаваобленерго"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/tqykdFttxpOM3CdSwW1QT3UBD26y2SnEXl388qm5h2X1KpElNfIWd2LzPJaYeO1wOqmkS6hehixAkxKkz881-ObIziDxeMCfxoq4Ohrgz3bkhsYn3EkfcIbHoVW51oYCSQeCoZtjNwj6tD04aCUJvYhdyj-xpaVZlvfiCZ_rIJ_B8N-4HNOqRsulgAWcrqv9iKjryB2hjLhoyg-HhI-nTOhCGeZR8bUJ6Zf5KjatynltZsM6qdK9NGykpwqZbSavZlwFcbIlYYxhpmnJ8pEST0xtt9JfqL7oDg-QfIUbFhKj8LsRp_IgkFfYxB7wDr5EcAyWAF3G-QajXiAbVH6MoA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@kremenchugtruexa",
+          "source_url": "https://t.me/kremenchugtruexa/50911",
+          "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 07:50 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+          "published_at": "2026-12-25T07:12:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_81595",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81595",
+      "published_at": "2026-12-25T13:54:39+00:00",
+      "raw_text": "У Львові муніципальний хор «Гомін» \nвиконав\n Скорботну коляду на полях почесних поховань захисників та захисниць на Личаківському та Голосківському кладовищах. До події долучилися рідні тих, хто віддав своє життя, боронячи Україну. Про це повідомила кореспондентка Суспільного з місця події.",
+      "title": "У Львові виконали Скорботну коляду на кладовищах",
+      "summary": "Муніципальний хор «Гомін» виконав Скорботну коляду на полях почесних поховань захисників у Львові. До акції долучилися рідні загиблих українських воїнів.",
+      "category": "Суспільство",
+      "tags": [
+        "Львів",
+        "коляда",
+        "пам'ять",
+        "ЗСУ"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_62984",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/62984",
+      "published_at": "2026-12-25T12:38:09+00:00",
+      "raw_text": "🐕\n У Кременчуці нарахували близько 2 100 безпритульних собак — за рік їхня кількість зросла на 67%\n\n\n\n\nУ 2025 році в громаді налічували 1 257 собак, а у 2026-му — вже близько 2 100. Однією з причин зростання називають наслідки війни, евакуацію та залишення тварин без догляду.\n\n\n\n\nУ Кременчуці готують нову програму регулювання чисельності безпритульних тварин на 2027–2029 роки. Її мають розглянути депутати міськради.",
+      "title": "У Кременчуці за рік кількість безпритульних собак зросла на 67%",
+      "summary": "У громаді нарахували близько 2 100 безпритульних собак через наслідки війни та залишення тварин без догляду. У місті готують нову програму регулювання чисельності тварин на 2027–2029 роки.",
+      "category": "Суспільство",
+      "tags": [
+        "Кременчук",
+        "тварини",
+        "безпритульні собаки",
+        "міськрада"
+      ],
+      "importance": 2,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/ftdw3mI1BEzqkzNSsmx_C486JZx4MjJhG3H5_4Y-OBUytEV2KQGFKAaOpgX1NIWXckm5KtUMjFCJatwKcm_hUuQo9XK_r7J0ijgYAI8AiTmx-iQPEEtH5jogMvC4d5-quaes_owR0IU3JHr38_4Ha_YlFmOH_9weyCWTPGPrUjknVNnBpEBiar0PkSPhiOGcib99J0_tO2Miv1ONl9bX84mIsYpiJjl57EKfSneQt-uZgJzq1HXghWLtI4u1oXhJXLDUP8GayRE8XeB9OAXj3OdmSDQ1ebZ53UImtDAbigWQo2f7Y81eKbe2EX4jCQp8-nGYNZh0nZL6wmxd9i2snw.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "EurointegrationComUA_24440",
+      "source_name": "@EurointegrationComUa",
+      "source_url": "https://t.me/EurointegrationComUA/24440",
+      "published_at": "2026-12-25T12:30:01+00:00",
+      "raw_text": "Відео Шредера щодо війни в Україні без згадки РФ спричинило дискусію в Німеччині\n\n\n\n\nШтрак-Циммерманн згадала про поїздку Шредера до Росії в жовтні, під час якої він разом із Путіним святкував його 74-й день народження. \" Той, хто в жовтні святкує день народження разом із воєнним злочинцем у Кремлі, а потім напередодні Різдва закликає до миру, не займається дипломатією, а знущається з жертв\", – заявила вона. Німецька історія зобов’язує нас \"чітко називати винуватців і жертв\", додала політикиня.\n\n\n\n\nДеталі: \n\n\nhttps://www.eurointegration.com.ua/news/2026/12/25/7252816/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+      "title": "Відео Шредера про війну в Україні викликало скандал у Німеччині",
+      "summary": "Німецька політиня Штрак-Циммерманн розкритикувала Герхарда Шредера за його заклик до миру без згадки Росії. Вона назвала його дії знущанням із жертв війни.",
+      "category": "Світ",
+      "tags": [
+        "Німеччина",
+        "Шредер",
+        "Росія"
+      ],
+      "importance": 3,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/blAKZXrs0Y3zktSzVse19ebsAwpqMNHLhOfXnlXohY3QKiuAJXlz9eeqgGG55f4qCJ3T6koUznc7ioXmVPXMCiX4Xfirarn28vHsPln6IHtKvGAxVh3Mm7cagrxfggQbL9DKWn06g0oEg2AbNweqPVa9ADaPYghfjtpqQDb544NwY3GGgp4PPy8MymztIWcDbydReKBGo82cIuUSvfzouUnB_phERbO66q3toI6J6LTDO0Y2k6MfXabEuFD1nLY0bL9fQUq1tOEynrWUlQqh-H-tmqARfeGtGoFbO2CCwvqHV_dJT9ZKDvZek9382qtFpdPMszUjq-D6fBB4J8wgXA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "EurointegrationComUA_24439",
+      "source_name": "@EurointegrationComUa",
+      "source_url": "https://t.me/EurointegrationComUA/24439",
+      "published_at": "2026-12-25T11:28:11+00:00",
+      "raw_text": "Об'єкт, який збили у Фінляндії, ймовірно, російською був крилатою ракетою\n\n\n\n\nОб’єкт, який порушив повітряний простір Фінляндії у середу, 23 грудня, та був збитий фінськими винищувачами, ймовірно, був російської крилатою ракетою Х-101 з вибуховою частиною.\n\n\n\n\n23 грудня поблизу Пюхяярві у Фінляндії винищувач збив літальний апарат, який порушив повітряний простір країни. Спочатку стверджувалося, що це був безпілотник, втім, згідно із заявою президента, йдеться про російську крилату ракету з вибуховою частиною.\n\n\n\n\nПрезидент Фінляндії Александр Стубб ствердує, що це не був навмисний акт проти його країни.\n\n\n\n\nДеталі: \n\n\nhttps://www.eurointegration.com.ua/news/2026/12/25/7252814/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+      "title": "Фінляндія уточнила деталі щодо збитого об'єкта",
+      "summary": "Президент Фінляндії Александр Стубб заявив, що порушником повітряного простору виявилася російська крилата ракета Х-101 з вибуховою частиною. Водночас він зазначив, що це навряд чи був навмисний напад.",
+      "category": "Світ",
+      "tags": [
+        "Фінляндія",
+        "Росія",
+        "ракета"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/HCww8ps2rDpwRpVrYB0EHXOfbCR4uqtdmt0AAyyN_JSrQ6vjzqzMNRG6tmBdfA99ygUEOGOd1kgyzXyOWhUcMzGolIEH7t1l_8AE133qWcPoR6WdaSRi3lfXu5O93CmN0oLtsNHLZhEr1rbO-hvdXoFmp1tLP1vGQDwexdZzMzdZgsrcoXHxfYmhwFXPtcVYQxfdRZhPRMtj-JbvewlG1xqbN_0SNUUtvYM052q_jQVuyr844vS2jkI2b0qxQQOTorauAa44sVJOv6oaU0Kp_4xXPy8F9oE_cJwf88PYCoeQa4rLYt9q5Hv_7mWa7JAH-IaIwl6gpOgF-F4wiD0Nqg.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQLKYUT9NJLT00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "published_at": "2026-12-25T10:58:42+00:00",
+      "raw_text": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian\n\nFinland said the missile its air force shot down inside the country’s airspace on Wednesday was “highly likely” Russian.",
+      "title": "У Фінляндії заявили, що збита ракета, ймовірно, була російською",
+      "summary": "Фінляндія повідомила, що об'єкт, збитий у повітряному просторі країни у середу, з високою ймовірністю є російською ракетою. Повітряні сили зафіксували порушення кордону.",
+      "category": "Світ",
+      "tags": [
+        "Фінляндія",
+        "Росія",
+        "безпека"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_62983",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/62983",
+      "published_at": "2026-12-25T10:45:00+00:00",
+      "raw_text": "⚠️\nДві ДТП за день: п'яний за кремом наробив лиха у Кременчуці\n\n\n\n\n24 грудня на вулиці Флотській чоловік не впорався з керуванням і врізався у припаркований Ford Fusion. Замість того щоб залишитися на місці, водій просто поїхав далі.\n\n\n\n\nАле на вулиці Великій Набережній його поїздка завершилася ще однією аварією: Nissan врізався в залізобетонну огорожу та будівлю.\n\n\n\n\nПатрульні помітили у чоловіка ознаки алкогольного сп’яніння, однак проходити огляд він відмовився.\n\n\n\n\n❗️\nНа водія склали низку адміністративних матеріалів.",
+      "title": "У Кременчуці п'яний водій скоїв дві ДТП за день",
+      "summary": "24 грудня на вулиці Флотській водій врізався у припаркований автомобіль і втік з місця події. Пізніше на вулиці Великій Набережній він врізався в огорожу, після чого патрульні виявили у нього ознаки сп'яніння.",
+      "category": "Події",
+      "tags": [
+        "ДТП",
+        "Кременчук",
+        "поліція",
+        "п'яний водій"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/WXVPEQDWfpo3JqFH-Vd4FzvqdOUM45tTTsUg3wzoslN-t9GIeKfz-3WD0NNzcSK6GnPd5rcUukDKbsjN73QdFqLu-Fr9jz4lmEtXIpa30O1TKAVNy8oFQJVIBciG8XdTZOP9weemDWeQBXQTmguyTRNroXEPIB1UJpZmbtW1Bf7XJKX4lbuyiBmVHADwXVBCnXQ9A9tm7s_Gfs1bOGI9-nY_ei-kJNGuFZz_vqxl8h1KkKdFCxSEjB95Il2d_YAGbb8H4kufHATZpPopQpLX9UV8u4KBfZ_Nk57tWGV2ey1WeuRk7vVBtQxQWS6AjER8nDpnuDLQW0ZpfQohv8aNpA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105570",
+          "raw_text": "Учора на вулиці Флотській водій автомобіля Nissan не обрав безпечної швидкості руху та не врахував дорожньої обстановки. Унаслідок цього він не впорався з керуванням і допустив наїзд на припаркований автомобіль Ford Fusion.\n\n\nКерманич не залишився на місці події, а поїхав далі. Згодом, уже на вулиці Великій Набережній, він знову не впорався з керуванням та допустив наїзд на перешкоду — залізобетонну огорожу й будівлю.\n\n\n\n\nПід час спілкування з водієм патрульні виявили у нього ознаки алкогольного сп’яніння. Від проходження огляду на стан сп’яніння у встановленому законом порядку чоловік відмовився. На водія склали низку адміністративних матеріалів.\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
+          "published_at": "2026-12-25T08:52:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "h_kremenchug_105573",
+      "source_name": "@h_kremenchug",
+      "source_url": "https://t.me/h_kremenchug/105573",
+      "published_at": "2026-12-25T09:51:10+00:00",
+      "raw_text": "Сьогодні, 25 грудня, у Кременчуці на проспекті Свободи сталася дорожньо-транспортна пригода за участі трьох легкових автомобілів.\n\n\n\n\nkg.ua\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
+      "title": "ДТП за участі трьох авто у Кременчуці",
+      "summary": "25 грудня на проспекті Свободи сталася дорожньо-транспортна пригода за участі трьох легкових автомобілів. Інформація про постраждалих уточнюється.",
+      "category": "Події",
+      "tags": [
+        "ДТП",
+        "Кременчук",
+        "аварія"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/oulynhFdoEyP0flQzIxKGIeT6IiJT0-8UISv1fsla9EDoNNaBBN64nzj4eYC1lgeM0RE9n-U1nfFWn5TBCQUkimUWV_gtRMEjUMbqjCNlP5mak5VF4arcxQ2oONvAy7r2gfdtq7TPuW1yKL9DZ2Oi-0v7KwhChAz30PR6PVBqVHdO6m2-SHkOP-4mellzbgf55egAF4ry_Zu432FXJ_DUKRJOGguB-kJnNGlYyZiZV_-m4KwBMKwrqwsD-tr7kj26LsNCSGskO5SYn9YnweiHwY8I6CWqagEmOdjbLVwoDV6RiEMj8aDpSnHxwFMd0kwXfmu1_nBHQ-tYRxjM_dZ3A.jpg"
+        }
+      ],
+      "related_sources": []
+    },
     {
       "id": "EurointegrationComUA_24438",
       "source_name": "@EurointegrationComUa",
@@ -113,24 +744,6 @@
       "related_sources": []
     },
     {
-      "id": "rss__news_articles_c6eww2r589vzo_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T09:02:53+00:00",
-      "raw_text": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds\n\nThe pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "title": "Папа Римський помолився за різдвяний мир на тлі перемир'я в Україні",
-      "summary": "Понтифік виступив із заявою на тлі 48-годинного різдвяного перемир'я між Україною та Росією, яке здебільшого дотримується. Він закликав до встановлення миру.",
-      "category": "Світ",
-      "tags": [
-        "Ватикан",
-        "Папа Римський",
-        "війна в Україні"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
       "id": "rss_TQLFORKGZAJ500",
       "source_name": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
@@ -191,33 +804,6 @@
       "related_sources": []
     },
     {
-      "id": "h_kremenchug_105570",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/105570",
-      "published_at": "2026-12-25T08:52:57+00:00",
-      "raw_text": "Учора на вулиці Флотській водій автомобіля Nissan не обрав безпечної швидкості руху та не врахував дорожньої обстановки. Унаслідок цього він не впорався з керуванням і допустив наїзд на припаркований автомобіль Ford Fusion.\n\n\nКерманич не залишився на місці події, а поїхав далі. Згодом, уже на вулиці Великій Набережній, він знову не впорався з керуванням та допустив наїзд на перешкоду — залізобетонну огорожу й будівлю.\n\n\n\n\nПід час спілкування з водієм патрульні виявили у нього ознаки алкогольного сп’яніння. Від проходження огляду на стан сп’яніння у встановленому законом порядку чоловік відмовився. На водія склали низку адміністративних матеріалів.\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
-      "title": "ДТП у Кременчуці: п'яний водій вчинив дві аварії та втік",
-      "summary": "На вулиці Флотській водій Nissan в'їхав у припаркований Ford та втік з місця події. Пізніше на вулиці Великій Набережній він врізався в огорожу, після чого відмовився від проходження огляду на сп'яніння.",
-      "category": "Прогоди",
-      "tags": [
-        "ДТП",
-        "поліція",
-        "п'яний водій"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/nXDHmpo1Y0yTxTIMWWJb_tsNjFptUJPRpx2RDs1xnrPNGkZgqFosZSNst32upm1X-qzo0-kPt1nWQaxyw7Eq_0_dPnU-ZqF3KUbnLk1YOK39toJv4HY75upavYP7o9VE-wm3xi-zQIhaUD-m6JKdi0lsYbRvNyIdcikU76R9Gp7kQvNMLV2ewKqXDcBLNx5F8BrPAltEa4XktkGWSqiSpZdaRWg8V0Wtbrum3370TcJ2sOGhXzvH2MkqnW9pz0m6j9CaroMYqINGu9vFWGujjdROeeIT3TrwT4G1Ri9NwXofRbsOGSoKsMFHZ4dutbKyIh4p2ErMHkWAvrUNBPGkqQ.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/v1RvHfVCgHsL4G5kQ7oYLI0sReCiNqxSZWHgqdQmYA5ZxlagH3NfB48oWYAvPxonzuEBIl4J00R-h9vceVRbpPT3u9asrHGYse9LnQCSnoguY5M1_i0hDZDpgg2ly7yHjcS4zStw2jtWp9G-I0PrR18O1WWaH4e_-5oYZfVQzLcHx-oQbptknDFQjnFNtYDnu0SmF_lq2111_T8o_fz8y4umLFV93pwWIW4Tbk-0ZxObf1bxzaZEefYjLf6tqBAMKuFw3xIqylLZq32835xNAxwqB_Bx9lpeQV0f3a1Ug8iqusOlnHnX5DDY9bky3Td8OU93pFG0Sm7AVnuNz7xtHA.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
       "id": "hromadske_ua_93099",
       "source_name": "@hromadske_ua",
       "source_url": "https://t.me/hromadske_ua/93099",
@@ -261,6 +847,12 @@
           "source_name": "Bloomberg.com",
           "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
           "raw_text": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan\n\nRussia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
+          "published_at": "2026-12-25T08:04:38+00:00"
+        },
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+          "raw_text": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan\n\nRussia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
           "published_at": "2026-12-25T08:04:38+00:00"
         }
       ]
@@ -443,36 +1035,6 @@
         }
       ],
       "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_50911",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/50911",
-      "published_at": "2026-12-25T07:12:48+00:00",
-      "raw_text": "💡\nОновлено графіки відключень на Полтавщині.\n\n\n\n\nО 07:50 «Полтаваобленерго» оновили графіки на сьогодні.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Оновлення графіків відключень на Полтавщині",
-      "summary": "\"Полтаваобленерго\" оновило графіки погодинних відключень світла в регіоні. Мешканців закликають стежити за актуальною інформацією.",
-      "category": "Суспільство",
-      "tags": [
-        "світло",
-        "відключення",
-        "Полтавщина"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/tBMe4Hrq3a7ZRRno21op8a_u18qfODtF-b4otXa1xzV0WPs5TpYBLRA0IEYfMEPc8mceUXGrWmOseZisvS_03tPJ_pKdZBg5v1MjjKpzYiCQ_CIW1GlUEfLxHSXZrOr0cgSnI8gmZS96gTB4goBmCXZhL-DFFcTdySKPEYDd3W2A8BMREje9DpL3Bx4ztRHWStZaP55Gz9-HBZY22hdYyKCp_z72K1sPF1WhKKefAn3sB67JwU656vjOnQAm0m7BCqEyGiIb8xM53_VBqDfr4TUmAbp6y-8_XAPsSSPer2xpSvzarNW8dyvX5UfqmuuMDl5gBKDrXMjpt4HLZGJn_A.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@kremenchugtruexa",
-          "source_url": "https://t.me/kremenchugtruexa/50908",
-          "raw_text": "💡\nОновлено графіки відключень на завтра для Полтавщини.\n\n\n\n\nО 23:14 «Полтаваобленерго» оновили графіки погодинних відключень На завтра.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-          "published_at": "2026-12-24T21:14:19+00:00"
-        }
-      ]
     },
     {
       "id": "suspilnenews_81582",
@@ -14751,604 +15313,6 @@
           "url": "https://cdn4.telesco.pe/file/UKmmyllqRBqyw0M5xfmhi2NzCKMetwvU8kAP2Wg0vjs8UGkLrtL9TJbHC2e3P_Q4R1VW93LdIT9sNrbOV5mEKDyB7DKXugFfq0HjvPrKOHZzDBeKGN-tDHFb5hNcEUiKmUEdk-QVW2DllkE00EBKnGpVCcN6yx1z7mIiprjzmSNk-ov_skL9UY45KJpdxXmX4wW-Gw2rF3c2kDRlSUWYOV0OmcfKnxMKGFCOkAkxxialSg-zb5Em7eqR4DmIMBzNkopA8-S70wcmBAc9jFkLQyK3Jpsd8bQWSgFzxdZWnDy1_v0li0Pt66v7ppXZhe6SqW2Lgu8z7Yvv6C9-v1qN_w.jpg"
         }
       ],
-      "related_sources": []
-    },
-    {
-      "id": "truexanewsua_150751",
-      "source_name": "@truexanewsua",
-      "source_url": "https://t.me/truexanewsua/150751",
-      "published_at": "2026-12-18T16:46:13+00:00",
-      "raw_text": "😱\nУкраїнцям блокують рахунки навіть після кількох переказів на картку, \n–\n СЮГ.\n\n\n\n\nДеталі: \n\n\n▪️\n 5 поповнень на \nзагальну суму 4 719 грн\n, за словами клієнта одного з банків, теж стали приводом для блокування та перевірки. \n\n\n▪️\n В іншій справі чоловік після 5 переказів залишився \nбез доступу до 63 187 грн на 221 день \n– там банк отримав сигнал про можливий несанкціонований платіж, серед операцій був продаж криптовалюти. \n\n\n▪️\nЗберігайте \nквитанції, договори, скріншоти листування\n та пояснення мети витрат.  Банки можуть вимагати їх при спірних випадках.\n\n\n▪️\nТакож є ризик потрапити \nв «чорний список» \nфінустанов і отримати відмову в обслуговуванні навіть до відкриття рахунку.\n\n\n\n\nТРУХА\n⚡️\nУкраїна |\n \nНадіслати новину",
-      "title": "Блокування банківських рахунків українців",
-      "summary": "Українці стикаються з блокуванням рахунків навіть після кількох переказів на невеликі суми через перевірки фінустанов. Експерти радять зберігати квитанції та договори для підтвердження легальності коштів.",
-      "category": "Фінанси",
-      "tags": [
-        "банк",
-        "рахунки",
-        "блокування",
-        "гроші"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss__news_articles_cqn0d03ywprro_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:36:56+00:00",
-      "raw_text": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?\n\nAndy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
-      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-      "summary": "Andy Burnham faces a significant challenge in his plan to scrap the House of Lords, potentially leading to a conflict with the Palace. The article analyzes the feasibility of his political ambitions.",
-      "category": "Світ",
-      "tags": [
-        "UK",
-        "politics",
-        "Lords"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "BBC News",
-          "source_url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-          "raw_text": "Britain can't be a 'museum state', says Burnham on Lords plans\n\nThe PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a \"distraction\".",
-          "published_at": "2026-12-18T14:47:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "holosameryky_23020",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/23020",
-      "published_at": "2026-12-18T16:35:29+00:00",
-      "raw_text": "🎶\n \nТріо \"Зозулька\" з Нью-Йорка поєднало українські пісні та пісні на їдиш, які обидві розповідають про природу і землю, на якій жили ці народи.\n\n\n \n\n\n\"Всі ці пісні існували в тісному взаємозв’язку – навіть якщо їх не обов’язково виконували в одному й тому ж місці, – і той факт, що тепер ми можемо \"створити діалог\" між ними, наповнений глибоким змістом”, - каже учасниця гурту Іва Саліна.\n\n\n\n\n📌\n \nЧитайте тут\n \n➡️\n \nhttps://www.holosameryky.com/a/8237527.html\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "Тріо з Нью-Йорка поєднало українські пісні та пісні на їдиш",
-      "summary": "Музичне тріо \"Зозулька\" з Нью-Йорка створило проєкт, який об'єднує українські пісні та пісні на їдиш. Учасниці зазначають, що ці твори мають спільні мотиви про природу та землю.",
-      "category": "Культура",
-      "tags": [
-        "музика",
-        "США",
-        "культура",
-        "їдиш"
-      ],
-      "importance": 1,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "EurointegrationComUA_24353",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24353",
-      "published_at": "2026-12-18T15:51:38+00:00",
-      "raw_text": "У США розробляють плани військової операції на Кубі\n, повідомляє CNN\n\n\n\n\nЗа даними співрозмовників телеканалу, військова операція проти Куби була предметом обговорення на засіданні, яке цього тижня очолював керівник апарату глави Пентагону Рікі Бурія.\n\n\n\n\nУ засіданні брали участь керівники Південного командування США та Об’єднаного командування спеціальних операцій – генерал Френк Донован та генерал-лейтенант Джонатан Брага, розповіли джерела.\n\n\n\n\nЩе подробиці:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/18/7252451/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-      "title": "У США обговорюють плани можливої військової операції на Кубі",
-      "summary": "У Пентагоні відбулося засідання під керівництвом голови апарату відомства, де обговорювалися плани військової операції проти Куби. У зустрічі взяли участь високопоставлені американські військові.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "Куба",
-        "Пентагон"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/kSwZPq4dl7jPA8uVfhk2qpHjpawj3lciN7_tzsY3OFbAm2Nkict18oxMfN-hKdCCWHrJAa45UFYiEKtxceH2-wQFr2GS_6SfNpIRWDfKD4P2kCn46d7tRPVC9WSDxNSOnux8Yway8Ch1BwGrMcHfVvbo-lsOYxbDnhWx8SEiX1f0-6OX6VLzzRqUqNEr_hG2Zt6ZdtctAzUHL83RqzvzgPZVzMPhsBL1SLV-AbdO4Gab8OgpX78TvMvUV5jFDDeZSLpP3ZCf1xi1JQ21jJzsPuOQogHFBgCU2imcJ7_9GzNJhCQ7Hv8nMvk9H641CjLzX2WaGr96RaOGvXZ8M8B_AQ.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "holosameryky_23019",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/23019",
-      "published_at": "2026-12-18T15:19:53+00:00",
-      "raw_text": "Фантастичні можливості\" України та теперішні виклики обговорили у Конгресі.\n \n\n\n\n\nУкраїна сподівається, що новий Конгрес США прискорить поставки допомоги, збільшить санкції проти Росії, каже Сєнік.\n\n\n\n\n \n📌\n \nЧитайте тут\n \n➡️\n \nhttps://www.holosameryky.com/a/8237217.html\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "Обговорення допомоги Україні та санкцій проти РФ у Конгресі США",
-      "summary": "Україна висловила сподівання на прискорення поставок допомоги та посилення санкцій проти Росії новим складом Конгресу США. Про це заявив дипломат Сергій Сєнік під час обговорення викликів та можливостей для України.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "Конгрес",
-        "санкції",
-        "допомога"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/jhv0otswxcBbnkZq07TXdb0e3hDmzHSbHeeFAmZPM2shr-UjAMma6009MQ4uOCm2egbTBV82r4a_Xc-5V-4AccLA5be0syF9DvtvwFQv5LT3FINlczoV9_2ticwWo7J3KpGzutTBz0ka6KSPMRoToA9tWfffB6rlrANT8mMC9T8yZENxEXIJ_kqx_5HL7AL7OWqioxqDT1bWEhhMgzWjY8AsK-suKmA2TIhfDr7DboAcQ-gas3rOMrktpyEdvVo-P4nBfVDgrVS0H-TdqMr619T3stPNboM0ITe75HfXUbopG5UUf-u0Lyoodvw7ODVoWZMH5IK4R90spTriZ90wqQ.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@EurointegrationComUa",
-          "source_url": "https://t.me/EurointegrationComUA/24346",
-          "raw_text": "Швеція виділила Україні понад $60 млн військової допомоги\n\n\n\n\nЗа словами міністра оборони країни Пола Йонсона, ці кошти \n\"сприятимуть обороні України від таких загроз, як реактивні ударні дрони, та \nвключають боєприпаси для винищувачів Gripen C/D,\n переданих Швецією\". \n\n\n\n\nЧастину коштів спрямують на підтримку \"чеської ініціативи\" щодо закупівлі боєприпасів.\n\n\n\n\nБільше тут:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/18/7252431/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-          "published_at": "2026-12-18T12:07:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "EurointegrationComUA_24352",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24352",
-      "published_at": "2026-12-18T15:18:01+00:00",
-      "raw_text": "У Німеччині дозволили примусово призивати резервістів на навчання\n\n\n\n\nНімецький Бундестаг ухвалив закон про зміцнення резерву збройних сил (Бундесвер), який дозволить зобов’язувати резервістів брати участь у військових навчаннях.\n\n\n\n\nДосі в Німеччині залучати резервістів до служби в мирний час можна було лише за їхньою згодою та їхніх роботодавців. Цей принцип так званої подвійної добровільної згоди тепер скасовується.\n\n\n\n\nУ майбутньому резервістів зможуть зобов’язати брати участь у військових навчаннях. Їхніх роботодавців повідомлятимуть за вісім тижнів.\n\n\n\n\nЗа наявності виробничої необхідності можна буде подати заяву про відстрочку. В окремих випадках роботодавець зможе також клопотати про визнання працівника незамінним, щоб його не залучали до служби в резерві.\n\n\n\n\nСамі резервісти зможуть просити про відстрочку, зокрема, через сімейні обставини.\n\n\n\n\nДеталі:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/18/7252459/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-      "title": "Бундестаг дозволив примусово залучати резервістів до військових навчань",
-      "summary": "Німецький парламент ухвалив закон, який скасовує принцип добровільної згоди для залучення резервістів Бундесверу до навчань. Тепер резервістів зможуть зобов'язувати проходити навчання, повідомивши роботодавців за вісім тижнів.",
-      "category": "Світ",
-      "tags": [
-        "Німеччина",
-        "армія",
-        "мобілізація",
-        "Бундестаг"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/ofj854AedGcgUoj3ENzdnWCB4Z1GMdIKGx9ZUWQZkEYDDRkKuUNWFCnnoChm42FdCxJYV3Ykfmk7KDgER4eKF5ruS_J_pUkSE3gJKs673_EJ4BG6S88J3xy1hUKdpWGHd3_-Q6h8nmNURj9EMI7So0h_NNJrnyQahTPaF2bXHvAFvAL0CZ4p-1BogztpFtR4Y9uB18ZqyXigZOGFpmrSoXNij-4-hhIH629Sm5dMESX4ofcoK9RCTvAJCzxfj0opp77kV7MiU9ez383zW68n9GouVhqVUh8Jg4f6JY3LV_Iir20Rg9cEQhQLkyI2TNWPLrCIhhTP1qxkplDn4enXeA.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "EurointegrationComUA_24351",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24351",
-      "published_at": "2026-12-18T14:49:01+00:00",
-      "raw_text": "Україна отримала від партнерів новий пакет з ракетами-перехоплювачами\n, повідомив Зеленський\n\n\n\n\nУкраїнський президент подякував за це партнерам в Європі.\n\n\n\n\nВін розраховує, що дипломати в іноземних столицях продовжать працювати заради постачання в Україну необхідних засобів проти балістичних ракет.\n\n\n\n\nНовина за посиланням:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/18/7252463/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-      "title": "Україна отримала новий пакет з ракетами-перехоплювачами",
-      "summary": "Україна отримала від міжнародних партнерів новий пакет військової допомоги, що містить ракети-перехоплювачі. Президент Володимир Зеленський подякував партнерам за підтримку.",
-      "category": "Війна",
-      "tags": [
-        "Зеленський",
-        "ППО",
-        "Допомога"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/hW3wLA2FyVpPWUNDdDdA1KgMPjhtfNbFgZ38tYDzJ3T489HrQcZvnBgDdjyFnIDplOVwSvsLYVzpiDhothSx7-BNW_SjO1tjgVoQUwTme-QK4JevxcrFx0cb6tO0f9DRIvB8QGZWa3qEBjZVofeL2b83sPBEXyNW_2etVMr3on1PFc1jaDRi90rsU3-21D0fIwDCWkzoxJ-36iScgoJLjTIILK7lSD9EkLx9j69GBk_reJnFnndZpzNhRwdxMo0MLMq34V8NrhU21z_wO4MXFuZlSkpeURlDiJ_fEwDOkMEwtjoho-7jEIrHJF1Mk8WuUPgHO_NbyUBvt5zwYVXVdw.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_92793",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/92793",
-      "published_at": "2026-12-18T14:44:00+00:00",
-      "raw_text": "😢\n У Запоріжжі на острові Хортиця горить храм Покрови Пресвятої Богородиці, — поліція Запорізької області.  За попередньою інформацією місцевого медіа 061, причиною пожежі могло стати коротке замикання. На місці працюють правоохоронці та рятувальники.  Потерпілих…",
-      "title": "У Запоріжжі на Хортиці горить храм Покрови Пресвятої Богородиці",
-      "summary": "У Запоріжжі сталася пожежа в храмі Покрови Пресвятої Богородиці на острові Хортиця. За попередніми даними, причиною могло стати коротке замикання, на місці працюють рятувальники.",
-      "category": "Місто",
-      "tags": [
-        "Запоріжжя",
-        "Хортиця",
-        "пожежа",
-        "храм"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/gD_n4CVlZzWCC4jHjSQq_Vrptn-7gyfUFCStd_T5hXD69Wf7CLkkUYaTmgL8pst02fg9DLxjBVxb8YQ7n_8Vpr_g0Pzp8v2Pl_9WWc-_W0GyxU3soU1Vqs3-W_13SjQ1pSfprtRy6XRw-JcadQCMxlHdoxXjWTZpLliol2P7KOEDW8gWf5WxBmuC7VLOSxQGuQaMshGSAXObtg-KSuAK5IZmRxKf6CI1NUP7j_0ZvV9K2VkORVxc52szmtC6u_MSsnOslfRevuGnsRXJvKv8fR-h7LtqFNy7xyUcBZydDuBlSHv6KfWLuaFBEOmK4XuCKZ6cB1MrKJjbpDcFidMCNg.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/Y-mjwm2jTni1qVW6CbKdV8eMVQOInzvN05FDes814Vpa4aMn2e69UFMj1oIC_2N1LKazw3HguyKpZoIp-UNuVgbcRsOhvHYAdnvi8olvWw1BG0j7Mf7ONOR-vd2LzWuowerxXEOqxeVxFR2vtJV2ECOOgWmmzPubvxFz7Ku_muDfPI_Nv6NSNsT48xEk4OT47PGFlyFl5WyCPfJXGne7eCMWutHGZB4PTIabjyvfDS45ny5w2aGKuJBFAXff1MoWeB0tyIX06y3o4I2pLZqcaJJJjj7fd7d-n3-N6vufPEYWIf0KSgnVoI9LbeZ8_ppi9hBMyIPDwkt1iAufiN43hA.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/rx3PsyECCLTfY5X2gwd6HVqAoFrDp6mJCXy1y9Q41P7_4jtsjtJq7lb2TNRri1x8sYW_vkCn2YR6EtOUEGS8cT3V4jEG_tcgRm1IaTTqQiZ5Fhg_0mZI4pl6h-TjiUT6-JVvHKIYBhL2gLnbu3j0aYILuWQsQ9-2Cb4JVZsoAuLZX1FKWx8ekwQB7j-CXNtCjoY_afKUKJE5JZDg9t2o71tORX2JMxelsS_HAg4VnPRY0Ky_HvcSA7wCC2awbYqowg0N9Ea-foONo_vh10rqmuKKZ0XVqbC56L_igQPtKkoYGMcUPrlb_amf0fe5bzB0mClKfuM_6H_bTzRpbT4HQw.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ8TI2V84D8I00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus",
-      "published_at": "2026-12-18T14:42:58+00:00",
-      "raw_text": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus\n\nUS natural gas futures declined slightly after forecasts shifted to show significantly warmer weather across the US through the end of the month and the first weeks of January.",
-      "title": "Ціни на природний газ у США знизилися через теплу погоду",
-      "summary": "Ф'ючерси на природний газ у США впали через прогнози тепла по всій країні до кінця місяця. Додатковим фактором став наявний надлишок сховищ.",
-      "category": "Економіка",
-      "tags": [
-        "США",
-        "Газ",
-        "Ринки"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ8WOPWWD62O00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-12-18/stocks-waver-hassett-lutnick-truthful-for-himself-more",
-      "published_at": "2026-12-18T14:38:49+00:00",
-      "raw_text": "Stocks Waver, Hassett: Lutnick Truthful 'For Himself,' More\n\nSource: Bloomberg, 0:00",
-      "title": "Коливання на фондовому ринку",
-      "summary": "На фондових ринках спостерігаються коливання індексів. Також обговорюються заяви Гессета щодо Лутніка.",
-      "category": "Фінанси",
-      "tags": [
-        "акції",
-        "ринок",
-        "Bloomberg"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TPSJGET9NJLS00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big",
-      "published_at": "2026-12-18T14:36:38+00:00",
-      "raw_text": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big\n\nFrench asset manager Carmignac is wading back into Argentine bonds, looking to capitalize on a brutal selloff after taking profits earlier this year on one of its most lucrative trades.",
-      "title": "Carmignac планує нові інвестиції в аргентинські облігації",
-      "summary": "Французький керуючий активами Carmignac знову розглядає можливість купівлі аргентинських облігацій. Компанія прагне скористатися останнім падінням ринку після фіксації прибутку на початку року.",
-      "category": "Фінанси",
-      "tags": [
-        "інвестиції",
-        "облігації",
-        "Аргентина"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_92792",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/92792",
-      "published_at": "2026-12-18T14:35:49+00:00",
-      "raw_text": "🗣️\n Зеленський\n \nрозповів\n, що Україна підтримує варіант перемир’я з 24 грудня 2026 року до 8 січня 2027 року.\n\n\n\n\nЗа його словами, цю пропозицію, до якої закликав президент Франції Емманюель Макрон, вже обговорювали з американською переговорною групою.\n\n\n\n\nТепер, як зазначив Зеленський, спецпредставник США Стів Віткофф міг передати її російській стороні. Водночас позитивних сигналів щодо такого формату український президент поки не чув\n\n\n\n\nпідписатися\n \n|\n \nпідтримати",
-      "title": "Україна підтримує варіант перемир'я на зимові свята",
-      "summary": "Президент Зеленський повідомив про підтримку ідеї перемир'я з 24 грудня 2026 року до 8 січня 2027 року. Пропозицію передали російській стороні через США.",
-      "category": "Політика",
-      "tags": [
-        "Зеленський",
-        "перемир'я",
-        "Франція",
-        "США"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_92791",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/92791",
-      "published_at": "2026-12-18T14:20:46+00:00",
-      "raw_text": "🗣️\n Україна\n \nпропонує\n \nпродовжити переговори в Абу-Дабі після різдвяних свят\n — Зеленський.\n\n\n\n\nПро це президент повідомив під час спілкування з журналістами.\n\n\n\n\nЗа його словами, Київ уже звернувся з цією пропозицією до США. Тепер американська сторона має обговорити це з росією\n\n\n\n\nпідписатися\n \n|\n \nпідтримати",
-      "title": "Зеленський пропонує продовжити переговори в Абу-Дабі",
-      "summary": "Україна пропонує провести наступний раунд переговорів в Абу-Дабі після різдвяних свят. Київ уже звернувся з цією пропозицією до США.",
-      "category": "Політика",
-      "tags": [
-        "Зеленський",
-        "переговори",
-        "Абу-Дабі",
-        "США"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "truexanewsua_150745",
-      "source_name": "@truexanewsua",
-      "source_url": "https://t.me/truexanewsua/150745",
-      "published_at": "2026-12-18T14:13:37+00:00",
-      "raw_text": "Україна діятиме дзеркально під час святкового перемир’я: домовленості про повне припинення вогню охоплюють усі українські території та акваторію Чорного моря, — \nЗеленський.\n\n\n\n\n«Ми підтримуємо ідею перемир'я з 24 грудня по 8 січня, але поки що позитивних сигналів не було».\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
-      "title": "Зеленський про святкове перемир'я",
-      "summary": "Україна готова діяти дзеркально під час святкового перемир’я з 24 грудня по 8 січня. Домовленості мають охоплювати всі території та акваторію Чорного моря.",
-      "category": "Війна",
-      "tags": [
-        "Зеленський",
-        "перемир'я",
-        "війна"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@suspilnenews",
-          "source_url": "https://t.me/suspilnenews/81239",
-          "raw_text": "Україна підтримує «безперервне» різдвяне перемир’я, але позитивної відповіді від РФ поки немає. Головне, що сказав президент Зеленський під час спілкування із журналістами:\n\n\n\n\n🔹\nПрипинення вогню \nобговорювали\n на трьох етапах: з 24 грудня, з 31 грудня та з 6 січня. Деталі мають узгодити військові.\n\n\n\n\n🔹\n Україна підтримує пропозицію про «безперервне» перемир’я з 24 грудня до 8 січня, яку озвучував президент Франції Макрон. Зеленський сказав, що поки не чув позитивних сигналів щодо цього від РФ.\n\n\n\n\n🔹\n Зеленський обговорював із Трампом можливість продовжити припинення вогню після 8 січня.\n\n\n\n\n🔹\n Перемир’я має охоплювати всю територію України, зокрема акваторію Чорного моря. Зеленський заявив, що Україна діятиме відповідно до домовленостей і дзеркально реагуватиме на дії Росії.\n\n\n\n\n🔹\n Україна \nпропонує\n продовжити переговори в Абу-Дабі після новорічних свят. Київ уже звернувся з цією пропозицією до США. Тепер американська сторона має поговорити з Росією. За словами президента, зустріч відбудеться, якщо цього захочуть США.\n\n\n\n\n🔹\n  У відповідь на питання про сенс переговорів з РФ Зеленський заявив, що Україна має продовжувати їх і не робити великих пауз. За словами президента, Путін розраховує використати зиму, щоб знищити українську інфраструктуру, розділити українців, Європу та США. \n\n\n\n\n🔹\n Україна працюватиме з Білим домом і Конгресом, щоб зберегти єдність партнерів і підтримку. Зеленський вважає, що посилення санкцій, допомоги Україні та спільного тиску може наблизити результативні зустрічі. Також переговори потрібні, щоб повертати українців із російського полону.\n\n\n\n\n🔹\n Зеленський заперечив повідомлення Politico про «втрату надії» на адміністрацію Трампа та заявив, що Україна продовжує працювати зі США, які є її стратегічним партнером. Він сказав, що й надалі проситиме американців про системи ППО та наполягатиме на санкціях проти Росії, її керівництва й економіки, доки та не закінчить війну. \n\n\n\n\n🔹\n Також Зеленський заперечив, що держсекретар США Рубіо перестав відповідати на його дзвінки: за словами президента, Рубіо сам одного разу замовив телефонну розмову, під час якої вони обговорювали ППО, розвідку та Starlink. З Рубіо також спілкується голова МЗС Сибіга.\n\n\n\n\n🔹\n Європейці виділили 3,5 мільярди євро бюджетної допомоги, ще близько 1,5 мільярди Україна може отримати наступного тижня. Крім того, Зеленський обговорив із генсеком НАТО Рютте, які країни можуть надати Україні додаткові системи ППО.\n\n\n\n\nДоповнюємо допис...",
-          "published_at": "2026-12-18T14:08:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "hromadske_ua_92790",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/92790",
-      "published_at": "2026-12-18T14:03:01+00:00",
-      "raw_text": "⚽️\n Французькому футболісту мадридського «Реала» Кіліану Мбаппе \nпередали\n пам’ятний коїн Могилів-Подільського прикордонного загону. \n\n\n\n\nТакож він підписав ігрову футболку та шарфи клубу, які виставлять на благодійний аукціон на підтримку ЗСУ.\n\n\n\n\nЗустріч відбулася в Мадриді за сприяння українського голкіпера «Реала» Андрія Луніна та його дружини Анастасії. До ініціативи долучився й одноклубник Мбаппе Орельєн Чуамені\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Кіліану Мбаппе передали пам'ятний коїн українських прикордонників",
-      "summary": "Футболіст «Реала» Кіліан Мбаппе отримав коїн Могилів-Подільського прикордонного загону та підписав клубну атрибутику для благодійного аукціону на підтримку ЗСУ. Зустріч організували за сприяння Андрія Луніна та його дружини.",
-      "category": "Спорт",
-      "tags": [
-        "Мбаппе",
-        "Лунін",
-        "ЗСУ",
-        "аукціон"
-      ],
-      "importance": 2,
-      "media_list": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/c880cee332.mp4?token=pPCk7ew61R_safLhT13HFOYWSCPIIW42-xz8gF5E8JwrgtX0-uurPytW6IqcBShCY7PyiPHKgubhCupXzMsm3tR7RJ3zXa3CW0GBqtKtpxpQTD8sqe9r0bBncmUhke9vyqceo8EF28erKEHde7icxGynRwFokJftnHwj9KTm3lSoyYEFMlWMLXWaTi5bbPvxC_EuLeT_gM2ah-4xtHv23Bd9WJj-755wAONwmMcmB1Ms2qBateigBrnOG-heRNouSOMoPJDTkdQQhD59_3AYKf_b8i9iQflI0HYPG5xVpHX3fThE3smJS1TPmWinZ667oPBvlb4aMSrL70Q6Yxm3LA"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_81238",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/81238",
-      "published_at": "2026-12-18T13:53:58+00:00",
-      "raw_text": "Українські правоохоронці розслідують діяльність «Хімпрому» вже вісім років. ООН назвала угруповання транснаціональним наркосиндикатом. Однак слідчим досі не вдалося довести причетність його ймовірного лідера Єгора Буркіна до виготовлення та продажу наркотиків…",
-      "title": "Розслідування діяльності наркосиндикату «Хімпром»",
-      "summary": "Правоохоронці вже вісім років розслідують діяльність угруповання «Хімпром», яке ООН назвала транснаціональним наркосиндикатом. Проте слідчим поки не вдалося довести причетність його ймовірного лідера Єгора Буркіна до злочинів.",
-      "category": "Суспільство",
-      "tags": [
-        "Хімпром",
-        "розслідування",
-        "кримінал"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/JHwpEFI0ZaJ7dZ_NSYAdaOVP8JMzFBSTg0sSqbKfDs5v9EDc2Cp7LKBJNXOxcR5z4o9X0h8mgYhK216_QA7aRQTEfhkzmmNrK52x4Q6mcCoMs3wiy_251DuGm3CdCQ6AIBlJ_wuEtf_niJk_GtqU4TfzCUHHxMN37DTJlMT7S_x_YuYUp1v3iqlFzQsKm4bYP7u_8Ro90uMIk-JDrA-QDxHiEgAZlhfIu0rEhOMtr5NVXgMWkvfRobc1EBRmS6P7CY70rMWgs_CmO4G_azItNfcmMyFHGgeTScPNXKzU8BXN9RO2iwOhqouL9cLNmV6MOpHoa973Rx7Pa6QjN32U7g.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@suspilnenews",
-          "source_url": "https://t.me/suspilnenews/81235",
-          "raw_text": "Українські правоохоронці розслідують діяльність «Хімпрому» вже вісім років. ООН назвала угруповання транснаціональним наркосиндикатом. Однак слідчим досі не вдалося довести причетність його ймовірного лідера Єгора Буркіна до виготовлення та продажу наркотиків в Україні.\n\n\n\n\nБуркін, відомий за прізвиськом «Мексиканець», виїхав з України у 2016 році й відтоді не повертався. Він перебуває в міжнародному розшуку та, ймовірно, живе в Мексиці, влада якої поки ігнорує запит Києва на його видачу.\n\n\n\n\nСам Буркін заперечує незаконність своєї діяльності. Водночас він підтверджує інформацію, яку нещодавно оприлюднило Національне антикорупційне бюро в межах операції «Карфаген-2»: він давав багатомільйонні хабарі правоохоронцям, аби ті не заважали роботі кол-центрів. \n\n\n\n\nЯк працював «Хімпром» в Україні, чому його лідера досі не засудили та як угруповання пов'язане зі справою «Карфаген»,\n \nрозповідає Суспільне.",
-          "published_at": "2026-12-18T12:44:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "EurointegrationComUA_24349",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24349",
-      "published_at": "2026-12-18T13:48:28+00:00",
-      "raw_text": "Німеччина створює робочу групу для розгляду можливої заборони \"АдН\"\n\n\n\n\nНа засіданні 18 грудня німецький Бундесрат схвалив створення спільної робочої групи федерального уряду та земель, яка має вивчити правові можливості для потенційної заборони партії \"Альтернатива для Німеччини\".\n\n\n\n\nЦе перший процедурний крок на довгому шляху до можливого запуску процедури заборони партії \"Альтернатива для Німеччини\". \n\n\n\n\nРобоча група має неупереджено з'ясувати, чи існують підстави для заборони \"АдН\" як політичної партії або позбавлення її державного фінансування. Водночас це рішення не означає початку процедури заборони партії.\n\n\n\n\nДокладніше у новині:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/18/7252448/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-      "title": "Німеччина створює робочу групу для можливої заборони \"АдН\"",
-      "summary": "Бундесрат Німеччини схвалив створення спільної робочої групи для вивчення правових підстав щодо потенційної заборони ультраправої партії \"Альтернатива для Німеччини\". Це перший процедурний крок, який не означає негайного запуску заборони.",
-      "category": "Світ",
-      "tags": [
-        "Німеччина",
-        "АдН",
-        "політика"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/eAEceIl0lQD8cn5jlTk-RJ3zwMaFoHZJ8ualDDajxD8gSqbWeS8MRnTa8XdrKTjGFLrt_Gl-Q6rS7Hcxnu8OAOKTgQjUJ810kurNmekdTvEF2p8hkgggs3Anv5-_0-LLJTHZtkgylZK42ESjjxmqywrb6ZAbDSHKzOxqlvBbzn3vYvUI9X3nTNaBwnRtCzV578E29YsGBK3d7-OvkWx671CElHkcw21ssRTXNMLkh1xWhciWd4lwGnoY6dxViW7e-rSHDWgXqN6PkUDr5Y-_x_DFcV2fon-lL57KSnJ9Zg9bpHdDhdlaQrq_3Dn0wTfM3TgCWhIdl_gP9UO9vj4vWw.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "hromadske_ua_92789",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/92789",
-      "published_at": "2026-12-18T13:42:01+00:00",
-      "raw_text": "🔴\n \nХарківське конструкторське бюро з машинобудування, яке виробляє бронетранспортери «Буцефал», із червня 2026 року \nне отримує\n державних замовлень — медіа.\n\n\n\n\nПідприємству загрожує закриття та реорганізація, а за останні пів року воно втратило близько 15% працівників.\n\n\n\n\nПерший заступник директора конструкторського бюро Станіслав Степанов звернувся до Зеленського із закликом захистити завод. Він побоюється, що коли державі знову знадобиться бронетехніка, її вже не буде кому виробляти\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "Харківському конструкторському бюро з машинобудування загрожує закриття",
-      "summary": "Підприємство, що виробляє бронетранспортери «Буцефал», із червня 2026 року не отримує держзамовлень і втратило частину працівників. Керівництво звернулося до президента із закликом захистити завод від закриття.",
-      "category": "Економіка",
-      "tags": [
-        "Харків",
-        "завод",
-        "оборонка",
-        "Зеленський"
-      ],
-      "importance": 4,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "suspilnenews_81236",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/81236",
-      "published_at": "2026-12-18T13:26:04+00:00",
-      "raw_text": "Україна та ЄС вперше \nпродовжили\n «транспортний безвіз» одразу на два роки, повідомив заступник міністра розвитку Деркач.\n\n\n\n\nУгода дозволяє українським перевізникам здійснювати вантажні перевезення до ЄС без спеціальних дозволів. Водночас протягом наступних двох років Україна має узгодити законодавство у сфері автотранспорту з нормами ЄС.",
-      "title": "Україна та ЄС продовжили «транспортний безвіз» на два роки",
-      "summary": "Україна та Євросоюз уперше продовжили дію «транспортного безвізу» на два роки. Угода дозволяє українським перевізникам їздити до ЄС без спеціальних дозволів за умови узгодження законодавства.",
-      "category": "Економіка",
-      "tags": [
-        "транспорт",
-        "ЄС",
-        "безвіз"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "EurointegrationComUA_24348",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24348",
-      "published_at": "2026-12-18T13:07:01+00:00",
-      "raw_text": "Депутат Бундестагу від \"АдН\" пояснив свою зустріч з Медведєвим у Москві\n\n\n\n\nДепутат Бундестагу від партії \"Альтернатива для Німеччини\" Максиміліан Кра минулого тижня поспілкувався в Москві з експрезидентом Росії та заступником голови Радбезу РФ Дмитрієм Медведєвим.\n\n\n\n\nНезадовго до вильоту до російської столиці Кра повідомив виданню Bild, що їде на конференцію БРІКС у приватних справах та візьме участь у гала-вечері, але не братиме участь у жодних інших заходах. \n\n\n\n\nОднак потім він змінив свої плани. За словами Кра, після приземлення в Москві йому запропонували взяти участь у зустрічі з Медведєвим і він погодився.\n\n\n\n\nФото було зроблено наприкінці заходу. Пан Медведєв заговорив до мене про мій акаунт у X, який він знає. Він був радий побачити мене наживо. Ми потиснули один одному руки. Це був короткий обмін ввічливими фразами під час виходу із зали\n\n\n– сказав Кра.\n\n\n\n\nЩе подробиці:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/18/7252418/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-      "title": "Депутат Бундестагу від \"АдН\" пояснив зустріч з Медведєвим у Москві",
-      "summary": "Депутат німецького Бундестагу від партії \"АдН\" Максиміліан Кра прокоментував свою зустріч із Дмитром Медведєвим у Москві. За його словами, поїздка спочатку була приватною, але після прибуття він погодився на коротку зустріч.",
-      "category": "Світ",
-      "tags": [
-        "Німеччина",
-        "АдН",
-        "Росія"
-      ],
-      "importance": 2,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/NMYjqTaESd2fhg20R6F0A3AHrrv8NBxfMjEMCEoQYeJv3XznLi6ynWznUwJjjq5ibieloMNGMNXi6dPZA0uLTTMTyAdm1MN6xv9rBDpBLq_JjBDD8vfS69UeHjEUKNm4JbUdtrxW-iTo6WBL1ZrVkaWZnlKxIrcZYZXRO0uC4PKmEIUF0sNd8q1LmQi8TC42fZ45E5hCts7_9an3lhupwi8t4-FUZVi21gtcKDb1FZzDseSBzVnu9MB2PBou6XhwDOvHqkA0-N21g5-UcW_TAXtDfRSZ4J2MenOO91uHBR8YZYH-wQOU4lhvavH2ShibIPbsnDidAJPsNHo04p23AA.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ8Q24T96OSG00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
-      "published_at": "2026-12-18T13:04:10+00:00",
-      "raw_text": "US Stock Rally Stalls as Micron’s Outlook Cools AI Fervor\n\nUS equities wavered on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on the latest stock-market rebound.",
-      "title": "Рядовий спад на ринку акцій США через прогнози Micron",
-      "summary": "Американські фондові ринки зупинили зростання після двох днів підйому. Причиною став слабший, ніж очікувалося, прогноз продажів від компанії Micron Technology.",
-      "category": "Економіка",
-      "tags": [
-        "США",
-        "Акції",
-        "Біржа"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "h_kremenchug_105408",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/105408",
-      "published_at": "2026-12-18T13:01:15+00:00",
-      "raw_text": "Легковик догнав тролейбус на зупинці біля Спортлайфа\n\n\n\n\nПідписатися\n • \nНадіслати новину\n • \nTT\n • \nIG\n • \nX\n • \nFB",
-      "title": "ДТП за участю легковика та тролейбуса",
-      "summary": "У місті сталася дорожньо-транспортна пригода: легковий автомобіль зіткнувся з тролейбусом на зупиняці поблизу Спортлайфу. Інформація про постраждалих уточнюється.",
-      "category": "ДТП",
-      "tags": [
-        "ДТП",
-        "транспорт",
-        "аварія"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/Jf7icSWbI7IJ0Bug-vRNYqScs1s7OKpxHnnlvV21yueZFvqkviVSfiUiJ7FclkO-P34Wri4ZRJh7OHJ7wjL0_cIPezNUSeN5B0vuO2aRT1HKCDkflYpFLaBVQ2mJHb4M-Eo3L6K4geCeBT0iQ2k4X0whRWNB-6iJw0Wwy6A_H9K6ywnJYg7VdoPeS-PqgACUs4odsicMakZIE-9WfHuoWA6pSzTA2vp43-YTAC82FvVlFk5Yri-dArg5qpqjKuOG_k30Spa5ZHxVbz_ANnQD8YRUqXFaYS02_VJhZSkqPzzlOVCLqk_PpKMs6P1gO2qNb-rpdVM3-ITbZTp-PHp_Rg.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_uk_news_videos_cjlyddyg22rxo_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T13:00:09+00:00",
-      "raw_text": "Why has the King got involved in Burnham's Lords plan?\n\nThe prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.",
-      "title": "Реакція Букінгемського палацу на план прем'єр-міністра",
-      "summary": "Британський монарх несподівано відреагував на новий 10-річний план прем'єр-міністра, оголошений у четвер. Це викликало питання щодо залученості короля до політичних процес.",
-      "category": "Політика",
-      "tags": [
-        "Британія",
-        "Монарх",
-        "Уряд"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "ok_kremen_62718",
-      "source_name": "@ok_kremen",
-      "source_url": "https://t.me/ok_kremen/62718",
-      "published_at": "2026-12-18T12:55:16+00:00",
-      "raw_text": "🤯\n22 банки консервів у сумці: у Кременчуці жінку засудили за спробу крадіжки\n\n\n\n\n24 вересня в супермаркеті «Fozzi» на вулиці Київській жінка сховала в сумку 18 банок печінки тріски та 4 банки шпротів загальною вартістю 3777,80 грн. Вона пройшла повз касу, але на виході її зупинила охорона.\n\n\n\n\n❗️\nЖінка визнала провину та уклала угоду з прокурором. Суд призначив їй 5 років ув’язнення, але звільнив від відбування покарання з іспитовим строком на 1 рік і 3 місяці.\n\n\nТакож вона має сплатити 6739 грн за проведення експертиз.",
-      "title": "У Кременчуці жінку засудили за крадіжку консервів",
-      "summary": "Жінка намагалася винести з супермаркету «Fozzi» 22 банки консервів вартістю майже 3,8 тис. грн. Суд призначив їй 5 років ув'язнення з іспитовим строком на 1 рік і 3 місяці.",
-      "category": "Кримінал",
-      "tags": [
-        "суд",
-        "крадіжка",
-        "Кременчук",
-        "Fozzi"
-      ],
-      "importance": 2,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/UYwF9pEU9wnQlmgmBueCZHIs_fjN6CkDvrHrla7lHAzw1eGvEmsr6OSWU4ZD0zj_m3zgxupONoY5E9AuYVmloVOVY3Cn7CoTmgbCaMrneHRR-2FA9UtyVM3gaglV6F7cB089ji3c7JizthMWvvsJqPWzJF6TyikTz3XsxsbCGWqzDag3oNhlUlHK4sqW6xYGtaUlyo0XsluPNAuKxydj0c8GwTRIWiFa9UuSLeCWnzuDpH7-7_NFeEi81iCOA4awPvaRyoUbbxFfCA7KLc3HKJ9gq7-yxiXSfhIqKg5pXewcbyAjplZ5aGZzYCCaY8UVviSNJKs0bkSrnfSuGRcMxA.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "EurointegrationComUA_24347",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24347",
-      "published_at": "2026-12-18T12:52:25+00:00",
-      "raw_text": "Кластери – Україні, умови – Зеленському. Як ЄС пішов назустріч Києву та яку роль зіграв Мадяр\n\n\n\n\nЕпопея, що тривала кілька останніх тижнів та змусила нервувати багатьох причетних до відносин України та ЄС – нарешті добігла завершення. Вже є і політичне, і юридичне рішення відкрити вступні переговори за двома останніми кластерами – № 4 (енергетика, довкілля та транспорт) та № 5 (аграрні питання). \n\n\n\n\nУ п'ятницю вранці відбулася офіційна церемонія, де переговори про вступ України в ЄС оголосили остаточно відкритими.\n\n\n\n\nУ цю точку ЄС та Україна прийшли не без проблем.\n\n\n\n\nПро те, як блокували відкриття переговорних кластерів і те, який новий серйозний виклик постає перед Києвом, читайте в статті \nСергія Сидоренка\n і \nТетяни Висоцької з “Європейської правди” \nза лінком:\n\n\nhttps://www.eurointegration.com.ua/articles/2026/12/18/7252414/",
-      "title": "ЄС офіційно відкрив вступні переговори за двома останними кластерами",
-      "summary": "Європейський Союз офіційно відкрив переговори про вступ України за кластерами №4 (енергетика, довкілля, транспорт) та №5 (аграрні питання). Це рішення завершило кілька тижнів дипломатичних узгоджень.",
-      "category": "Політика",
-      "tags": [
-        "ЄС",
-        "інтеграція",
-        "переговори"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/g_aV4ppJl04HA-8P1ZQhgUidhWuHn7tLRJ2TPW5C-EXD0WSOq4LDOAK05STD14Zu7GyOOyq8uR0ACSVjxdgFWaaT1G17bUBCMzULWGtTNXRXdTXGTP9JPWBfa2_BMwibnMGZgKU4c1fXkk-b2KqDU1rjhDO5gFP_hxGEqL7TGA3jBmYtXhs5ctkOpCkjI5nZe1Y3vhOvIjK7VytBnaaCQTXFeSW1zF29uVdbAPRSAFtsKDoAIabuv2Uh6DnSQrqg_kxOLaaTsR54hYHSibo-rCgoEVsC3N84crIiVc5UmwUCSyyYEUJTam6MGY6uk3fOUon8CtB7UmmV5qwAm1Nenw.jpg"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "ok_kremen_62716",
-      "source_name": "@ok_kremen",
-      "source_url": "https://t.me/ok_kremen/62716",
-      "published_at": "2026-12-18T11:05:16+00:00",
-      "raw_text": "🚔\n ДТП сталася у Градизьку. Кажуть. заклинило кермо.\n\n\n\n\nДовелося викликати \"швидку\". Подробиці згодом.",
-      "title": "ДТП у Градизьку",
-      "summary": "У Градизьку сталася дорожньо-транспортна пригода через можливе заклинювання керма. На місце події викликали бригаду швидкої допомоги.",
-      "category": "Події",
-      "tags": [
-        "ДТП",
-        "Градизьк",
-        "швидка"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/a072051884.mp4?token=uHlp2q8J61cp67BOT5kR2PyD14J9hv8cFzSps9RkHcbf3sIhLh7da4F-2MKIeBzZlx6DP_XAQWmQQV6JdGXT4MvuCi8bpmsk1K9PWp6Wg7yEyF3D75T2JVbllJEIj5devSXXmDJdM8wq-4wgKwmC5Qk5C5EKR6rTkJv6qtbdD3HmjWxwACtXNcm16sPdiU3-nuM14BY2IMjHWQ7d0zwAQlBghuCQrLydoZfPOI2UNVJUadW7UoHtquwkCHKMK5XCyQSSGT9WP7nu3MxIlWeM_izfnR_x0ALc3Oz8cf72tSJigkHFwAkOkkJrHX7RbWzbDlJfdQz5JCukpSFAz8nPfQ"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ8FFVT96OSQ00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
-      "published_at": "2026-12-18T10:39:25+00:00",
-      "raw_text": "China Returns to Fiscal Austerity With Growth Goal in Reach\n\nChina cut budget expenditure again in November after providing a brief relief to the economy in the previous month, as policymakers likely held back resources for next year with growth on track to hit their 2026 target.",
-      "title": "Китай повертається до фіскальної економії на тлі досягнення цілей зростання",
-      "summary": "У листопаді Китай знову скоротив бюджетні видатки після короткочасного стимулювання економіки у попередньому місяці. Політики, ймовірно, приберігають ресурси на наступний рік, оскільки економічне зростання відповідає планам.",
-      "category": "Економіка",
-      "tags": [
-        "Китай",
-        "Економіка",
-        "Бюджет",
-        "Фінанси"
-      ],
-      "importance": 3,
-      "media_list": [],
       "related_sources": []
     }
   ]
