@@ -1,13 +1,207 @@
 {
-  "updated_at": "2026-12-24 22:11",
+  "updated_at": "2026-12-25 02:31",
   "digest": [
-    "NASA опублікувало святковий знімок зоряного скупчення у сузір'ї Єдинорога, що нагадує ялинку.",
-    "На Софіївській площі в Києві за допомогою дрона підняли Вифлеємську зірку на честь військових.",
-    "У Києві 2100 будинків залишаються без тепла, відновлення триватиме до тижня.",
-    "Потужні шторми у США та Канаді спричинили масовий хаос у святкових подорожах.",
-    "«Полтаваобленерго» оновило графіки погодинних відключень електроенергії."
+    "Трамп заявив про готовність підписати законопроєкт про мікрочипи та пообіцяв передати Україні нові системи ППО.",
+    "SpaceX підтвердила тимчасове обмеження швидкості терміналів Starlink на дронах, яке зараз зняте на підконтрольній території України.",
+    "Уряд Японії затвердив рекордний бюджет на наступний фінансовий рік обсягом $937 мільярдів.",
+    "На окупованій ЗАЕС поповнили запаси дизельного пального, що забезпечить роботу станції протягом 20 днів у разі блекауту.",
+    "Інвестиції Масайоші Сона в дата-центр в Огайо зіткнулися з труднощами через паузу з IPO SB Energy."
   ],
   "articles": [
+    {
+      "id": "rss_TQKWE1R24U8000",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+      "published_at": "2026-12-25T02:03:37+00:00",
+      "raw_text": "Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause\n\nStalled SB Energy listing complicates bankrolling of Ohio data center project.",
+      "title": "Інвестиції Масайоші Сона в дата-центр в Огайо зіткнулися з труднощами через паузу з IPO SB Energy",
+      "summary": "Зупинка первинного розміщення акцій SB Energy ускладнює фінансування масштабного проєкту дата-центру в штаті Огайо. Це випробування для стратегії мільярдера.",
+      "category": "Технології",
+      "tags": [
+        "бізнес",
+        "інвестиції",
+        "технології"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQKW8XUT4Z5S00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-us-interceptors-for-ukraine-soon",
+      "published_at": "2026-12-25T02:00:33+00:00",
+      "raw_text": "Trump: Will Sign Chip Bill, US Interceptors for Ukraine Soon\n\nSource: Bloomberg, 0:00",
+      "title": "Трамп заявив про готовність підписати законопроєкт про чіпи та надати Україні перехоплювачі",
+      "summary": "За інформацією Bloomberg, колишній президент США планує незабаром підписати закон про мікрочипи. Також він анонсував постачання американських систем перехоплення для України.",
+      "category": "Політика",
+      "tags": [
+        "трамп",
+        "україна",
+        "зброя",
+        "політика"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-says-ukraine-to-get-interceptors-soon",
+          "raw_text": "Trump to Sign Chip Bill, Says Ukraine to Get Interceptors Soon\n\nSource: Bloomberg, 0:00",
+          "published_at": "2026-12-25T01:09:43+00:00"
+        },
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel-my21y6ci",
+          "raw_text": "Report: Trump Will Sign Chips Bill, Storms Delay Holiday Travel\n\nSource: Bloomberg, 0:00",
+          "published_at": "2026-12-24T21:06:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss__news_articles_crz66j8wze87o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T01:59:32+00:00",
+      "raw_text": "Royal Family to attend traditional Christmas service at Sandringham\n\nThe royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+      "title": "Британська королівська сім'я відвідає різдвяну службу в Сандрінгемі",
+      "summary": "Члени королівської родини традиційно відвідають різдвяну службу у Норфолку та привітають натовп зібраних громадян. Подія є щорічною традицією.",
+      "category": "Світ",
+      "tags": [
+        "Британська королівська сім'я",
+        "Різдво",
+        "Світ"
+      ],
+      "importance": 1,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81577",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81577",
+      "published_at": "2026-12-25T01:45:07+00:00",
+      "raw_text": "SpaceX визнала, що обмежувала швидкість Starlink в Україні до 129 км/год, бо виявила використання терміналів на дронах, хоча контракт нібито дозволяв їх лише на землі й морі.   Згодом обмеження в Україні скасували, але на окупованих територіях вони залишилися.…",
+      "title": "SpaceX прокоментувала обмеження швидкості Starlink в Україні",
+      "summary": "Компанія SpaceX визнала, що обмежувала швидкість терміналів Starlink через їхнє використання на дронах. Згодом обмеження в Україні зняли, але залишили на окупованих територіях.",
+      "category": "Технології",
+      "tags": [
+        "SpaceX",
+        "Starlink",
+        "Технології"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/p5sJEgb0D6cbRiv7YxfvRREevTx0T4dGEjDSQWWa3o1pSPHnzMJ8iGtjxK-wLw4NZTJ9yauV_0BmW1kmP0CRYxHQ1E5b8N6ojVoHhf5_Ui32RtLO2xISWl4LOmKxj1Kr43KMI7O3qIHd0rM3VltwivVpEybUpIFWo3qDF-VqSHBiDcoMlpOzr8T5IfBv1fdsY98jinKpSbOdyfBOZhamKeDrNjf-dB6iZcAhQI_HUdgBssdoM9DUjoGx0X5r6yZKQyVjEErqGOzMXBieyyj68_6Cvw1sRA-JnSC0LAxWBYnMdvxXP_EZLuoySiu6jmdsYJ32MPvCnyByUkPUBUCTuQ.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@holosameryky",
+          "source_url": "https://t.me/holosameryky/23091",
+          "raw_text": "Низка американських законодавців прокоментували заяву SpaceX про те, як і чому було обмежено швидкість Starlink для України.\n\n\n\n\n👉\n \nКомпанія видала заяву\n 23 грудня, а 17 грудня демократи у Палаті представників Конгресу США зареєстрували законопроєкт, який передбачає з\nаморожування нового державного фінансування та видачі ліцензій \nна запуски для компанії SpaceX до завершення розслідування щодо обмежень роботи системи Starlink в Україні.\n\n\n\n\n📌\n Читайте тут \n➡️\n \nhttps://www.holosameryky.com/a/8239670.html\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
+          "published_at": "2026-12-24T17:22:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss_TQJ7UGKJH6V400",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
+      "published_at": "2026-12-25T00:29:18+00:00",
+      "raw_text": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027\n\nJapanese Prime Minister Sanae Takaichi’s cabinet approved a record $937 billion budget for the next fiscal year to fund ambitious policy initiatives and rising social security and debt-servicing costs.",
+      "title": "Уряд Японії схвалив рекордний бюджет",
+      "summary": "Кабінет міністрів Японії затвердив рекордний бюджет на наступний фінансовий рік обсягом $937 мільярдів. Кошти спрямують на фінансування політичних ініціатив, соціальне забезпечення та обслуговування боргу.",
+      "category": "Світ",
+      "tags": [
+        "Японія",
+        "бюджет",
+        "економіка"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQKQ94KJH6V400",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon",
+      "published_at": "2026-12-25T00:23:55+00:00",
+      "raw_text": "Trump Says Ukraine Will Get US Air Defense Interceptors Soon\n\nPresident Donald Trump said Ukraine would receive a fresh shipment of US Patriot missiles, via NATO allies, saying Kyiv needed the air defense interceptors “desperately.”",
+      "title": "Трамп анонсував постачання систем ППО в Україну",
+      "summary": "Президент США Дональд Трамп заявив, що Україна незабаром отримає нову партію ракет-перехоплювачів Patriot через союзників по НАТО. Він наголосив, що Київ гостро потребує засобів протиповітряної оборони.",
+      "category": "Політика",
+      "tags": [
+        "Україна",
+        "США",
+        "ППО",
+        "війна"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81576",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81576",
+      "published_at": "2026-12-25T00:14:41+00:00",
+      "raw_text": "Попри «святкове перемир’я», Росія 99 разів атакувала позиції Сил оборони, повідомили в Генштабі ЗСУ. \n\n\n\n\nЗа їхніми підрахунками, росіяни \nзастосували\n 2537 дронів-камікадзе та здійснила 502 обстріли населених пунктів і позицій.",
+      "title": "Масовані атаки РФ на фронті",
+      "summary": "Попри оголошене перемир'я, російські війська 99 разів атакували позиції Сил оборони. Зафіксовано застосування тисяч дронів-камікадзе та сотні обстрілів.",
+      "category": "Війна",
+      "tags": [
+        "Генштаб",
+        "Обстріли",
+        "Війна"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81575",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81575",
+      "published_at": "2026-12-24T22:53:26+00:00",
+      "raw_text": "На тимчасово окупованій ЗАЕС поповнили запаси дизельного пального: у разі блекауту його вистачить приблизно на 20 діб\n, \nповідомили\n гендиректору МАГАТЕ Рафаелю Гроссі під час зустрічі з керівництвом «Росатома».\n\n\n\n\nВодночас із настанням холодів станція потребуватиме більше пального. Нині МАГАТЕ веде переговори з Україною та РФ щодо відновлення другої лінії електропередачі до ЗАЕС, зазначили в агентстві.\n\n\n\n\nНагадаємо, за даними ГУР, упродовж 2026 року росіяни капітально відремонтували лише одну з 19 резервних дизельних електростанцій ЗАЕС. На атомній станції бракує запасних частин, а роботи з технічного обслуговування обладнання проводять із затримками.",
+      "title": "Запаси дизельного пального на ЗАЕС",
+      "summary": "На окупованій ЗАЕС поповнили запаси дизельного пального, якого у разі блекауту вистачить на 20 діб. МАГАТЕ веде переговори щодо відновлення другої лінії електропередачі до станції.",
+      "category": "Війна",
+      "tags": [
+        "ЗАЕС",
+        "МАГАТЕ",
+        "Енергетика",
+        "Війна"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/eDWNNHTTLOjVjQfaDietmDxTFgWd24sjCFjGDSH95fW0VrtRszlB3Dc7Mj25HZ_w68dEzCk-hmO-G20SKvyj6JGuEQxhxC1Yd_xOhpyMz5CVeakqZzc_e75NeN9ON9MTV4LZg3CZ14zv5FnOkXia5XYFrdxo9_AadEaekGE_etMmbDa9cg0NsOzbeq2BRhSQxnX9RjiSNDcB5pdxPMUnCcjZyygPc3purOCb3YCpoh0vJHlmf8kvk7uFaXdFckFO9pnRW_SzhCI4TK3mSr9wWdhfIjqKIY41JqMN7qnNVAeXydToX5c9lFdJu4Pag5Du5BMIXPzqhkrqO-0LblIhFw.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cmkggzp653n9o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T22:28:24+00:00",
+      "raw_text": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling\n\nAlex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "title": "Стрімкий візит пасинка до сера Ранульфа Файнса після судового рішення",
+      "summary": "Алекс Міллінгтон-Коутс вперше за два роки відвідав відомого мандрівника. За словами пасинка, зустріч була дуже емоційною.",
+      "category": "Світ",
+      "tags": [
+        "велика британія",
+        "суспільство"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
+    },
     {
       "id": "suspilnenews_81574",
       "source_name": "@suspilnenews",
@@ -188,24 +382,6 @@
           "url": "https://cdn4.telesco.pe/file/eOe_b0BdYHdAeS42_wKBUaXUm9Vzv_7vKms7Auq4MNa0K31q3uG4a1mpb42nm8IYOu3onbXiaknJvxTvapaArvFX97pTckS2wzQDu3_MlDz02_SSken_NmtO7nKkyX2oqktrupZjlHOfp7zcEp1wO-3j45t4pqPy5owLIgWbKneI5gwMHc9DI5ffcMzq76F8K4evTmaS2zHlPEQH9b6jQGUp4-2dFM-riu1iju_KnprArtgqOgFdtqNtVi3k5QBfm-iTOeG7IiWn0IKus4UdEQQ5aCX_4wqcm2vlSODPqGV93l8fzw87OefGY1HswUy3N_b8FWfWfQzLl4Bi8PfHoQ.jpg"
         }
       ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQKINJO2LL3700",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel-my21y6ci",
-      "published_at": "2026-12-24T21:06:55+00:00",
-      "raw_text": "Report: Trump Will Sign Chips Bill, Storms Delay Holiday Travel\n\nSource: Bloomberg, 0:00",
-      "title": "Трамп підпише закон про чіпи, негода затримує святкові подорожі",
-      "summary": "Згідно з повідомленнями, Трамп планує підписати закон про підтримку виробництва мікросхем (Chips Bill). Водночас шторми та негода спричиняють затримки святкових поїздок.",
-      "category": "Політика",
-      "tags": [
-        "США",
-        "політика",
-        "транспорт"
-      ],
-      "importance": 3,
-      "media_list": [],
       "related_sources": []
     },
     {
@@ -448,6 +624,30 @@
       "related_sources": []
     },
     {
+      "id": "holosameryky_23093",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/23093",
+      "published_at": "2026-12-24T19:25:35+00:00",
+      "raw_text": "🔴\n \nПерший день різдвяного перемир’я: тримається, але не всюди. ЧАС-TIME\n \n➡️\n \nyoutube.com/live/sofWAFXFRIc\n\n\n\n\nВ ефірі ЧАС-TIME:\n\n\n\n\n🔹\n Різдвяне перемир’я між Україною та Росією набуло чинності.\n\n\n🔹\n Зеленський закликав до безперервного режиму припинення вогню принаймні до 8 січня. Європейські лідери підтримали.\n\n\n🔹\n Перемир’я і бажання на новий рік: що кажуть українці на вулицях Львова.\n\n\n🔹\n SpaceX визнала, що уповільнювала Starlink в Україні. Конгресмени не задоволені поясненням.\n\n\n🔹\n Конгресмен Вілсон внесе законопроєкт про визнання Росії державою-спонсором тероризму.\n\n\n🔹\n Чому під час війни українці стали більше читати: пояснює американський письменник Аскольд Мельничук.\n\n\n🔹\n Різдво у Вірджинії. Як фермерське містечко приваблює тисячі туристів.\n\n\n🔹\n Понад 100 років із бандурою: Різдво з Українською капелою бандуристів Північної Америки.\n\n\n\n\nДивіться ЧАС-TIME з понеділка до п’ятниці о 21:30 за Києвом!\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
+      "title": "Підсумки ефіру ЧАС-TIME: перемир'я та міжнародні новини",
+      "summary": "В ефірі Голосу Америки обговорили ситуацію з різдвяним перемир'ям в Україні, заклики Зеленського та реакцію західних партнерів. Також торкнулися питань роботи Starlink, ініціатив у Конгресі США та культурних тем.",
+      "category": "Світ",
+      "tags": [
+        "перемир'я",
+        "США",
+        "Зеленський",
+        "Starlink"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/MlWnJhr_zvyWcieaNTAB-kidZvKIHlOOTuEy2MVf8N4Ke08KS6VKarN5GYcNJZ3S-ZGy9_t_hvPmkqyZMgIVCv5AbHnZ101BQJW0YlFwAkXZgj66_lTslI--aI1erE3uzycQrFQeCH0xNPSsce8CgxVewY9w8yvMe_Q3K9HvUn7VJQESxAFoCbOLLcTGpkyxPbWNT0yER9cueZKqxkb0PhUyCndbZk0ZiAxxs96Vh10PLODo-6n25VzfDMrrTL4u3bXI4lMe3fckssFvVKF0jqmnniGqPKuRyxAerZJW9euDGxI8BBkWSPNOO8WEmgXddPjWEk7yz97Mo6GSSSF1vA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
       "id": "truexanewsua_151076",
       "source_name": "@truexanewsua",
       "source_url": "https://t.me/truexanewsua/151076",
@@ -612,36 +812,6 @@
       "importance": 2,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "holosameryky_23091",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/23091",
-      "published_at": "2026-12-24T17:22:57+00:00",
-      "raw_text": "Низка американських законодавців прокоментували заяву SpaceX про те, як і чому було обмежено швидкість Starlink для України.\n\n\n\n\n👉\n \nКомпанія видала заяву\n 23 грудня, а 17 грудня демократи у Палаті представників Конгресу США зареєстрували законопроєкт, який передбачає з\nаморожування нового державного фінансування та видачі ліцензій \nна запуски для компанії SpaceX до завершення розслідування щодо обмежень роботи системи Starlink в Україні.\n\n\n\n\n📌\n Читайте тут \n➡️\n \nhttps://www.holosameryky.com/a/8239670.html\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-      "title": "Законодавці США відреагували на обмеження Starlink в Україні",
-      "summary": "Американські конгресмени прокоментували заяву SpaceX щодо обмеження швидкості Starlink. Раніше демократи зареєстрували законопроєкт про заморожування держфінансування компанії на час розслідування.",
-      "category": "Світ",
-      "tags": [
-        "Starlink",
-        "США",
-        " SpaceX"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/p5sJEgb0D6cbRiv7YxfvRREevTx0T4dGEjDSQWWa3o1pSPHnzMJ8iGtjxK-wLw4NZTJ9yauV_0BmW1kmP0CRYxHQ1E5b8N6ojVoHhf5_Ui32RtLO2xISWl4LOmKxj1Kr43KMI7O3qIHd0rM3VltwivVpEybUpIFWo3qDF-VqSHBiDcoMlpOzr8T5IfBv1fdsY98jinKpSbOdyfBOZhamKeDrNjf-dB6iZcAhQI_HUdgBssdoM9DUjoGx0X5r6yZKQyVjEErqGOzMXBieyyj68_6Cvw1sRA-JnSC0LAxWBYnMdvxXP_EZLuoySiu6jmdsYJ32MPvCnyByUkPUBUCTuQ.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@EurointegrationComUa",
-          "source_url": "https://t.me/EurointegrationComUA/24422",
-          "raw_text": "У компанії Маска вперше визнали, що свідомо обмежували швидкість Starlink для України\n\n\n\n\nКомпанія Ілона Маска SpaceX визнала, що обмежила швидкість підключення Starlink для українських військових, – вперше після того, як в Україні повідомили про збої в її роботі.\n\n\n\n\nSpaceX заявила, що в середині жовтня дізналася про те, що українська мережа Starlink може використовуватися для ведення війни за допомогою дронів, що «не відповідало умовам контракту», що й стало причиною обмеження швидкості.\n\n\n\n\nДеталі:\n\n\nhttps://www.eurointegration.com.ua/news/2026/12/24/7252772/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-          "published_at": "2026-12-24T09:44:01+00:00"
-        }
-      ]
     },
     {
       "id": "suspilnenews_81558",
@@ -1575,7 +1745,14 @@
       ],
       "importance": 3,
       "media_list": [],
-      "related_sources": []
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/imperial-board-minded-to-back-takeover-by-altria-japan-tobacco",
+          "raw_text": "Imperial Brands Signals Ready to Back Bid From Tobacco Rivals\n\nImperial Brands Plc said it is inclined to agree to a £30 billion ($38.3 billion) takeover by rivals Altria Group Inc. and Japan Tobacco Inc., in what would be the industry’s biggest deal in a decade.",
+          "published_at": "2026-12-24T07:13:29+00:00"
+        }
+      ]
     },
     {
       "id": "h_kremenchug_105564",
@@ -15311,233 +15488,6 @@
       "importance": 2,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "rss_TQ7XXPO32FWG00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-12-18/everybody-s-business-is-musk-coming-for-your-phone-podcast",
-      "published_at": "2026-12-18T02:08:13+00:00",
-      "raw_text": "Everybody's Business: Is Musk Coming for Your Phone? (Podcast)\n\nSource: Bloomberg, 0:00",
-      "title": "Подкаст Bloomberg про плани Ілона Маска щодо мобільного зв'язку",
-      "summary": "У новому випуску подкасту Everybody's Business обговорюються можливі плани Ілона Маска вийти на ринок мобільних телефонів. Експерти аналізують потенційний вплив таких кроків на телекомунікаційну індустрію.",
-      "category": "Технології",
-      "tags": [
-        "Ілон Маск",
-        "технології",
-        "подкаст",
-        "Bloomberg"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ3E33KIP3IS00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners",
-      "published_at": "2026-12-18T01:30:00+00:00",
-      "raw_text": "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners\n\nIndia’s tycoons faced a momentous 2026, and the new year is shaping up to be just as consequential.",
-      "title": "Підсумки року для індійських мільярдерів: успіхи Ambani та Adani на тлі проблем Tata",
-      "summary": "Для конгломерату Tata рік видався надзвичайно складним. Водночас інші індійські магнати — Ambani та Adani — зміцнили свої позиції та вийшли в лідери.",
-      "category": "Економіка",
-      "tags": [
-        "Індія",
-        "бізнес",
-        "економіка",
-        "мільярдери"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "holosameryky_23016",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/23016",
-      "published_at": "2026-12-17T23:31:19+00:00",
-      "raw_text": "США докладають зусилля \nна найвищому рівні\n, щоб домогтися завершення війни Росії проти України.\n\n\n\n\nЗокрема, працюють із Києвом, Москвою та європейськими партнерами \nнад подоланням розбіжностей і формуванням майбутньої системи безпеки\n, яка має забезпечити тривалий мир.\n\n\n\n\nПро це в інтерв’ю Голосу Америки сказав \nречник Держдепартаменту США Томмі Пігготт.\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
-      "title": "США працюють над завершенням війни в Україні",
-      "summary": "США ведуть зусилля на найвищому рівні з Києвом, Москвою та Європою для подолання розбіжностей. Про це повідомив речник Держдепартаменту Томмі Пігготт.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "Держдеп",
-        "Війна",
-        "Безпека"
-      ],
-      "importance": 3,
-      "media_list": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/d42f3a72c0.mp4?token=rohOtRk81EMI59yYIZAwUxpzfaVrsHpNO6gNU-yRSq-nnhj95IxuIZ-v9zIKBDM5RfP3SIYAOy0aKluX2rMNm6g8R7kkqq0FY7p1m_EIWn0EK4DfD-qGll_nEa9XRSf9OSQ3DvowUyS_TIYYDQMCQwahzqs2KczRGq6W-Wx1eyELjGkg9zvdvNWRaxG2eifyZGdCu17ifgAClYCOX5dQj9AdrJREhEMvqgWBa3uFRRSNa5ibVqViIoZiwdQoIBsi3pYLyEey52_ahcOORefA6FtYnJXCzAbEZLmA_HQcDfPzg4iBjGTAhhOq-KHruXC9Y3NJZ2f2WqkWZlFoQNkexA"
-        }
-      ],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ5ZE0KK3NYG00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
-      "published_at": "2026-12-17T23:01:58+00:00",
-      "raw_text": "Latest Oil Market News and Analysis for Dec. 18\n\nOil held its biggest two-day gain in more than three months, as attacks in the Middle East threaten flows out of the region.",
-      "title": "Нафта утримує найбільше дводенне зростання через атаки на Близькому Сході",
-      "summary": "Нафта утримує найбільший дводенний приріст за більш ніж три місяці на тлі ескалації конфлікту на Близькому Сході. Атаки в регіоні створюють загрозу для стабільних постачань енергоносіїв.",
-      "category": "Економіка",
-      "tags": [
-        "нафта",
-        "ринок",
-        "Близький Схід"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ7OZQRKV2UN00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-17/howard-lutnick-blames-everyone-else-over-nvidia-chip-smuggling",
-      "published_at": "2026-12-17T22:55:02+00:00",
-      "raw_text": "Howard Lutnick Blames Everyone Else Over Nvidia Chip Smuggling\n\nGet caught up.",
-      "title": "Howard Lutnick виправдовується щодо контрабанди чіпів Nvidia",
-      "summary": "Howard Lutnick звинувачує інших у ситуації навколо незаконного переміщення чіпів Nvidia. Подія викликала широкий резонанс у технологічних та політичних колах.",
-      "category": "Технології",
-      "tags": [
-        "Nvidia",
-        "США",
-        "технології"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQ7OM7KGIFQL00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video",
-      "published_at": "2026-12-17T22:46:55+00:00",
-      "raw_text": "Revolve’s Fashion Dir. On Brands Best Positioned Amid AI\n\nDivya Mathur, Revolve’s Chief Merchandising Officer and Fashion Director, discusses what the company’s broad selection and curation reveal about consumer demand. She says consumers are spending on fashion, but trying to stay ahead of the curve. She speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
-      "title": "Revolve про тренди та споживчий попит на тлі розвитку штучного інтелекту",
-      "summary": "Директор з мерчандайзингу та моди Revolve Дів'я Матур розповіла про те, як компанія адаптується до вимог споживачів. За її словами, покупці продовжують витрачати кошти на моду, намагаючись випереджати тренди.",
-      "category": "Бізнес",
-      "tags": [
-        "Revolve",
-        "ШІ",
-        "мода",
-        "економіка"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "Bloomberg.com",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "raw_text": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap\n\nAsian stocks rose as a revival in the artificial intelligence trade gathered momentum, with investors in the region largely overlooking an underwhelming revenue outlook from Micron Technology Inc. The yen strengthened  slightly ahead of the Bank of Japan’s interest-rate decision.",
-          "published_at": "2026-12-17T22:19:55+00:00"
-        },
-        {
-          "source_name": "Bloomberg.com",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "raw_text": "US Stocks Rally on AI Ebullience; Dollar Advances: Markets Wrap\n\nUS stocks rallied for a third day as traders cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week and brushed off Micron Technology Inc.’s underwhelming outlook.",
-          "published_at": "2026-12-17T22:19:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "rss_TQ7ODAKIP3KB00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/videos/2026-12-17/doubleline-s-bill-campbell-on-equity-rally-bond-outlook-video",
-      "published_at": "2026-12-17T22:41:35+00:00",
-      "raw_text": "DoubleLine’s Bill Campbell on Equity Rally, Bond Outlook\n\nBill Campbell, Head of DoubleLine’s Global Sovereign and Emerging Markets team, says valuations had run ahead of fundamentals: credit spreads were near historic tights and multiples near historic highs, making a correction necessary. He notes that earnings among investment-grade hyperscalers and across the broader market remained positive, while central-bank tightening tied to inflation concerns had also pressured risk assets. He speaks with Romaine Bostick on \"The Close,\" (Source: Bloomberg)",
-      "title": "Ринкова ситуація та перспективи облігацій від DoubleLine",
-      "summary": "Білл Кемпбелл із DoubleLine зазначає, що корекція ринків була необхідною через завищені оцінки активів та тиск інфляції. Водночас прибутковість інвестиційних компаній залишається позитивною.",
-      "category": "Економіка",
-      "tags": [
-        "фінанси",
-        "ринок",
-        "інвестиції"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "holosameryky_23015",
-      "source_name": "@holosameryky",
-      "source_url": "https://t.me/holosameryky/23015",
-      "published_at": "2026-12-17T22:35:14+00:00",
-      "raw_text": "Угорщина та Словаччина погодилися \nна відкриття останніх двох переговорних кластерів \nпід час перемовин про вступ України до ЄС.\n\n\n\n\nЦе головний результат вчорашнього саміту Європейської ради в Брюсселі. \nУчасть у саміті взяв президент України Володимир Зеленський.\n\n\n\n\nТетяна Висоцька з Брюсселя розповідає детально.\n\n\n\n\n📌\n \nДивіться тут \n➡️\n \nyoutu.be/h8wQ5QG5ZTw\n\n\n\n\n🇺🇦\n \nДодай \nГолос Америки Українською\n до Новин",
-      "title": "Угорщина та Словаччина погодили відкриття кластерів для вступу України до ЄС",
-      "summary": "Угорщина та Словаччина погодилися на відкриття останніх двох переговорних кластерів під час перемовин про вступ України до ЄС. Це стало головним результатом саміту Європейської ради в Брюсселі за участю президента України.",
-      "category": "Політика",
-      "tags": [
-        "ЄС",
-        "Угорщина",
-        "Словаччина",
-        "Зеленський"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/kx1ZlaOYqTEnaWh25tGOR4wuP01NiXHrlzwsyaMJiazaxbspW6YOnCWzPKnkZldmlYFzje0mrhO3OuFh8nGEZAdcKBVvJUJqzOF3s8hyOuZDP0v2pp7yNftf5GQWl7CSa_MQeashvRpJmT_nheBgYX3jq11Vy-zf3Jr5njP1IukcscS8r6j4IKTUBjoYgTHj29lXuu9nff3y_Om6rnBiMfrd0Qr4qUondJf0PG8HTmBTKiUX-pNTIDsLwLjLqd5IxIxGkzmqjHEBQtHlQmwgSsxAnDhEXOxId5_F6o5_W0V37GN4NDd77DbBLpRue1jSVHbBtLrEuQOkaLGsxofUEg.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@EurointegrationComUa",
-          "source_url": "https://t.me/EurointegrationComUA/24330",
-          "raw_text": "❗️\nУгорщина зняла вето на відкриття кластерів 4 і 5 для України  Про це кореспондентці \"Європейської правди\" у Брюсселі повідомили дипломатичні джерела, обізнані з перебігом засідання.  Угорщина та Словаччина під час засідання Європейської ради 16 грудня зняли…",
-          "published_at": "2026-12-17T13:51:01+00:00"
-        },
-        {
-          "source_name": "@suspilnenews",
-          "source_url": "https://t.me/suspilnenews/81199",
-          "raw_text": "🇪🇺\n Усі країни ЄС погодили відкриття решти переговорних кластерів щодо вступу України та Молдови. Офіційно їх планують відкрити 18 грудня. Про це повідомив ірландський міністр у справах Європи Бірн.  За його словами, 18 грудня відбудеться міжурядова конференція…",
-          "published_at": "2026-12-17T13:14:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "kremenchugtruexa_50553",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/50553",
-      "published_at": "2026-12-17T22:20:57+00:00",
-      "raw_text": "Загроза балістики з Криму\n.\n\n\n\n\nUPD 00:33:\n відбій загрози.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Загроза застосування балістичного озброєння з Криму",
-      "summary": "Уночі в регіоні фіксувалася загроза удару балістичними ракетами з території окупованого Криму. Згодом було оголошено відбій тривоги.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "балістика",
-        "Крим"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "h_kremenchug_105394",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/105394",
-      "published_at": "2026-12-17T22:20:41+00:00",
-      "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
-      "title": "Оголошено повітряну тривогу",
-      "summary": "У регіоні оголошено повітряну тривогу через загрозу з повітря. Червоний рівень небезпеки.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "небезпека"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105391",
-          "raw_text": "🔴\nПовітряна тривога!\n\n\n🟡\n Жовтий рівень",
-          "published_at": "2026-12-17T20:34:51+00:00"
-        }
-      ]
     }
   ]
 }
