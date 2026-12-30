@@ -1,13 +1,598 @@
 {
-  "updated_at": "2026-12-29 23:30",
+  "updated_at": "2026-12-30 03:45",
   "digest": [
-    "Російські війська завдали удару по Києву, пошкодивши дитсадок, магазин та багатоповерхівку.",
-    "Поблизу Світловодська зафіксовано реактивний БпЛА, у Кременчуцькому районі оголошено повітряну тривогу.",
-    "Унаслідок ударів у Перській затоці та Ормузькій протоці загинув моряк та пошкоджено чотири танкери.",
-    "США та Куба зіткнулися в ООН, а керівників AI-компаній викликали на слухання.",
-    "Фінансові проблеми з соціальними проєктами загрожують підтримці президента Індонезії."
+    "Кривий Ріг залишився без світла через удари РФ, у знеструмлених шахтах заблоковано 223 шахтарі, тривають рятувальні роботи.",
+    "Зафіксовано виліт ворожих бомбардувальників Ту-95 та нові знеструмлення в регіонах через атаки на енергетику.",
+    "Google повідомив про крадіжку передового коду штучного інтелекту під час хакерської атаки на Різдво.",
+    "Акції технологічних компаній Гонконгу впали через закінчення локап-періоду, а Samsung готується до найгіршого кварталу за 26 років.",
+    "Сили оборони відстежують рух ударних БпЛА зі сходу в бік Кременчуцького району."
   ],
   "articles": [
+    {
+      "id": "rss_TQUA80UT4Z5S00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/audio/2026-12-30/trump-upbeat-on-cuba-talks-google-ai-hack-stokes-fears-more",
+      "published_at": "2026-12-30T03:40:48+00:00",
+      "raw_text": "Trump Upbeat on Cuba Talks, Google AI Hack Stokes Fears, More\n\nSource: Bloomberg, 0:00",
+      "title": "Огляд новин: ситуація навколо Куби та хакерська атака на Google",
+      "summary": "Дайджест новин від Bloomberg містить інформацію про оптимістичні настрої Трампа щодо переговорів з Кубою та побоювання через злам систем Google.",
+      "category": "Світ",
+      "tags": [
+        "Bloomberg",
+        "Трамп",
+        "Куба",
+        "Google"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@hromadske_ua",
+          "source_url": "https://t.me/hromadske_ua/93284",
+          "raw_text": "🗣\n МЗС України \nподіляє\n підходи Європейського союзу і вважає, що конфлікт у Кубі необхідно деескалувати якнайшвидше. \n\n\n\n\n«Кожне зростання таких джерел напруги, воно забирає увагу від України. Це правда, воно впливає в тому числі на ті можливі рішення, пов’язані з Україною. Ми потребуємо підтримки як ніколи, аби прискорити наші мирні зусилля, аби закінчити війну. Ми все для цього робимо», — сказав Андрій Сибіга\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+          "published_at": "2026-12-29T16:54:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss_TQU7C0KK3NYC00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+      "published_at": "2026-12-30T03:31:19+00:00",
+      "raw_text": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire\n\nA wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Tuesday, when early backers gained the right to cash out roughly a year after their initial public offerings.",
+      "title": "Акції технологічних компаній Гонконгу впали через закінчення локап-періоду",
+      "summary": "У Гонконзі зафіксовано різке падіння акцій трьох технологічних компаній. Це сталося через завершення терміну обмежень на продаж для ранніх інвесторів.",
+      "category": "Економіка",
+      "tags": [
+        "Гонконг",
+        "техуспіх",
+        "акції",
+        "фінанси"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cw3dd82971jgo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T03:24:29+00:00",
+      "raw_text": "Google says cutting-edge AI code stolen in Christmas hack\n\nThe breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "title": "Google повідомив про крадіжку коду штучного інтелекту",
+      "summary": "Компанія Google заявила про крадіжку передового коду штучного інтелекту під час хакерської атаки на Різдво. Цей інцидент поповнив хвилю кібератак, пов'язаних із розвитком нових технологій ШІ.",
+      "category": "Технології",
+      "tags": [
+        "Google",
+        "штучний інтелект",
+        "кібератака",
+        "безпека"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_63254",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/63254",
+      "published_at": "2026-12-30T03:16:02+00:00",
+      "raw_text": "Ще один БпЛА зі сходу в напрямку Кременчуцького району",
+      "title": "Рух БпЛА зі сходу на Кременчуччину",
+      "summary": "Ще один безпілотник рухається зі сходу в бік Кременчуцького району. Сили оборони відстежують його пересування.",
+      "category": "Безпека",
+      "tags": [
+        "БпЛА",
+        "Кременчуцький район",
+        "тривога"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81867",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81867",
+      "published_at": "2026-12-30T03:12:37+00:00",
+      "raw_text": "Голова міської ради оборони Кривого Рогу Олександр Вілкул повідомив, що внаслідок ударів РФ місто у блекауті: під землею в знеструмлених шахтах перебувають 223 шахтарі, рятувальники працюють над тим, аби підняти їх на поверхню.",
+      "title": "Кривий Ріг у блекауті через удари РФ",
+      "summary": "Внаслідок ворожих ударів Кривий Ріг залишився без світла, через що під землею у знеструмлених шахтах заблоковано 223 шахтарі. Наразі тривають рятувальні роботи з їх підйому на поверхню.",
+      "category": "Події",
+      "tags": [
+        "Кривий Ріг",
+        "блекаут",
+        "обстріли",
+        "шахтарі",
+        "рятувальники"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_151286",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151286",
+      "published_at": "2026-12-30T03:06:29+00:00",
+      "raw_text": "❗️\nВиліт бортів Ту-95. Прибуття на пускові рубежі близько 7 ранку, – монітори.  Що відомо про наслідки атаки та загальну ситуацію зараз:  \n▪️\nОсновна ціль рф – енергетика; \n▪️\nНа півночі, півдні, сході та в центрі країни фіксують знеструмлення. Там, де електропостачання…",
+      "title": "Фіксується виліт бомбардувальників Ту-95 та знеструмлення в регіонах",
+      "summary": "Зафіксовано виліт ворожих бортів Ту-95 з виходом на пускові рубежі. У низці регіонів країни зафіксовано знеструмлення через удари по енергетичній інфраструктурі.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "обстріл",
+        "енергетика",
+        "ту-95"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQTZM5KK3NYD00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+      "published_at": "2026-12-30T03:03:43+00:00",
+      "raw_text": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts\n\nSamsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
+      "title": "Акції Samsung готуються до найгіршого кварталу за 26 років",
+      "summary": "Папери Samsung Electronics демонструють найгірші квартальні показники з 2000 року через сумніви щодо штучного інтелекту. Це негативно впливає на прибутки компанії від виробництва пам'яті.",
+      "category": "Технології",
+      "tags": [
+        "Samsung",
+        "акції",
+        "ШІ",
+        "технології"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "ok_kremen_63253",
+      "source_name": "@ok_kremen",
+      "source_url": "https://t.me/ok_kremen/63253",
+      "published_at": "2026-12-30T03:01:12+00:00",
+      "raw_text": "Наближається до Раківки-Крюкова",
+      "title": "Повторне наближення БпЛА до Раківки та Крюкова",
+      "summary": "Фіксується рух безпілотного літального апарата в напрямку Раківки та Крюкова. Існує загроза для жителів цих районів.",
+      "category": "Безпека",
+      "tags": [
+        "БпЛА",
+        "Кременчук",
+        "небезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/63251",
+          "raw_text": "Наближається до Раківки-Крюкова",
+          "published_at": "2026-12-30T02:57:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "rss_TQU5OBT3BZMD00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/bangladesh-launches-security-operation-after-17-die-in-hasina-linked-unrest",
+      "published_at": "2026-12-30T03:00:25+00:00",
+      "raw_text": "Bangladesh Launches Security Operation After 17 Die in Hasina-Linked Unrest\n\nBangladesh began a nationwide security operation involving the army, police, border guards and intelligence agencies a day after deadly unrest erupted over ousted leader Sheikh Hasina’s failed attempt to return from exile in India.",
+      "title": "Масштабна спецоперація в Бангладеш після загибелі 17 людей",
+      "summary": "У Бангладеш розпочалася загальнонаціональна операція за участю армії та поліції після смертельних заворушень. Конфлікт спалахнув через спробу повернення екслідерки Шейх Хасіни з вигнання.",
+      "category": "Світ",
+      "tags": [
+        "Бангладеш",
+        "безпека",
+        "заворушення",
+        "політика"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_TQTXO2KIUPS100",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+      "published_at": "2026-12-30T03:00:00+00:00",
+      "raw_text": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange\n\nSouth Korean regulators blocked internet conglomerate Naver Corp.’s acquisition of the country’s largest cryptocurrency exchange, threatening to derail a deal that’s been valued at more than $10 billion.",
+      "title": "Південна Корея заблокувала купівлю криптобіржі компанією Naver",
+      "summary": "Регулятори Південної Кореї заборонили інтернет-гіганту Naver придбати найбільшу криптобіржу країни. Це загрожує зривом угоди вартістю понад 10 мільярдів доларів.",
+      "category": "Фінанси",
+      "tags": [
+        "криптовалюта",
+        "Південна Корея",
+        "Naver",
+        "угода"
+      ],
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "sirena_kremenchuk_14908",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14908",
+      "published_at": "2026-12-30T02:57:58+00:00",
+      "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+      "title": "Повітряна тривога: жовтий рівень у Кременчуцькому районі",
+      "summary": "У Кременчуцькому районі триває повітряна тривога із жовтим рівнем загрози. Стежте за офіційними повідомленнями.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "Кременчуцький район",
+        "жовтий рівень"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/C3zvGh4da6R1lWGVM76SuT4IYaAtRFtBvZu56vJTVU2YZPrzvamlckiMkI8JcPwsMVIgh8BvizwoT5tweZBmU1xSbv6dWRigoQ25DwtBPuQoAin3yOJrel3Gt8TAI2bMcNLIeRxGPxpzdIyyOHA4gvbmOlxVfQeAjZbb91TaTewjM__qp4LNTLVkKIuXI_-8BMZqoEIfsMeWUnne-51YAG6ipMEgw5jOCZzwUmdzHJ1CFXSKtcmsCMzZoYbhyFdjI_wlTBCGDbwHEjFfcM6JzAKQ62QazPNZ_sX3xkFY81XKJXs_5lIB_MK6wgp1dsJfKs_wY0dPPNApmlSwkGgyew.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@ok_kremen",
+          "source_url": "https://t.me/ok_kremen/63252",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-30T02:57:57+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105792",
+          "raw_text": "🟡\n \nКременчуцький р-н\n\n\nРівень знижено до жовтого",
+          "published_at": "2026-12-30T02:57:22+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14907",
+          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
+          "published_at": "2026-12-30T02:42:57+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105791",
+          "raw_text": "🔴\n \nКременчуцький р-н\n\n\nРівень підвищено до червоного",
+          "published_at": "2026-12-30T02:42:53+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14906",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-30T02:01:52+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105790",
+          "raw_text": "🔴\nПовітряна тривога!\n\n\n🟡\n Жовтий рівень",
+          "published_at": "2026-12-30T02:01:51+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14904",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-30T01:12:03+00:00"
+        },
+        {
+          "source_name": "@sirena_kremenchuk",
+          "source_url": "https://t.me/sirena_kremenchuk/14900",
+          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
+          "published_at": "2026-12-29T22:58:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kremenchugtruexa_51185",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/51185",
+      "published_at": "2026-12-30T02:54:32+00:00",
+      "raw_text": "РБпЛА в напрямку міста.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Рух ударних БпЛА в напрямку міста",
+      "summary": "Зафіксовано російські ударні безпілотники, які рухаються в бік міста. Працює ППО.",
+      "category": "Безпека",
+      "tags": [
+        "БпЛА",
+        "джони",
+        "ППО"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_151285",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151285",
+      "published_at": "2026-12-30T02:52:55+00:00",
+      "raw_text": "❗️\nМайже вся Лівобережна Україна в блекауті: світло там є лише у невеликого відсотка людей, повідомляють у мережі.  Чекаємо офіційної інформації.  ТРУХА\n⚡️\nУкраїна | Надіслати новину",
+      "title": "Масштабний блекаут на Лівобережжі України",
+      "summary": "Більша частина Лівобережної України залишилася без світла через аварійні відключення. Офіційна інформація щодо причин та масштабів наразі уточнюється.",
+      "category": "Енергетика",
+      "tags": [
+        "блекаут",
+        "світло",
+        "лівобережжя"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_151284",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151284",
+      "published_at": "2026-12-30T02:48:34+00:00",
+      "raw_text": "❗️\nО 2:55 сталася системна аварія в об’єднаній енергосистемі України, з повним знеструмленням споживачів, зокрема Кіровоградської області. Час відновлення електропостачання невідомий, — Кіровоградобленерго.  Також відомо, що внаслідок ударів рф по енергосистемі…",
+      "title": "Масштабне знеструмлення в Україні через системну аварію",
+      "summary": "Через системну аварію в енергосистемі України о 2:55 сталося повне знеструмлення споживачів у кількох регіонах, зокрема в Кіровоградській області. Час відновлення електропостачання наразі невідомий.",
+      "category": "Енергетика",
+      "tags": [
+        "блекаут",
+        "Кіровоградобленерго",
+        "відключення світла"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@truexanewsua",
+          "source_url": "https://t.me/truexanewsua/151283",
+          "raw_text": "❗️\nО 2:55 сталася системна аварія в об’єднаній енергосистемі України, з повним знеструмленням споживачів, зокрема Кіровоградської області. Час відновлення електропостачання невідомий, — Кіровоградобленерго.  Також відомо, що внаслідок ударів рф по енергосистемі…",
+          "published_at": "2026-12-30T02:31:41+00:00"
+        },
+        {
+          "source_name": "@truexanewsua",
+          "source_url": "https://t.me/truexanewsua/151282",
+          "raw_text": "❗️\nО 2:55 сталася системна аварія в об’єднаній енергосистемі України, з повним знеструмленням споживачів, зокрема Кіровоградської області. Час відновлення електропостачання невідомий, — Кіровоградобленерго.  Також відомо, що внаслідок ударів рф по енергосистемі…",
+          "published_at": "2026-12-30T02:28:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kremenchugtruexa_51184",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/51184",
+      "published_at": "2026-12-30T02:44:13+00:00",
+      "raw_text": "Загроза балістики з Курська.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Загроза застосування балістичного озброєння",
+      "summary": "Існує загроза удару балістичними ракетами з напрямку Курська. Дотримуйтеся правил безпеки.",
+      "category": "Безпека",
+      "tags": [
+        "балістика",
+        "загроза"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@truexanewsua",
+          "source_url": "https://t.me/truexanewsua/151268",
+          "raw_text": "❗️\nБалістика на Київ\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+          "published_at": "2026-12-29T22:12:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kremenchugtruexa_51183",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/51183",
+      "published_at": "2026-12-30T02:20:07+00:00",
+      "raw_text": "Реактив у бік міста.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
+      "title": "Зафіксовано рух реактивного снаряда у бік міста",
+      "summary": "Моніторингові канали повідомляють про рух реактивного снаряда в напрямку міста. Перебувайте в безпечних місцях.",
+      "category": "Безпека",
+      "tags": [
+        "обстріл",
+        "небезпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "truexanewsua_151281",
+      "source_name": "@truexanewsua",
+      "source_url": "https://t.me/truexanewsua/151281",
+      "published_at": "2026-12-30T02:15:50+00:00",
+      "raw_text": "❗️\nО 2:55 сталася системна аварія в об’єднаній енергосистемі України, з повним знеструмленням споживачів, зокрема Кіровоградської області. Час відновлення електропостачання невідомий, \n— Кіровоградобленерго.\n\n\n\n\nТакож відомо, що \nвнаслідок ударів рф по енергосистемі України Кривий Ріг повністю у блекауті\n. Усі системи, де можливо, переходять на резервне живлення.\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
+      "title": "Системна аварія в енергосистемі України та знеструмлення",
+      "summary": "О 2:55 сталася системна аварія в об’єднаній енергосистемі України, що призвела до повного знеструмлення споживачів, зокрема на Кіровоградщині. У Кривому Розі через удари РФ також зафіксовано повний блекаут, системи переходять на резервне живлення.",
+      "category": "Енергетика",
+      "tags": [
+        "блекаут",
+        "аварія",
+        "Кіровоградська область",
+        "Кривий Ріг",
+        "світло"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81866",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81866",
+      "published_at": "2026-12-30T02:11:19+00:00",
+      "raw_text": "Україна \nспрямує\n ще мільярд євро з позики ЄС на виробництво зброї для Сил оборони. Проєкт угоди з Єврокомісією сьогодні схвалив уряд, повідомив прем'єр Корецький.\n\n\n\n\nГроші виділятимуть через Європейську програму оборонної промисловості. Вона має окремий напрям для України й надає гранти на спільні проєкти українських компаній з іноземними партнерами.\n\n\n\n\nПріоритети визначатимуть за потребами Сил оборони: ППО та протиракетна оборона, ракети й боєприпаси, дрони та засоби боротьби з ними.",
+      "title": "Уряд спрямує мільярд євро на виробництво зброї",
+      "summary": "Кабмін схвалив проєкт угоди з Єврокомісією щодо спрямування мільярда євро з позики ЄС на українську оборонну промисловість. Кошти підуть на фінансування ППО, ракет, боєприпасів та дронів за потребами Сил оборони.",
+      "category": "Політика",
+      "tags": [
+        "уряд",
+        "ЄС",
+        "зброя",
+        "фінансування",
+        "оборона"
+      ],
+      "importance": 4,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "kremenchugtruexa_51182",
+      "source_name": "@kremenchugtruexa",
+      "source_url": "https://t.me/kremenchugtruexa/51182",
+      "published_at": "2026-12-30T02:02:02+00:00",
+      "raw_text": "❗️\n❗️\n \nПовітряна тривога.",
+      "title": "Оголошено повітряну тривогу",
+      "summary": "У місті та області оголошено повітряну тривогу. Жителям необхідно перейти в укриття.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "безпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105783",
+          "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
+          "published_at": "2026-12-29T21:15:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "sirena_kremenchuk_14905",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14905",
+      "published_at": "2026-12-30T01:43:04+00:00",
+      "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
+      "title": "Відбій повітряної тривоги на Кременчуччині",
+      "summary": "У Кременчуцькому районі оголошено відбій повітряної тривоги. Небезпека минула.",
+      "category": "Безпека",
+      "tags": [
+        "тривога",
+        "Кременчуцький район",
+        "відбій"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": [
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105789",
+          "raw_text": "🟢\n Відбій повітряної тривоги!",
+          "published_at": "2026-12-30T01:43:02+00:00"
+        },
+        {
+          "source_name": "@h_kremenchug",
+          "source_url": "https://t.me/h_kremenchug/105785",
+          "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
+          "published_at": "2026-12-29T22:10:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "suspilnenews_81865",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81865",
+      "published_at": "2026-12-30T01:36:20+00:00",
+      "raw_text": "Внаслідок російської атаки у Борисполі загинула людина, ще одна зазнала поранень, повідомив голова КОВА Тимур Ткаченко.\n\n\n\n\nНа місці атаки виникла пожежа на території складських приміщень, також вибуховою хвилею пошкоджено три житлові будинки. \n\n\n\n\nУ Броварському районі пошкоджено вікна адміністративної будівлі підприємства та два автомобілі.",
+      "title": "Наслідки атаки у Борисполі та Броварському районі",
+      "summary": "У Борисполі внаслідок атаки загинула людина та одна зазнала поранень, сталася пожежа на складах, пошкоджено будинки. У Броварському районі пошкоджено адмінбудівлю та два автомобілі.",
+      "category": "Місто",
+      "tags": [
+        "Бориспіль",
+        "Бровари",
+        "обстріл",
+        "жертви"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "rss_uk_news_videos_cvgll0pk1pzzo_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T01:33:11+00:00",
+      "raw_text": "Cuba backlash at UN meeting puts distance between US and European allies\n\nThe BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "title": "Екстрене засідання ООН щодо Куби",
+      "summary": "Екстрене засідання ООН щодо Куби виявило розбіжності у позиціях Сполучених Штатів та їхніх європейських союзників. Про це повідомив кореспондент BBC Том Бейтман.",
+      "category": "Світ",
+      "tags": [
+        "ООН",
+        "США",
+        "Європа",
+        "Куба",
+        "дипломатія"
+      ],
+      "importance": 5,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/OMLlgQ7O26HqnRhKtM-gpMOlVzMwIvOEA6o5j4FKKkMrOn2cTd2COO60Xp6PQkEB0pveDpceKaG-aE92_6quuJhTKtxUds0ozlKX_32wTHqW7atLOLZtMsLXBusilZuhNPg05f5Eiol_S6yWudc_O5Q1iVCd65VclNS-2qwEqK4Isc7iwmBj7Q8BS2suGNwbAu861hZv4HyEib5warQX8Zspoz_C7fI7a4__TGv8gZJ6KAgB22Gpzy30qLRLz0kmfjm5mgZy4FYna8nCv4iGxQm5jpcs_tEzy9gndk2-wTVjOAeWeLrOr5ewXhixneoDUk9cC05F1lorGhwCBV5OEA.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com/news/audio/2026-12-29/us-cuba-spar-at-un-meeting-ai-ceos-summoned-for-hearing-more",
+          "raw_text": "US, Cuba Spar at UN Meeting, AI CEOs Summoned for Hearing, More\n\nSource: Bloomberg, 0:00",
+          "published_at": "2026-12-29T23:08:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "sirena_kremenchuk_14903",
+      "source_name": "@sirena_kremenchuk",
+      "source_url": "https://t.me/sirena_kremenchuk/14903",
+      "published_at": "2026-12-30T00:37:08+00:00",
+      "raw_text": "🔴\n \nУвага!\n\n\n🚀\n \nПідвищена ракетна небезпека для Кременчука!\n\n\n\n\nНегайно пройдіть в укриття!\n\n\n\n\nℹ️\n \nПідписатися на оновлення",
+      "title": "Підвищена ракетна небезпека для Кременчука",
+      "summary": "У Кременчуці оголошено підвищену ракетну небезпеку. Мешканців закликають негайно пройти в укриття.",
+      "category": "Місто",
+      "tags": [
+        "Кременчук",
+        "тривога",
+        "небезпека",
+        "обстріли"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81864",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81864",
+      "published_at": "2026-12-30T00:31:43+00:00",
+      "raw_text": "Ще один вибух пролунав у Києві, повідомили кореспонденти Суспільного.",
+      "title": "Вибух у Києві",
+      "summary": "У Києві пролунав ще один вибух, про що повідомили кореспонденти Суспільного.",
+      "category": "Місто",
+      "tags": [
+        "Київ",
+        "вибух",
+        "безпека"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
+    {
+      "id": "suspilnenews_81863",
+      "source_name": "@suspilnenews",
+      "source_url": "https://t.me/suspilnenews/81863",
+      "published_at": "2026-12-29T23:57:18+00:00",
+      "raw_text": "Сили оборони уразили місце зберігання та запуску ударних дронів у тимчасово окупованому \nДонецьку\n, а також ретранслятор MESH-мережі біля Верхнього Рогачика на окупованій \nХерсонщині\n. \n\n\n\n\nЦі об’єкти російські військові використовували для передавання сигналу дронам та атак по українських містах, прифронтових громадах і позиціях Сил оборони.",
+      "title": "Удар Сил оборони по об'єктах окупантів у Донецьку та на Херсонщині",
+      "summary": "Сили оборони уразили місце зберігання та запуску дронів у Донецьку та ретранслятор біля Верхнього Рогачика на Херсонщині. Ці об'єкти використовувалися російськими військовими для атак по українських територіях.",
+      "category": "Війна",
+      "tags": [
+        "ЗСУ",
+        "Донецьк",
+        "Херсонщина",
+        "дрони"
+      ],
+      "importance": 5,
+      "media_list": [],
+      "related_sources": []
+    },
     {
       "id": "ok_kremen_63215",
       "source_name": "@ok_kremen",
@@ -27,42 +612,23 @@
       "related_sources": []
     },
     {
-      "id": "rss_TQTXMIWWD62O00",
+      "id": "rss_TQSVIWT9NJLV00",
       "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-12-29/us-cuba-spar-at-un-meeting-ai-ceos-summoned-for-hearing-more",
-      "published_at": "2026-12-29T23:08:42+00:00",
-      "raw_text": "US, Cuba Spar at UN Meeting, AI CEOs Summoned for Hearing, More\n\nSource: Bloomberg, 0:00",
-      "title": "Головні події дня: суперечка США та Куби в ООН та слухання щодо ШІ",
-      "summary": "Огляд новин від Bloomberg містить інформацію про дипломатичне протистояння США і Куби в ООН. Також повідомляється про виклик керівників компаній, що займаються штучним інтелектом, на слухання.",
-      "category": "Світ",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+      "published_at": "2026-12-29T23:13:09+00:00",
+      "raw_text": "Latest Oil Market News and Analysis for Dec. 30\n\nOil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+      "title": "Падіння цін на нафту 30 грудня",
+      "summary": "Ціни на нафту знизилися, оскільки трейдери проігнорували атаки на судна на Близькому Сході. Додатковий тиск на ринок чинить звіт про суттєве зростання запасів у США.",
+      "category": "Економіка",
       "tags": [
-        "ООН",
+        "нафта",
+        "ринок",
         "США",
-        "Куба",
-        "ШІ",
-        "Bloomberg"
+        "Близький Схід"
       ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/OMLlgQ7O26HqnRhKtM-gpMOlVzMwIvOEA6o5j4FKKkMrOn2cTd2COO60Xp6PQkEB0pveDpceKaG-aE92_6quuJhTKtxUds0ozlKX_32wTHqW7atLOLZtMsLXBusilZuhNPg05f5Eiol_S6yWudc_O5Q1iVCd65VclNS-2qwEqK4Isc7iwmBj7Q8BS2suGNwbAu861hZv4HyEib5warQX8Zspoz_C7fI7a4__TGv8gZJ6KAgB22Gpzy30qLRLz0kmfjm5mgZy4FYna8nCv4iGxQm5jpcs_tEzy9gndk2-wTVjOAeWeLrOr5ewXhixneoDUk9cC05F1lorGhwCBV5OEA.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@hromadske_ua",
-          "source_url": "https://t.me/hromadske_ua/93294",
-          "raw_text": "Україна та рф \nобмінялися\n посилками для військовополонених, Трамп анонсував обмін між Україною і росією, СБУ запобігла замаху на голову однієї з РВА \n— \n#важливезадень\n \n\n\n\n\n🔸\n Україна та рф \nдоставили \nпосилки військовополоненим. Пакунки мають отримати всі українські полонені, які перебувають у рф і на тимчасово окупованих територіях, а також усі російські військовополонені в Україні\n\n\n\n\n🔸\n Роберт Бровді \nзаперечив \nінформацію про те, що він та Драпатий мають різні підходи до ведення війни\n\n\n\n\n🔸\n  Трамп заявив, що Україна та росія 30–31 грудня\n проведуть \nобмін 1400 військовополоненими — по 700 із кожної сторони\n\n\n\n\n🔸\n Ще \n25 українських дітей та підлітків\n повернули з російської окупації\n\n\n\n\n🔸\n Контррозвідка СБУ \nзірвала \nвбивство голови однієї з місцевих районних військових адміністрацій Полтавської області, яке замовили російські спецслужби\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-          "published_at": "2026-12-29T20:23:57+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14892",
-          "raw_text": "Головне за 29 грудня:  \n\n\n\n\n📌\n  У Кременчуці завершили пошуково-рятувальні роботи на місці удару по багатоповерхівці: \nтроє загиблих та 29 травмованих\n.\n\n\n\n\n📌\n На війні з окупантами загинули військові з Кременчука \nСовайло Богдан та Коваленко Володимир\n.\n\n\n\n\n📌\n Кременчук отримав\n важливу гуманітарну допомогу \nдля закладів освіти міста.\n\n\n\n\n📌\n Зміни в\n графіку роботи ЦНАПу \nна новорічні свята.\n\n\n\n\n📌\n Які зміни чекають на українців\n у 2027 році?\n\n\n\n\n📌\n В Україні планують підвищити \nзарплати медикам. \n\n\n\n\n📌\n З 1 січня \nсервіси замовлення таксі \nпередаватимуть в податкову інформацію про доходи водіїв таксі, кількість поїздок та сплачені комісії.\n\n\n\n\n📌\n \nЮні боксери з Кременчука \nздобули три золоті нагороди на турнірі пам’яті дитячого хірурга.\n\n\n\n\n📌\n \nПогода на завтра\n, 30 грудня буде хмарно. Часом невеликі опади у вигляді мокрого снігу та дощу. На дорогах області місцями ожеледиця. Температура: впродовж доби 1º морозу - 4º тепла.\n\n\n\n\nПідписатися на канал «СИРЕНА КРЕМЕНЧУК\n»",
-          "published_at": "2026-12-29T16:04:44+00:00"
-        }
-      ]
+      "importance": 3,
+      "media_list": [],
+      "related_sources": []
     },
     {
       "id": "holosameryky_23158",
@@ -118,77 +684,6 @@
       "importance": 2,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "sirena_kremenchuk_14900",
-      "source_name": "@sirena_kremenchuk",
-      "source_url": "https://t.me/sirena_kremenchuk/14900",
-      "published_at": "2026-12-29T22:58:53+00:00",
-      "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-      "title": "Повітряна тривога: жовтий рівень у Кременчуцькому районі",
-      "summary": "У Кременчуцькому районі зафіксовано повітряну тривогу із встановленням жовтого рівня небезпеки. Стежте за подальшими повідомленнями.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "Кременчуцький район"
-      ],
-      "importance": 5,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/C3zvGh4da6R1lWGVM76SuT4IYaAtRFtBvZu56vJTVU2YZPrzvamlckiMkI8JcPwsMVIgh8BvizwoT5tweZBmU1xSbv6dWRigoQ25DwtBPuQoAin3yOJrel3Gt8TAI2bMcNLIeRxGPxpzdIyyOHA4gvbmOlxVfQeAjZbb91TaTewjM__qp4LNTLVkKIuXI_-8BMZqoEIfsMeWUnne-51YAG6ipMEgw5jOCZzwUmdzHJ1CFXSKtcmsCMzZoYbhyFdjI_wlTBCGDbwHEjFfcM6JzAKQ62QazPNZ_sX3xkFY81XKJXs_5lIB_MK6wgp1dsJfKs_wY0dPPNApmlSwkGgyew.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/63214",
-          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-          "published_at": "2026-12-29T22:58:52+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105786",
-          "raw_text": "🟡\n \nКременчуцький р-н\n\n\nРівень знижено до жовтого",
-          "published_at": "2026-12-29T22:58:51+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14899",
-          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-          "published_at": "2026-12-29T22:10:38+00:00"
-        },
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/63213",
-          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-          "published_at": "2026-12-29T22:10:36+00:00"
-        },
-        {
-          "source_name": "@kremenchugtruexa",
-          "source_url": "https://t.me/kremenchugtruexa/51168",
-          "raw_text": "❗️\n❗️\n \nПовітряна тривога.",
-          "published_at": "2026-12-29T22:10:23+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14897",
-          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-          "published_at": "2026-12-29T21:15:48+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14895",
-          "raw_text": "🔴\n \nКременчуцький район\n — повітряна тривога, червоний рівень",
-          "published_at": "2026-12-29T19:46:44+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14893",
-          "raw_text": "🟡\n \nКременчуцький район\n — повітряна тривога, жовтий рівень",
-          "published_at": "2026-12-29T16:47:24+00:00"
-        }
-      ]
     },
     {
       "id": "rss_TQTUUHT9NJLT00",
@@ -359,72 +854,6 @@
       "related_sources": []
     },
     {
-      "id": "truexanewsua_151268",
-      "source_name": "@truexanewsua",
-      "source_url": "https://t.me/truexanewsua/151268",
-      "published_at": "2026-12-29T22:12:46+00:00",
-      "raw_text": "❗️\nБалістика на Київ\n\n\n\n\nТРУХА\n⚡️\nУкраїна \n| \nНадіслати новину",
-      "title": "Загроза застосування балістичного озброєння в Києві",
-      "summary": "У Києві оголошено повітряну тривогу через загрозу балістичного удару. Мешканців закликають залишатися в укриттях.",
-      "category": "Безпека",
-      "tags": [
-        "Київ",
-        "балістика",
-        "ракетна небезпека"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "h_kremenchug_105785",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/105785",
-      "published_at": "2026-12-29T22:10:13+00:00",
-      "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
-      "title": "Повторний сигнал повітряної тривоги",
-      "summary": "В області знову зафіксовано загрозу та оголошено червоний рівень небезпеки. Жителям слід перебувати в укриттях.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "небезпека"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14898",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-29T21:35:00+00:00"
-        },
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/63212",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-29T21:34:59+00:00"
-        },
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105784",
-          "raw_text": "🟢\n Відбій повітряної тривоги!",
-          "published_at": "2026-12-29T21:34:15+00:00"
-        },
-        {
-          "source_name": "@sirena_kremenchuk",
-          "source_url": "https://t.me/sirena_kremenchuk/14896",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-29T20:03:32+00:00"
-        },
-        {
-          "source_name": "@ok_kremen",
-          "source_url": "https://t.me/ok_kremen/63197",
-          "raw_text": "🟢\n \nКременчуцький район\n — відбій повітряної тривоги",
-          "published_at": "2026-12-29T15:30:03+00:00"
-        }
-      ]
-    },
-    {
       "id": "holosameryky_23157",
       "source_name": "@holosameryky",
       "source_url": "https://t.me/holosameryky/23157",
@@ -538,30 +967,6 @@
       "importance": 5,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "h_kremenchug_105783",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/105783",
-      "published_at": "2026-12-29T21:15:13+00:00",
-      "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
-      "title": "Оголошено повітряну тривогу",
-      "summary": "У регіоні оголошено повітряну тривогу через загрозу. Встановлено червоний рівень небезпеки.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "небезпека"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@kremenchugtruexa",
-          "source_url": "https://t.me/kremenchugtruexa/51153",
-          "raw_text": "❗️\n❗️\n \nПовітряна тривога.",
-          "published_at": "2026-12-29T16:47:32+00:00"
-        }
-      ]
     },
     {
       "id": "suspilnenews_81858",
@@ -715,6 +1120,49 @@
           "published_at": "2026-12-29T17:50:45+00:00"
         }
       ]
+    },
+    {
+      "id": "hromadske_ua_93294",
+      "source_name": "@hromadske_ua",
+      "source_url": "https://t.me/hromadske_ua/93294",
+      "published_at": "2026-12-29T20:23:57+00:00",
+      "raw_text": "Україна та рф \nобмінялися\n посилками для військовополонених, Трамп анонсував обмін між Україною і росією, СБУ запобігла замаху на голову однієї з РВА \n— \n#важливезадень\n \n\n\n\n\n🔸\n Україна та рф \nдоставили \nпосилки військовополоненим. Пакунки мають отримати всі українські полонені, які перебувають у рф і на тимчасово окупованих територіях, а також усі російські військовополонені в Україні\n\n\n\n\n🔸\n Роберт Бровді \nзаперечив \nінформацію про те, що він та Драпатий мають різні підходи до ведення війни\n\n\n\n\n🔸\n  Трамп заявив, що Україна та росія 30–31 грудня\n проведуть \nобмін 1400 військовополоненими — по 700 із кожної сторони\n\n\n\n\n🔸\n Ще \n25 українських дітей та підлітків\n повернули з російської окупації\n\n\n\n\n🔸\n Контррозвідка СБУ \nзірвала \nвбивство голови однієї з місцевих районних військових адміністрацій Полтавської області, яке замовили російські спецслужби\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
+      "title": "Головні події дня: посилки полоненим, повернення дітей та зрив замаху",
+      "summary": "Україна та РФ здійснили обмін посилками для військовополонених, а також готуються до масштабного обміну полоненими 30-31 грудня. Крім того, СБУ запобігла замаху на голову РВА на Полтавщині та вдалося повернути з окупації 25 дітей.",
+      "category": "Суспільство",
+      "tags": [
+        "полонені",
+        "СБУ",
+        "діти",
+        "обмін",
+        "підсумки"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/OMLlgQ7O26HqnRhKtM-gpMOlVzMwIvOEA6o5j4FKKkMrOn2cTd2COO60Xp6PQkEB0pveDpceKaG-aE92_6quuJhTKtxUds0ozlKX_32wTHqW7atLOLZtMsLXBusilZuhNPg05f5Eiol_S6yWudc_O5Q1iVCd65VclNS-2qwEqK4Isc7iwmBj7Q8BS2suGNwbAu861hZv4HyEib5warQX8Zspoz_C7fI7a4__TGv8gZJ6KAgB22Gpzy30qLRLz0kmfjm5mgZy4FYna8nCv4iGxQm5jpcs_tEzy9gndk2-wTVjOAeWeLrOr5ewXhixneoDUk9cC05F1lorGhwCBV5OEA.jpg"
+        }
+      ],
+      "related_sources": []
+    },
+    {
+      "id": "holosameryky_23153",
+      "source_name": "@holosameryky",
+      "source_url": "https://t.me/holosameryky/23153",
+      "published_at": "2026-12-29T20:03:12+00:00",
+      "raw_text": "«Я сьогодні прийшла, тому що наші воїни там, вони захищають нас... Можливо, ми з тією колядою, тою молитвою попросимо Господа, що у нас буде перемога».\n\n\n\n\nПослухайте, що кажуть \nучасники різдвяної ходи звіздарів\n, що відбулася у Львові!\n\n\n\n\n📌\n \nДивіться повний сюжет\n тут \n➡️\n \nyoutu.be/cJ8mH-4TBj4\n\n\n\n\n💬\n \nПідписуйтеся на\n \nWhatsApp",
+      "title": "Різдвяна хода звіздарів у Львові",
+      "summary": "У Львові відбулася різдвяна хода звіздарів, де учасники долучилися до спільної молитви та коляди. Подія присвячена підтримці українських військових.",
+      "category": "Суспільство",
+      "tags": [
+        "Львів",
+        "Різдво",
+        "традиції"
+      ],
+      "importance": 2,
+      "media_list": [],
+      "related_sources": []
     },
     {
       "id": "EurointegrationComUA_24499",
@@ -1043,26 +1491,6 @@
       "related_sources": []
     },
     {
-      "id": "hromadske_ua_93284",
-      "source_name": "@hromadske_ua",
-      "source_url": "https://t.me/hromadske_ua/93284",
-      "published_at": "2026-12-29T16:54:03+00:00",
-      "raw_text": "🗣\n МЗС України \nподіляє\n підходи Європейського союзу і вважає, що конфлікт у Кубі необхідно деескалувати якнайшвидше. \n\n\n\n\n«Кожне зростання таких джерел напруги, воно забирає увагу від України. Це правда, воно впливає в тому числі на ті можливі рішення, пов’язані з Україною. Ми потребуємо підтримки як ніколи, аби прискорити наші мирні зусилля, аби закінчити війну. Ми все для цього робимо», — сказав Андрій Сибіга\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-      "title": "МЗС України закликає до деескалації конфлікту навколо Куби",
-      "summary": "Міністр закордонних справ України Андрій Сибіга заявив про необхідність якнайшвидшої деескалації ситуації на Кубі. За його словами, нові джерела напруги у світі відволікають увагу від України та впливають на ухвалення важливих рішень.",
-      "category": "Політика",
-      "tags": [
-        "МЗС",
-        "Андрій Сибіга",
-        "Куба",
-        "Україна",
-        "дипломатія"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
       "id": "truexanewsua_151254",
       "source_name": "@truexanewsua",
       "source_url": "https://t.me/truexanewsua/151254",
@@ -1326,6 +1754,37 @@
       "importance": 3,
       "media_list": [],
       "related_sources": []
+    },
+    {
+      "id": "rss__news_articles_cjp33ynd3zd0o_1",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T15:51:58+00:00",
+      "raw_text": "UK 'can't support' US strikes on Cuba, says Burnham\n\nThe prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "title": "Велика Британія не підтримує військові дії США проти Куби",
+      "summary": "Прем'єр-міністр Великої Британії заявив, що уряд не бачить доказів, які б виправдовували військові дії США. Британська сторона наголосила на неможливості підтримки таких кроків.",
+      "category": "Світ",
+      "tags": [
+        "Велика Британія",
+        "США",
+        "Куба",
+        "політика"
+      ],
+      "importance": 4,
+      "media_list": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/dEBmkgn5NJSdo4osspYtvy9UXqK-0Db4dwyjs5Y_W2fkdIifsXDWPZ0OXQmh29ub9gmDFHSp3X3DfazOMQS1BBjqsYxBMnPfXsDXU35-qQhhPgssB7u13kmFxjlCzknP2X62dpU3SM4iKa4Ycqq9F1nZmFKmYH5KnukJHoGSPU9WXLEmqHDrTJgydpnUKwm0cYRY7xUwkzm3698teSzKQV6tWDagw_AM_Zqw4useLmpOZyJaVpYKa6mxcrZNQphVbxXEsxWAlijiVj7YhaDthfdRXrK36G2txf1dE8GUmlqgUd-o5H5TCFhq0jUYPs68i-OdkN_GwRtkC286X9s-Dg.jpg"
+        }
+      ],
+      "related_sources": [
+        {
+          "source_name": "@EurointegrationComUa",
+          "source_url": "https://t.me/EurointegrationComUA/24486",
+          "raw_text": "Глава МЗС Британії каже, що не бачив доказів, які б виправдовували дії США проти Куби\n\n\n\n\nВелика Британія не може підтримати військову операцію президента США Дональда Трампа проти Куби, оскільки не бачила жодних доказів, які б юридично її виправдовували.\n\n\n\n\nГлава британського МЗС Ед Мілібенд заявив, що його країна не брала і не братиме участі в у військових діях проти Куби. Він додав, що уряд Британії має \"давні розбіжності в поглядах\" зі США щодо Гавани.\n\n\n\n\nДеталі: \nhttps://www.eurointegration.com.ua/news/2026/12/29/7252979/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
+          "published_at": "2026-12-29T09:08:09+00:00"
+        }
+      ]
     },
     {
       "id": "holosameryky_23148",
@@ -1600,37 +2059,6 @@
         }
       ],
       "related_sources": []
-    },
-    {
-      "id": "EurointegrationComUA_24486",
-      "source_name": "@EurointegrationComUa",
-      "source_url": "https://t.me/EurointegrationComUA/24486",
-      "published_at": "2026-12-29T09:08:09+00:00",
-      "raw_text": "Глава МЗС Британії каже, що не бачив доказів, які б виправдовували дії США проти Куби\n\n\n\n\nВелика Британія не може підтримати військову операцію президента США Дональда Трампа проти Куби, оскільки не бачила жодних доказів, які б юридично її виправдовували.\n\n\n\n\nГлава британського МЗС Ед Мілібенд заявив, що його країна не брала і не братиме участі в у військових діях проти Куби. Він додав, що уряд Британії має \"давні розбіжності в поглядах\" зі США щодо Гавани.\n\n\n\n\nДеталі: \nhttps://www.eurointegration.com.ua/news/2026/12/29/7252979/\n\n\n\n\nПідписуйтеся на Telegram\n \nголовного медіа про Європу",
-      "title": "Британія не підтримала дії США проти Куби через брак доказів",
-      "summary": "Глава МЗС Британії Ед Мілібенд заявив, що Лондон не бачив юридичних доказів, які б виправдовували військову операцію США проти Куби. Британія відмовилася брати участь у таких діях.",
-      "category": "Світ",
-      "tags": [
-        "Велика Британія",
-        "США",
-        "Куба",
-        "МЗС"
-      ],
-      "importance": 4,
-      "media_list": [
-        {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/dEBmkgn5NJSdo4osspYtvy9UXqK-0Db4dwyjs5Y_W2fkdIifsXDWPZ0OXQmh29ub9gmDFHSp3X3DfazOMQS1BBjqsYxBMnPfXsDXU35-qQhhPgssB7u13kmFxjlCzknP2X62dpU3SM4iKa4Ycqq9F1nZmFKmYH5KnukJHoGSPU9WXLEmqHDrTJgydpnUKwm0cYRY7xUwkzm3698teSzKQV6tWDagw_AM_Zqw4useLmpOZyJaVpYKa6mxcrZNQphVbxXEsxWAlijiVj7YhaDthfdRXrK36G2txf1dE8GUmlqgUd-o5H5TCFhq0jUYPs68i-OdkN_GwRtkC286X9s-Dg.jpg"
-        }
-      ],
-      "related_sources": [
-        {
-          "source_name": "@holosameryky",
-          "source_url": "https://t.me/holosameryky/23144",
-          "raw_text": "США \"знищили дронову і ракетну програму країни\", яка становила пряму військову загрозу Сполученим Штатам, повідомив президент Трамп.\n\n\n  \n\n\nНизка американських законодавців розкритикували атаку, адже військові дії відбулися без офіційного схвалення Конгресу.  \n\n\n  \n\n\nСпікер Палати представників Майк Джонсон, який лишає посаду через кілька днів, заявив: вимагатиме «повноцінного брифінгу» про удар для конгресменів від Білого дому. \n\n\n \n\n\n📌\n Дивіться тут \n➡️\n \nhttps://youtu.be/dB3GHSQGig0\n\n\n\n\n🇺🇦\n \nПідписуйтеся на\n \nTikTok · \nViber\n · \nWhatsApp",
-          "published_at": "2026-12-28T21:31:27+00:00"
-        }
-      ]
     },
     {
       "id": "suspilnenews_81820",
@@ -13873,219 +14301,6 @@
       "importance": 1,
       "media_list": [],
       "related_sources": []
-    },
-    {
-      "id": "rss_TQH92UKJH6V500",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/brookfield-to-sell-australian-rail-business-in-2-billion-deal",
-      "published_at": "2026-12-23T03:10:12+00:00",
-      "raw_text": "Brookfield to Sell Australian Rail Business in $2 Billion Deal\n\nBrookfield Infrastructure Partners Inc. agreed to sell its freight rail business Arc Infrastructure to the state of Western Australia, returning a key corridor for the nation’s commodity exports to public ownership.",
-      "title": "Brookfield продає австралійський залізничний бізнес за $2 мільярди",
-      "summary": "Компанія Brookfield Infrastructure Partners погодилася продати вантажну залізницю Arc Infrastructure владі Західної Австралії. Це поверне ключовий коридор для товарного експорту країни у державну власність.",
-      "category": "Економіка",
-      "tags": [
-        "Австралія",
-        "бізнес",
-        "інвестиції"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQHA4ZO2LL3500",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/audio/2026-12-23/trump-chip-bill-skepticism-film-icon-clint-eastwood-dies-more",
-      "published_at": "2026-12-23T03:10:11+00:00",
-      "raw_text": "Trump Chip Bill Skepticism, Film Icon Clint Eastwood Dies, More\n\nSource: Bloomberg, 0:00",
-      "title": "Світові новини: огляд подій",
-      "summary": " Bloomberg опублікував огляд новин, що включає скептицизм щодо законопроекту про чіпи Трампа та повідомлення про смерть кіноікони Клінта Іствуда. Подробиці подій наводяться у виданні.",
-      "category": "Світ",
-      "tags": [
-        "світ",
-        "політика",
-        "кіно"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_TQH36LKK3NYA00",
-      "source_name": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/philippines-plans-62-increase-in-first-quarter-debt-sales",
-      "published_at": "2026-12-23T02:56:31+00:00",
-      "raw_text": "Philippines Plans 62% Increase in First-Quarter Debt Sales\n\nThe Philippine government plans to issue up to 1.34 trillion pesos ($21 billion) of Treasury bills and bonds in the first quarter, up 62% from its year-ago schedule, to fund an economy hit by Middle East oil shocks.",
-      "title": "Філіппини планують збільшити продаж боргових зобов'язань на 62%",
-      "summary": "Уряд Філіппін має намір випустити казначейські білети та облігації на суму до 1,34 трильйона песо у першому кварталі. Це на 62% більше порівняно з минулим роком для фінансування економіки.",
-      "category": "Економіка",
-      "tags": [
-        "фінанси",
-        "економіка",
-        "борги"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss_k_news_articles_cle0xl2xxx7o_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T02:27:39+00:00",
-      "raw_text": "Clint Eastwood: Giant of American cinema who spent decades at the top\n\nEastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-      "title": "Клінт Іствуд: гігант американського кінематографа",
-      "summary": "Стаття присвячена кар'єрі Клінта Іствуда, який відродив жанр вестерну та досяг значного успіху як режисер. Він залишався на вершині кіноіндустрії протягом десятиліть.",
-      "category": "Культура",
-      "tags": [
-        "Клінт Іствуд",
-        "кіно",
-        "голлівуд"
-      ],
-      "importance": 1,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "rss__news_articles_ck5yy3p0py7qo_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T01:08:35+00:00",
-      "raw_text": "Trump confirms deal to sell historic property near White House to his library foundation\n\nCritics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "title": "Дональд Трамп підтвердив продаж історичної будівлі біля Білого дому",
-      "summary": "Фонд бібліотеки Дональда Трампа купує штаб-квартиру Червоного Хреста за 25 мільйонів доларів. Критики заявляють, що ця ціна нижча за реальну вартість об'єкта, тоді як адміністрація наполягає на дотриманні закону.",
-      "category": "Світ",
-      "tags": [
-        "США",
-        "політика",
-        "Трамп"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_50829",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/50829",
-      "published_at": "2026-12-23T01:01:31+00:00",
-      "raw_text": "Загроза балістики.\n\n\n\n\nUPD 03:20: \nвідбій загрози.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Загроза застосування балістичного озброєння",
-      "summary": "Вночі виникала загроза удару балістичними ракетами. Згодом ситуація стабілізувалася та було оголошено відбій загрози.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "балістика"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@truexanewsua",
-          "source_url": "https://t.me/truexanewsua/150955",
-          "raw_text": "Циркони на\n Київ\n/область!",
-          "published_at": "2026-12-22T21:44:58+00:00"
-        },
-        {
-          "source_name": "@kremenchugtruexa",
-          "source_url": "https://t.me/kremenchugtruexa/50822",
-          "raw_text": "❗️\nЗагроза БР з Воронєжа.\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-          "published_at": "2026-12-22T21:42:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "h_kremenchug_105541",
-      "source_name": "@h_kremenchug",
-      "source_url": "https://t.me/h_kremenchug/105541",
-      "published_at": "2026-12-23T01:00:06+00:00",
-      "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
-      "title": "Оголошено повітряну тривогу",
-      "summary": "У місті та області лунає повітряна тривога через загрозу з повітря. Встановлено червоний рівень небезпеки.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "небезпека"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@h_kremenchug",
-          "source_url": "https://t.me/h_kremenchug/105534",
-          "raw_text": "🔴\nПовітряна тривога!\n\n\n🔴\n Червоний рівень",
-          "published_at": "2026-12-22T20:53:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "rss__news_articles_cq1kk74exxmdo_1",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T00:36:26+00:00",
-      "raw_text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?\n\nThe emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-      "title": "В Амазонії в Бразілії з'явилося неконтактне плем'я",
-      "summary": "Поява ізольованого племені в Бразилії викликала дискусії щодо державної політики щодо таких спільнот. Наразі вирішується питання щодо подальших дій влади.",
-      "category": "Світ",
-      "tags": [
-        "Бразилія",
-        "суспільство",
-        "природа"
-      ],
-      "importance": 2,
-      "media_list": [],
-      "related_sources": []
-    },
-    {
-      "id": "kremenchugtruexa_50826",
-      "source_name": "@kremenchugtruexa",
-      "source_url": "https://t.me/kremenchugtruexa/50826",
-      "published_at": "2026-12-23T00:23:03+00:00",
-      "raw_text": "В повітрі перебувають 3 борти Ту-160 з ае. «Українка».\n\n\n\n\nТруха\n⚡️\nКременчук\n | \nНадіслати новину",
-      "title": "Зліт стратегічних бомбардувальників Ту-160",
-      "summary": "У повітряному просторі зафіксовано зліт трьох бортів Ту-160 з аеродрому «Українка». Це несе потенційну загрозу ракетних ударів.",
-      "category": "Безпека",
-      "tags": [
-        "тривога",
-        "обстріли",
-        "авіація"
-      ],
-      "importance": 5,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@kremenchugtruexa",
-          "source_url": "https://t.me/kremenchugtruexa/50821",
-          "raw_text": "🔴\n5 Ту-160 здійснили виліт з авіабази «Українка», – монітори.  Заряджайте павербанки та реагуйте на тривогу.  UPD 01:15: борти ТУ-160 у повітрі не фіксуються.  Труха\n⚡️\nКременчук | Надіслати новину",
-          "published_at": "2026-12-22T21:03:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "suspilnenews_81458",
-      "source_name": "@suspilnenews",
-      "source_url": "https://t.me/suspilnenews/81458",
-      "published_at": "2026-12-22T23:45:35+00:00",
-      "raw_text": "З 1 лютого 2027 року монети номіналом 10 копійок \nвилучать\n з обігу. З цієї дати вони перестануть бути засобом платежу. Відповідне рішення ухвалив Нацбанк.\n\n\n\n\nУ відомстві пояснили рішення скороченням витрат на обслуговування монет. З 1 лютого компанії та підприємці припиняють приймати монети номіналом 10 копійок за всіма видами готівкових операцій та матимуть два тижні для того, щоб їх здати. \n\n\n\n\nВодночас українцям не потрібно терміново витрачати або обмінювати накопичені вдома монети. Вони зможуть обміняти їх протягом трьох років. До 31 січня 2028 року монети обмінюватимуть усі банки, а до 31 січня 2030 року — НБУ та уповноважені банки.",
-      "title": "НБУ виведе з обігу монети номіналом 10 копійок з 2027 року",
-      "summary": "Нацбанк ухвалив рішення вилучити з обігу монети номіналом 10 копійок з 1 лютого 2027 року задля скорочення витрат. Громадяни зможуть вільно обміняти ці монети в банках протягом трьох років.",
-      "category": "Економіка",
-      "tags": [
-        "НБУ",
-        "гроші",
-        "монети",
-        "економіка"
-      ],
-      "importance": 3,
-      "media_list": [],
-      "related_sources": [
-        {
-          "source_name": "@hromadske_ua",
-          "source_url": "https://t.me/hromadske_ua/92954",
-          "raw_text": "🪙\n Із 1 лютого 2027 року Нацбанк остаточно \nвилучає\n з готівкового обігу монети номіналом 10 копійок. Обміняти їх можна буде ще три роки\n\n\n\n\n🧡\n \nпідписатися\n | \nпідтримати",
-          "published_at": "2026-12-22T17:24:13+00:00"
-        }
-      ]
     }
   ]
 }
